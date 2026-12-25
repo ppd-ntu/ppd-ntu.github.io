@@ -18,7 +18,8 @@ window.PPD_CONTENT_EN = {
       "question": "Do representative claims and resource allocation reach the same groups? How do political elites respond when identity and institutional boundaries change?",
       "methods": "The planned approach combines legislative text analysis and panel data on local resource allocation with expert survey design and anchor calibration.",
       "projectTitle": "Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats",
-      "projectLabel": "NSTC project"
+      "projectLabel": "NSTC project",
+      "support": "Research funding: National Science and Technology Council (NSTC), Taiwan, 2027–2029."
     },
     {
       "title": "Political Conflict and Democratic Resilience",

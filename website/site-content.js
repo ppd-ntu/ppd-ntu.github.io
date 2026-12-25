@@ -12,7 +12,8 @@ window.PPD_CONTENT = {
       "question": "代表宣稱與實際資源分配是否指向相同群體？當身分與制度邊界改變時，政治菁英如何回應？",
       "methods": "擬分析立法文本與地方資源分配追蹤資料，並結合專家調查設計與錨點校準。",
       "projectTitle": "Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats",
-      "projectLabel": "國科會計畫"
+      "projectLabel": "國科會計畫",
+      "support": "研究經費支持：臺灣國家科學及技術委員會（國科會），2027–2029 年。"
     },
     {
       "title": "政治對立與民主韌性",
