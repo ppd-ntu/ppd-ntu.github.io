@@ -107,7 +107,7 @@ window.PPD_CONTENT_EN = {
       "name": "Li Tang",
       "photo": "assets/portraits/tang-user.png",
       "group": "International Research Members",
-      "role": "University of Birmingham",
+      "role": "Assistant Professor, Department of Economics, University of Birmingham",
       "interests": "Studies the formation of beliefs and opinions, drawing on behavioural macroeconomics and comparative politics.",
       "url": "https://litangmacro.github.io/",
       "email": "LiTang.Econ@gmail.com",

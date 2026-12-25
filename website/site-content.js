@@ -101,7 +101,7 @@ window.PPD_CONTENT = {
       "name": "Li Tang",
       "photo": "assets/portraits/tang-user.png",
       "group": "國際研究成員",
-      "role": "英國伯明罕大學",
+      "role": "英國伯明罕大學｜經濟系助理教授",
       "interests": "研究信念與意見如何形成，並結合行為總體經濟學與比較政治的視角。",
       "url": "https://litangmacro.github.io/",
       "email": "LiTang.Econ@gmail.com",
