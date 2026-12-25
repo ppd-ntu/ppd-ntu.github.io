@@ -121,7 +121,7 @@ window.PPD_CONTENT = {
       "name": "Javier Martínez-Cantó",
       "photo": "assets/portraits/javier.jpg",
       "group": "國際研究成員",
-      "role": "西班牙高等科學研究理事會—公共政策與公共物品研究所",
+      "role": "西班牙高等科學研究理事會—公共政策與公共物品研究所｜César Nombela 博士後研究員",
       "interests": "研究政治代表、政黨與議會，關注極右政黨的興起，以及聯邦制度下的權力分配。",
       "url": "https://javiermcanto.es/en/",
       "email": "javiermcanto@csic.es"

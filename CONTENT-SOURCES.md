@@ -33,6 +33,8 @@ Knocking on the Wrong Door 依使用者指定列為 2026 年 EPSA 與 APSA 會�
 
 Javier 的 IPP–CSIC 中文譯名依使用者指定，英文使用其提供的全名。單位關係亦參照 [IPP 官方簡介](https://ipp.csic.es/en/welcome-ipp)。
 
+Javier 的現職依其[英文履歷](https://javiermcanto.es/en/cv/)所列 César Nombela Postdoctoral Research Fellow，中文版列為「César Nombela 博士後研究員」。
+
 中文版國際成員單位採中文名稱：伯明罕大學參照[臺大國際事務處](https://oia.ntu.edu.tw/agreement/country/school/5689)；馬德里卡洛斯三世大學參照[政大交換學校紀錄](https://european.nccu.edu.tw/upload/23/doc/25175/%E9%BB%83%E2%97%8B%E7%A6%8E_%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%AC%E5%BE%B7%E9%87%8C%E5%8D%A1%E6%B4%9B%E6%96%AF%E4%B8%89%E4%B8%96%E5%A4%A7%E5%AD%B8.pdf)。
 
 Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人網站（賴禹融的照片為其頁面內嵌圖片）。Email 與個人 GitHub 連結採已核實的公開資料；賴禹融的 Email 由使用者提供。Logo 使用使用者提供的 P²D Brand Kit。版面風格參考 [Politics and Data](https://politics-and-data.com/)，未使用其團隊成員資料、文案或視覺素材。
