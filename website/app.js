@@ -10,31 +10,38 @@
   document.documentElement.lang = english ? 'en' : 'zh-Hant';
   const languageLink = document.querySelector('#language-switch');
   languageLink.textContent = english ? '中文' : 'English';
-  languageLink.href = (english ? '?' : '?lang=en') + window.location.hash;
+  const updateLanguageHref = () => {
+    languageLink.href = (english ? '?' : '?lang=en') + window.location.hash;
+  };
+  updateLanguageHref();
+  window.addEventListener('hashchange', updateLanguageHref);
   languageLink.setAttribute('aria-label', english ? '切換為中文' : 'Switch to English');
   languageLink.lang = english ? 'zh-Hant' : 'en';
   if (english) {
     const translations = {
       '#hero-title': 'Politics, Policy and Data Research Group',
-      '#about-title': 'Questions, data, and shared inquiry.',
-      '#about-statement': 'Politics raises questions. Policy connects ideas. Data opens new ways to explore.',
-      '#research .section-intro': 'Research questions that connect political phenomena, data, and methods.',
+      '#about-title': 'About P²D',
+      '#research .section-intro': 'Four research themes connecting political questions, data, and methods.',
       '#publications-title': 'Research Updates',
-      '.research-copy > p:not(.eyebrow)': 'Conference presentations and research by our members. Visit their personal websites for full publication lists.',
-      '#team-title': 'People behind the research.',
+      '.research-copy > p:not(.eyebrow)': 'Conference presentations and research updates for 2025–2027.',
+      '#outputs-title': 'Research Outputs',
+      '#outputs-intro': 'Published articles by Yen-Chieh Liao, Li Tang, Edoardo Alberto Viganò, and Javier Martínez-Cantó, 2022–2026.',
+      '#team-title': 'Meet the Team',
       '.team-copy > p:not(.eyebrow)': 'Meet the members and international collaborators of P²D.',
-      '#contact-title': 'Start a conversation.'
+      '#contact-title': 'Contact'
     };
-    for (const [selector, text] of Object.entries(translations)) document.querySelector(selector).textContent = text;
-    for (const [hash, text] of Object.entries({'#about':'About P²D','#research':'Research Projects','#team':'Team','#contact':'Contact','#main':'Back to top'})) {
+    for (const [selector, text] of Object.entries(translations)) {
+      const target = document.querySelector(selector);
+      if (target) target.textContent = text;
+    }
+    for (const [hash, text] of Object.entries({'#about':'About P²D','#research':'Projects','#publications':'Research Updates','#research-outputs':'Outputs','#team':'Team','#contact':'Contact','#main':'Back to top'})) {
       document.querySelectorAll('a[href="' + hash + '"]').forEach(link => {
-        if (!link.classList.contains('skip-link')) link.textContent = text;
+        if (!link.classList.contains('skip-link')) (link.querySelector('.nav-label') || link).textContent = text;
       });
     }
     document.querySelector('.skip-link').textContent = 'Skip to main content';
     document.querySelector('#research .eyebrow').textContent = 'RESEARCH';
     document.querySelector('.menu-toggle').childNodes[0].nodeValue = 'Menu ';
-    document.querySelector('.art-caption').textContent = 'Questions, research, and dialogue.';
     document.querySelectorAll('.about-text > .link-text').forEach(link => link.textContent = 'P²D on GitHub');
   }
   const menu = document.querySelector('.menu-toggle');
@@ -63,7 +70,8 @@
   });
 
   const setText = (selector, text) => {
-    if (typeof text === 'string') document.querySelector(selector).textContent = text;
+    const target = document.querySelector(selector);
+    if (target && typeof text === 'string') target.textContent = text;
   };
   if (content.title) document.title = content.title;
   if (content.description) document.querySelector('meta[name="description"]').content = content.description;
@@ -98,33 +106,124 @@
     return link;
   };
 
+  if (content.aboutDescriptionParts?.length) {
+    document.querySelector('#about-description').replaceChildren(...content.aboutDescriptionParts.map(part =>
+      typeof part === 'string' ? document.createTextNode(part) :
+        externalLink(part.text, part.url, 'inline-link') || document.createTextNode(part.text)
+    ));
+  }
+
+  const memberBadge = (label, url, type) => {
+    const link = externalLink('', url, 'member-badge');
+    if (!link) return null;
+    link.title = label;
+    link.setAttribute('aria-label', label);
+    const ns = 'http://www.w3.org/2000/svg';
+    const icon = document.createElementNS(ns, 'svg');
+    icon.setAttribute('viewBox', '0 0 24 24');
+    icon.setAttribute('aria-hidden', 'true');
+    icon.classList.add('member-badge-icon');
+    const shape = (tag, attributes) => {
+      const node = document.createElementNS(ns, tag);
+      for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+      icon.append(node);
+    };
+    if (type === 'github') {
+      shape('path', {d:'M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.6 6.4-7A5.4 5.4 0 0 0 19 4.8a5.1 5.1 0 0 0-.1-3.7S17.7.7 15 2.5a13.4 13.4 0 0 0-7 0C5.3.7 4.1 1.1 4.1 1.1A5.1 5.1 0 0 0 4 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22'});
+    } else if (type === 'email') {
+      shape('rect', {x:'3',y:'5',width:'18',height:'14',rx:'2'});
+      shape('path', {d:'m3 6 9 7 9-7'});
+    } else {
+      shape('circle', {cx:'12',cy:'12',r:'9'});
+      shape('ellipse', {cx:'12',cy:'12',rx:'4',ry:'9'});
+      shape('path', {d:'M3 12h18'});
+    }
+    link.append(icon);
+    return link;
+  };
+
   if (content.topics?.length) {
     const topics = document.querySelector('#topics');
     topics.replaceChildren(...content.topics.map(topic => {
       const article = element('article', 'topic-item');
-      const icon = element('span', 'topic-icon', '◎');
-      icon.setAttribute('aria-hidden', 'true');
-      article.append(icon, element('h3', '', topic.title), element('p', '', topic.description));
-      if (topic.pending) article.classList.add('topic-pending');
-      if (topic.question || topic.methods) {
-        const details = element('details', 'topic-details');
-        details.append(element('summary', '', labels.details));
-        if (topic.question) details.append(element('p', '', topic.question));
-        if (topic.methods) details.append(element('p', 'topic-methods', topic.methods));
-        article.append(details);
+      const description = [topic.description, topic.methods].filter(Boolean).join(' ');
+      const paragraph = element('p');
+      if (topic.projectTitle) {
+        const projectLabel = topic.projectLabel || (english ? 'Research project' : '研究計畫');
+        paragraph.append(element('strong', 'project-name', projectLabel + (english ? ': ' : '：') + topic.projectTitle), document.createTextNode(' — '));
       }
+      paragraph.append(document.createTextNode(description));
+      if (topic.support) paragraph.append(document.createTextNode(' ' + topic.support));
+      if (topic.application) paragraph.append(document.createTextNode(' ' + topic.application));
+      article.append(element('h3', '', topic.title), paragraph);
+      if (topic.pending) article.classList.add('topic-pending');
       return article;
     }));
   }
 
   if (content.research?.length) {
-    document.querySelector('#research-list').replaceChildren(...content.research.map(item => {
+    const entries = [];
+    for (const item of content.research) {
       const row = element('article', 'research-row');
       const details = element('div');
       details.append(element('h3', '', item.title), element('p', '', item.description));
       const link = externalLink(labels.readMore, item.url);
       if (link) details.append(link);
-      row.append(element('span', 'research-type', item.type || '研究'), details);
+      row.append(details);
+      entries.push(row);
+    }
+    document.querySelector('#research-list').replaceChildren(...entries);
+  }
+
+  if (content.workingPapers?.length) {
+    const papers = content.workingPapers.flatMap(group => group.papers);
+    const entries = papers.map((paper, index) => {
+        const item = element('article', 'research-row working-paper');
+        if (index === 0) item.id = 'working-papers';
+        const title = element('h3');
+        title.append((!english && externalLink(paper.title, paper.url, 'paper-title-link')) || document.createTextNode(paper.title));
+        item.append(title);
+        if (!english) return item;
+        const metadata = element('p', 'working-paper-meta');
+        metadata.append(document.createTextNode('(with '));
+        paper.coauthors.forEach((author, index) => {
+          if (index) metadata.append(document.createTextNode(index === paper.coauthors.length - 1 ? ' and ' : ', '));
+          metadata.append(externalLink(author.name, author.url) || document.createTextNode(author.name));
+        });
+        metadata.append(document.createTextNode(')'));
+        if (paper.status) {
+          metadata.append(document.createTextNode(' · '));
+          const status = externalLink('', paper.url, 'paper-status') || element('span', 'paper-status');
+          const emphasis = element('em');
+          emphasis.append(element('strong', '', paper.status));
+          status.append(emphasis);
+          metadata.append(status);
+        }
+        item.append(metadata);
+        if (paper.links?.length) {
+          const resources = element('p', 'working-paper-resources');
+          for (const resource of paper.links) {
+            const link = externalLink(resource.label, resource.url);
+            if (link) resources.append(link);
+          }
+          if (resources.childElementCount) item.append(resources);
+        }
+        return item;
+    });
+    document.querySelector('#research-list').append(...entries);
+  }
+
+  if (content.publications?.length) {
+    document.querySelector('#outputs-list').replaceChildren(...content.publications.map(paper => {
+      const row = element('article', 'publication-row');
+      const heading = element('h3');
+      const title = (!english && paper.titleZh) || paper.title;
+      heading.append(externalLink(title, paper.url, 'publication-title-link') || document.createTextNode(title));
+      const authors = element('p', 'publication-authors', paper.authors.join(', '));
+      const citation = element('p', 'publication-citation');
+      citation.append(document.createTextNode(paper.year + ' · '), element('em', '', paper.venue));
+      if (paper.citation) citation.append(document.createTextNode(' ' + paper.citation));
+      row.append(heading, authors, citation);
       return row;
     }));
   }
@@ -134,26 +233,45 @@
     team.className = 'member-list';
     const renderMember = person => {
       const member = element('article', 'member');
+      const displayName = english && person.englishName ? person.englishName : person.name;
+      let portrait;
       if (person.photo && /^(assets\/)[a-zA-Z0-9_./-]+$/.test(person.photo)) {
-        const portrait = element('img', 'member-portrait');
+        portrait = element('img', 'member-portrait');
         portrait.src = person.photo;
-        portrait.alt = person.name;
+        portrait.alt = displayName;
         portrait.loading = 'lazy';
         portrait.width = 352;
         portrait.height = 352;
         if (person.photoPosition) portrait.style.objectPosition = person.photoPosition;
-        member.append(portrait);
       } else {
-        const placeholder = element('div', 'member-portrait-placeholder', person.name.slice(0, 1));
-        placeholder.setAttribute('aria-hidden', 'true');
-        member.append(placeholder);
+        portrait = element('div', 'member-portrait-placeholder', person.name.slice(0, 1));
+        portrait.setAttribute('aria-hidden', 'true');
+      }
+      const portraitLink = externalLink('', person.url, 'member-portrait-link');
+      if (portraitLink) {
+        portraitLink.setAttribute('aria-label', english ? displayName + ' — personal website (opens in a new tab)' : '個人網站：' + displayName + '（另開新分頁）');
+        portraitLink.append(portrait);
+        member.append(portraitLink);
+      } else {
+        member.append(portrait);
       }
       const info = element('div', 'member-info');
       info.append(element('h4', '', english && person.englishName ? person.englishName : person.name));
       if (person.englishName) info.append(element('p', 'member-english', english ? person.name : person.englishName));
-      info.append(element('p', 'member-role', person.role), element('p', 'member-interests', person.interests));
-      const link = externalLink(labels.personalPage, person.url);
-      if (link) info.append(link);
+      const badges = element('div', 'member-links');
+      const websiteBadge = memberBadge((english ? 'Website' : '網站') + ' — ' + displayName, person.url, 'website');
+      if (person.email) {
+        const emailBadge = memberBadge('Email — ' + displayName, 'mailto:' + person.email, 'email');
+        if (emailBadge) badges.append(emailBadge);
+      }
+      if (websiteBadge) badges.append(websiteBadge);
+      if (person.github) {
+        const githubBadge = memberBadge('GitHub — ' + displayName, person.github, 'github');
+        if (githubBadge) badges.append(githubBadge);
+      }
+      if (badges.childElementCount) info.append(badges);
+      const interestsClass = 'member-interests' + (person.interestsSpacing === 'one-line' ? ' member-interests-one-line' : person.interestsSpacing === 'two-lines' ? ' member-interests-spaced' : '');
+      info.append(element('p', 'member-role', person.role), element('p', interestsClass, person.interests));
       member.append(info);
       return member;
     };

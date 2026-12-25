@@ -1,0 +1,40 @@
+# 官網內容來源
+
+研究群名稱、成員名單及其歸屬依使用者提供資訊。研究主題簡介依使用者提供的計畫整理；原始 PDF 不隨網站發布。
+
+## 研究主題
+
+- 原住民族政治代表：計畫名稱 “Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats” 由使用者提供。摘要依原住民族研究專案計畫整理，呈現代表宣稱、分配政治、身分邊界及研究方法，不公開申請個資或預算。
+- 政治對立與民主韌性：計畫名稱 “Less Polarized, Less Democratic? Citizens’ Causal Accounts of Partisan Conflict” 與伯明罕大學政府學院、經濟系研究基金的說明由使用者提供。方法依計畫內容呈現開放式調查、因果圖編碼及跨國實驗。
+
+  單位英文名稱參照伯明罕大學官方頁面的 [School of Government](https://www.birmingham.ac.uk/about/college-of-social-sciences/school-of-government) 與 [Department of Economics](https://www.birmingham.ac.uk/about/college-of-social-sciences/department-of-economics)。
+- 民粹論述與城鄉分歧：中英文計畫名稱「民粹論述的城鄉裂解：菁英怎麼說，選民怎麼聽」／“The Geography of Populist Rhetoric: Elite Communication and Voter Perception”、NSTC–CSIC 2027–2028 年雙邊人員交流計畫及「申請中」狀態由使用者提供。摘要呈現跨國國會言說與調查實驗設計。
+- 語言模型與調查研究：計畫名稱 “Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences” 與 University of Birmingham IDAS Internship Fund 的研究助理實習支持說明由使用者提供。摘要依方法規劃文件整理開放式回答編碼、合成受訪者、真人基準檢驗與多代理人模擬。
+
+## 成員個人網站與照片
+
+- 廖彥傑：[個人網站](https://davidycliao.github.io/)
+
+- 梁貴評：[個人網站](https://royliang12.github.io/)
+- 賴禹融：[個人網站](https://you28008841.github.io/stanleylai.github.io/)
+- Li Tang：[個人網站](https://litangmacro.github.io/)
+- Edoardo Alberto Viganò：[個人網站](https://eavigano.github.io/)
+- Javier Martínez-Cantó：[個人網站](https://javiermcanto.es/en/)、[研究頁](https://javiermcanto.es/en/research/)
+
+## 已出版研究成果
+
+研究成果收錄 Yen-Chieh Liao、Li Tang、Edoardo Alberto Viganò 與 Javier Martínez-Cantó 在 2022–2026 年已出版的期刊論文，共 25 筆，共同著作不重複列出。題名、作者、卷期與年份依出版社及學術機構紀錄核對；有正式卷期者採卷期年，尚未編入卷期的正式線上出版論文採線上出版年。完整來源見 [PUBLICATION-SOURCES.md](PUBLICATION-SOURCES.md)。
+
+## 會議發表
+
+研究動態以單一清單呈現三筆會議消息，題名、共同作者與論文連結均由使用者提供。
+
+Knocking on the Wrong Door 依使用者指定列為 2026 年 EPSA 與 APSA 會議發表，未列審稿狀態。會議全名依 [EPSA 2026 官方頁面](https://www.eps-academic.org/conference-2026)與 [APSA 2026 官方頁面](https://connect.apsanet.org/apsa2026/)核對。梁貴評的兩筆 2027 年會議消息依使用者提供內容整理。
+
+Javier 的 IPP–CSIC 中文譯名依使用者指定，英文使用其提供的全名。單位關係亦參照 [IPP 官方簡介](https://ipp.csic.es/en/welcome-ipp)。
+
+中文版國際成員單位採中文名稱：伯明罕大學參照[臺大國際事務處](https://oia.ntu.edu.tw/agreement/country/school/5689)；馬德里卡洛斯三世大學參照[政大交換學校紀錄](https://european.nccu.edu.tw/upload/23/doc/25175/%E9%BB%83%E2%97%8B%E7%A6%8E_%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%AC%E5%BE%B7%E9%87%8C%E5%8D%A1%E6%B4%9B%E6%96%AF%E4%B8%89%E4%B8%96%E5%A4%A7%E5%AD%B8.pdf)。
+
+Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人網站（賴禹融的照片為其頁面內嵌圖片）。Email 與個人 GitHub 連結採已核實的公開資料；賴禹融的 Email 由使用者提供。Logo 使用使用者提供的 P²D Brand Kit。版面風格參考 [Politics and Data](https://politics-and-data.com/)，未使用其團隊成員資料、文案或視覺素材。
+
+核對日期：2026-12-25。職務可能變動，個人網站為最新資訊來源。

@@ -1,52 +1,39 @@
-# P²D｜政治、政策與資料研究群
+# Website development
 
-為 [ppd-ntu](https://github.com/ppd-ntu) 準備的中英雙語官網初版。使用 HTML、CSS 與 JavaScript，無套件依賴或建置步驟。
+The website source and bilingual introduction are maintained at https://github.com/ppd-ntu/ppd-ntu.github.io . GitHub Pages publishes the `website/` directory using the Deploy PPD website workflow.
 
-網站包含研究群簡介、四個研究主題的版型、成員研究選摘、七位成員與圓形照片及個人網站連結。四個研究主題已依提供的研究計畫整理；首頁明確說明是以臺大國發所為基地的非正式研究群。目前隱藏初稿提示；如需內部檢閱，可將 preview 設為 true。
+## Preview
 
-## 本機預覽
-
-直接以瀏覽器開啟 `website/index.html`，或在此資料夾執行：
+Run from this folder:
 
 ```sh
 python3 -m http.server 8080 --bind 127.0.0.1 --directory website
 ```
 
-再開啟 `http://127.0.0.1:8080`。
+Open http://127.0.0.1:8080/ . Use the language switch or add `?lang=en` for English.
 
-## 更新內容
+## Current content
 
-中文內容修改 `website/site-content.js`，英文內容修改 `website/site-content.en.js`。網站以 `?lang=en` 切換英文，預設顯示繁體中文：
+The introduction identifies P²D as an informal research group based at GIND, College of Social Sciences, National Taiwan University, and links each institution to its official website. Collaborators are in Taiwan, Italy, Spain and the United Kingdom. The hero reads “P²D RESEARCH GROUP @ NTU” and layers the previous right-side illustration over the faint network field.
 
-- `heroIntro`、`aboutDescription`、`aboutNote`：首頁與簡介。
-- `topics`：研究主題，每筆包含 `title`、`description`，可加 `question`、`methods`。`pending: true` 為待補狀態。
-- `research`：真實成果或消息，每筆包含 `type`、`title`、`description`、`url`。
-- `members`：成員，每筆包含 `name`、`englishName`、`group`、`role`、`interests`、`url`。
-- `contact`：聯絡說明、按鈕文字與網址，支援 `mailto:`。
-- `preview`：正式資料確認後改為 `false`，隱藏初稿提示。
+The team categories are parallel: Taiwan Research Members and International Research Members. There are six displayed members, with three people per desktop row and 120px circular portraits. The international members are Li Tang, Edoardo Alberto Viganò and Javier Martínez-Cantó. Li Tang uses the photo supplied by the user. Email, website and verified GitHub badges appear directly below each name, before the affiliation. All six Email links are supplied or publicly verified.
 
-主標題及區塊標題位於 `website/index.html`；基本樣式位於 `website/styles.css`，圓形照片位於 `website/portraits.css`，品牌與參考版型位於 `website/brand-theme.css`。顯示文字不會插入原始 HTML；外部連結僅允許 HTTP、HTTPS 與 mailto。
+International affiliations are translated into Chinese on the Chinese page; Javier’s affiliation uses full institution names without a parenthetical abbreviation. Portraits have a pale gray ring and soft glow, bounce gently on hover and open the member’s website in a new tab. Reduced-motion preferences disable the animation. Li Tang and Edoardo’s interest paragraphs each have one line of extra space above them in both languages.
 
-品牌 Logo 與圖示使用使用者提供的 P²D Brand Kit 原始素材；未重畫或改色。網站使用系統字體及本地 SVG，不需 API 金鑰，也不載入外部字體、追蹤碼或遠端程式庫。
+Research Updates is a single list, with no year or theme group headings. It contains three conference notices (2026 EPSA/APSA and two 2027 presentations). No working-paper entries are currently displayed. No R&R label is displayed for Knocking on the Wrong Door.
 
-## 內容來源與狀態
+Research Outputs is a separate section with 25 unique published journal articles from 2022–2026 by Yen-Chieh Liao, Li Tang, Edoardo Alberto Viganò and Javier Martínez-Cantó. Shared papers appear once. See PUBLICATION-SOURCES.md for citation metadata and verification links. Uses journal issue years when assigned, otherwise formal online-publication years.
 
-研究主題摘要來自使用者提供的研究計畫與方法規劃文件。網站以研究問題與規劃中的方法呈現，未宣稱計畫已獲補助或已完成。原始申請書、個人聯絡資料、預算及內部研究細節均未放入網站。
+No private donation record or original source proposal is included.
 
-成員名單與分組由使用者提供，研究簡介依各人的公開個人網站整理。Li Tang 的姓名依使用者提供的團隊截圖與個人網站。Slava Jankin 的單位依使用者指定列為英國 ESRC。公開成果連結至出版社頁面。
+Research Projects shows each of the four themes as a heading and a single paragraph with the supplied project name, summary, methods and relevant support or application note. The first uses the NSTC project label. The second credits University of Birmingham School of Government and Department of Economics research funds. The third marks the 2027–2028 NSTC–CSIC personnel-exchange application as in progress. The fourth credits the user-supplied IDAS Internship Fund name for research assistant internship support. Project labels are set per theme. There are no expandable bars.
 
-詳見 `CONTENT-SOURCES.md`。
+## Edit
 
-## GitHub 與部署
+- Chinese copy: `website/site-content.js`
+- English copy: `website/site-content.en.js`
+- Page structure and rendering: `website/index.html`, `website/app.js`
+- Styles: `website/styles.css`, `website/portraits.css`, `website/brand-theme.css`
+- Original brand assets and member photos: `website/assets/`
 
-建議新官網庫命名為 `ppd-ntu.github.io`。目前只完成本機檔案，尚未建立遠端庫、推送或部署；現有 GitHub 連線尚未取得 `ppd-ntu` 存取權。
-
-取得目標庫存取權後，將本資料夾的檔案放入該庫，保留 `.github/workflows/pages.yml`。在 Settings → Pages 將 Source 設為 GitHub Actions。推送 `main` 中的網站變更，或手動執行 Deploy PPD website，即可部署。既有庫若已設定 Pages，先沿用其部署設定。
-
-部署流程只上傳 `website/`。請保留既有庫的其他檔案。
-
-部署流程改編自 [GitHub 官方靜態網站範本](https://github.com/actions/starter-workflows/blob/main/pages/static.yml)。
-
-## 驗證
-
-已檢查 JavaScript 語法、本地素材、桌面與手機版及手機選單。GitHub Actions 需在推送並啟用 Pages 後才能驗證。
+Changes to `website/` on `main` trigger the GitHub Pages deployment. The workflow can also be run manually from GitHub Actions.

@@ -1,127 +1,448 @@
-// Public website content. Keep preview true until remaining details are confirmed.
 window.PPD_CONTENT = {
-  preview: false,
-  title: 'P²D｜政治、政策與資料研究群',
-  description: 'P²D 是以國立臺灣大學國家發展研究所為基地的非正式研究群，與義大利、西班牙及英國的研究成員合作。',
-  heroIntro: '政治、政策與資料研究群（P²D）是一個以國立臺灣大學國家發展研究所為基地的非正式研究群，合作成員來自義大利、西班牙與英國。',
-  aboutDescription: '我們從國立臺灣大學國家發展研究所出發，連結義大利、西班牙與英國的合作成員，運用文本、調查與多元資料，研究政治代表、社會分歧與公共治理。',
-  aboutNote: '從研究問題出發，讓理論、資料與方法彼此對話。',
-  topics: [
+  "preview": false,
+  "title": "P²D｜政治、政策與資料研究群",
+  "description": "P²D 是以國立臺灣大學社會科學院國家發展研究所為基地的非正式研究群，匯聚來自臺灣、義大利、西班牙與英國的研究成員。",
+  "heroIntro": "結合大語言模型、調查研究與計算方法，探索政治代表、政治對立、城鄉分歧與民主治理。",
+  "aboutDescription": "政治、政策與資料研究群（P²D）是一個以國立臺灣大學社會科學院國家發展研究所為基地的非正式研究群，匯聚來自臺灣、義大利、西班牙與英國的研究成員。",
+  "aboutNote": "我們以學術合作與專業交流為核心，連結政治研究、公共政策與資料方法的互補專長，透過研究討論、方法分享與資源交流，發展跨國比較研究及共同研究計畫。",
+  "topics": [
     {
-      title: '原住民族政治代表',
-      description: '探討原住民族的政治代表、資源分配與身分邊界，追問誰被代表、資源流向何處。',
-      question: '代表宣稱與實際資源分配是否指向相同群體？當身分與制度邊界改變時，政治菁英如何回應？',
-      methods: '規劃結合立法文本分析、地方資源分配追蹤資料與政治菁英訪談。'
+      "title": "原住民族政治代表",
+      "description": "探討原住民族的政治代表、資源分配與身分邊界，追問誰被代表、資源流向何處。",
+      "question": "代表宣稱與實際資源分配是否指向相同群體？當身分與制度邊界改變時，政治菁英如何回應？",
+      "methods": "規劃結合立法文本分析、地方資源分配追蹤資料、專家調查設計與錨點校準。",
+      "projectTitle": "Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats",
+      "projectLabel": "國科會計畫"
     },
     {
-      title: '政治對立與民主韌性',
-      description: '研究公民如何解釋政治對立，以及跨陣營誤解如何連結民主態度。',
-      question: '對政治對立的不同解釋，如何連結敵意與民主態度？校正跨陣營的誤解，能否改變公民的看法？',
-      methods: '規劃運用開放式調查、因果圖編碼與跨國調查實驗。'
+      "title": "政治對立與民主韌性",
+      "description": "研究公民如何解釋政治對立，以及跨陣營誤解如何連結民主態度。",
+      "question": "對政治對立的不同解釋，如何連結敵意與民主態度？校正跨陣營的誤解，能否改變公民的看法？",
+      "methods": "規劃運用開放式調查、因果圖編碼與跨國調查實驗。",
+      "projectLabel": "研究計畫",
+      "projectTitle": "Less Polarized, Less Democratic? Citizens’ Causal Accounts of Partisan Conflict",
+      "support": "研究支持：英國伯明罕大學政府學院與經濟系研究基金。"
     },
     {
-      title: '民粹論述與城鄉分歧',
-      description: '比較臺灣與歐洲的國會言說，研究民粹論述如何連結城鄉與地域分歧。',
-      question: '地方與城鄉的政治表述，如何連結反菁英與人民中心的論述？制度誘因又如何影響政治人物的言說？',
-      methods: '規劃結合跨語言文本測量、人工標註與跨國調查實驗設計。'
+      "title": "民粹論述與城鄉分歧",
+      "description": "比較臺灣與歐洲的國會言說，研究民粹論述如何連結城鄉與地域分歧。",
+      "question": "地方與城鄉的政治表述，如何連結反菁英與人民中心的論述？制度誘因又如何影響政治人物的言說？",
+      "methods": "規劃結合跨語言文本測量、人工標註與跨國調查實驗設計。",
+      "projectLabel": "研究計畫",
+      "projectTitle": "民粹論述的城鄉裂解：菁英怎麼說，選民怎麼聽",
+      "application": "申請中：NSTC–CSIC 2027–2028 年雙邊人員交流計畫。"
     },
     {
-      title: '語言模型與調查研究',
-      description: '以真人資料檢驗語言模型，探索開放式回答編碼、合成受訪者與多代理人模擬的能力及限制。',
-      question: '如何以人工編碼與真人實驗為基準，檢驗模型輸出的效度？在不同語言與政治脈絡中，模型的表現與限制為何？',
-      methods: '規劃結合在地部署的開源權重模型、參數高效微調與真人資料基準檢驗。'
+      "title": "語言模型與調查研究",
+      "description": "以真人資料檢驗語言模型，探索開放式回答編碼、合成受訪者與多代理人模擬的能力及限制。",
+      "question": "如何以人工編碼與真人實驗為基準，檢驗模型輸出的效度？在不同語言與政治脈絡中，模型的表現與限制為何？",
+      "methods": "規劃結合在地部署的開源權重模型、參數高效微調與真人資料基準檢驗。",
+      "projectLabel": "研究計畫",
+      "projectTitle": "Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences",
+      "support": "研究助理實習支持：英國伯明罕大學 IDAS Internship Fund。"
     }
   ],
-  research: [
+  "research": [
     {
-      type: '預定會議發表 · 2027',
-      title: 'Masking the Slogan: Measuring Formulaic State Language in Corporate Reports with Language Models',
-      description: '梁貴評（Gui Ping Liang）。預定於 Asian Political Methodology Meeting（Asian PolMeth 2027）以海報形式發表；香港，2027 年 1 月 8–9 日。',
-      url: 'https://royliang12.github.io/research/'
+      "type": "預定會議發表 · 2027",
+      "title": "Masking the Slogan: Measuring Formulaic State Language in Corporate Reports with Language Models",
+      "description": "梁貴評（Gui Ping Liang）。預定於 Asian Political Methodology Meeting（Asian PolMeth 2027）以海報形式發表；香港，2027 年 1 月 8–9 日。",
+      "url": "https://royliang12.github.io/research/"
     },
     {
-      type: '預定會議發表 · 2027',
-      title: 'Distance That Divides: Interest versus Ideology in European Parliament Defection on China Economic Votes',
-      description: '梁貴評（Gui Ping Liang）。預定於第 84 屆 Midwest Political Science Association Annual Conference（MPSA 2027）進行 panel presentation；芝加哥，2027 年 4 月 1–4 日。',
-      url: 'https://royliang12.github.io/research/'
+      "type": "預定會議發表 · 2027",
+      "title": "Distance That Divides: Interest versus Ideology in European Parliament Defection on China Economic Votes",
+      "description": "梁貴評（Gui Ping Liang）。預定於第 84 屆 Midwest Political Science Association Annual Conference（MPSA 2027）進行 panel presentation；芝加哥，2027 年 4 月 1–4 日。",
+      "url": "https://royliang12.github.io/research/"
     },
     {
-      type: '成員論文 · 2026',
-      title: '選制改革與地理導向的國會監督',
-      description: 'Li Tang 與 Yen-Chieh Liao 合著。以臺灣立法院為研究場域，討論選舉制度改革與地域導向的監督。刊於 Electoral Studies。',
-      url: 'https://www.sciencedirect.com/science/article/pii/S0261379425001325'
-    },
-    {
-      type: '成員論文 · 2025',
-      title: '政黨立場的認知落差與民主滿意度',
-      description: 'Royce Carroll、Yen-Chieh Liao 與 Li Tang 合著。分析選民對政黨立場的認知、代表感受與民主滿意度之間的關聯。刊於 Political Science Research and Methods。',
-      url: 'https://doi.org/10.1017/psrm.2024.48'
+      "type": "會議發表 · 2026",
+      "title": "Knocking on the Wrong Door: Partisan Canvassing and Asymmetric Belief Updating in Britain.",
+      "description": "與 Li Tang 合著。2026 年會議發表：European Political Science Association（EPSA）Annual Conference；American Political Science Association（APSA）Annual Meeting & Exhibition。",
+      "url": "https://www.dropbox.com/scl/fi/g06t09yxv2rr6jhyq43cj/Canvassing_and_misperception.pdf?rlkey=h8gcnllltoqcntvot8fmew0rz&st=jxcxu9zr&dl=0"
     }
   ],
-  members: [
+  "workingPapers": [],
+  "members": [
     {
-      name: '廖彥傑',
-      englishName: 'Yen-Chieh Liao',
-      group: '研究成員',
-      role: '國立臺灣大學國家發展研究所',
-      interests: '政治代表、政治行為與計算社會科學。',
-      url: 'https://davidycliao.github.io/',
-      photo: 'assets/portraits/liao.png'
+      "name": "廖彥傑",
+      "englishName": "Yen-Chieh Liao",
+      "group": "臺灣研究成員",
+      "role": "國立臺灣大學國家發展研究所",
+      "interests": "政治代表、政治行為與計算社會科學。",
+      "url": "https://davidycliao.github.io/",
+      "photo": "assets/portraits/liao.png",
+      "email": "davidycliao@gmail.com",
+      "github": "https://github.com/davidycliao"
     },
     {
-      name: '梁貴評',
-      photo: 'assets/portraits/liang.jpg',
-      englishName: 'Gui Ping Liang',
-      group: '研究成員',
-      role: '國立臺灣大學國家發展研究所',
-      interests: '關注政治語言與態度的測量，運用語言模型與文本分析研究中國相關的企業論述及立法行為。',
-      url: 'https://royliang12.github.io/'
+      "name": "梁貴評",
+      "photo": "assets/portraits/liang.jpg",
+      "englishName": "Gui Ping Liang",
+      "group": "臺灣研究成員",
+      "role": "國立臺灣大學國家發展研究所",
+      "interests": "關注政治語言與態度的測量，運用語言模型與文本分析研究中國相關的企業論述及立法行為。",
+      "url": "https://royliang12.github.io/",
+      "email": "royliang1225@gmail.com",
+      "github": "https://github.com/royliang12"
     },
     {
-      name: '賴禹融',
-      photo: 'assets/portraits/lai.jpg',
-      englishName: 'Stanley Lai',
-      group: '研究成員',
-      role: '國立臺灣大學國家發展研究所',
-      interests: '關注比較政治制度、中國政治與政府回應，探討不同制度下政治參與如何連結政策回應。',
-      url: 'https://you28008841.github.io/stanleylai.github.io/'
+      "name": "賴禹融",
+      "photo": "assets/portraits/lai.jpg",
+      "englishName": "Stanley Lai",
+      "group": "臺灣研究成員",
+      "role": "國立臺灣大學國家發展研究所",
+      "interests": "關注比較政治制度、中國政治與政府回應，探討不同制度下政治參與如何連結政策回應。",
+      "url": "https://you28008841.github.io/stanleylai.github.io/",
+      "email": "larry901210@gmail.com"
     },
     {
-      name: 'Li Tang',
-      photo: 'assets/portraits/tang.jpg',
-      group: '國際研究成員',
-      role: 'University of Birmingham',
-      interests: '研究信念與意見如何形成，並結合行為總體經濟學與比較政治的視角。',
-      url: 'https://litangmacro.github.io/'
+      "name": "Li Tang",
+      "photo": "assets/portraits/tang-user.png",
+      "group": "國際研究成員",
+      "role": "英國伯明罕大學",
+      "interests": "研究信念與意見如何形成，並結合行為總體經濟學與比較政治的視角。",
+      "url": "https://litangmacro.github.io/",
+      "email": "LiTang.Econ@gmail.com",
+      "interestsSpacing": "one-line"
     },
     {
-      name: 'Edoardo Alberto Viganò',
-      photo: 'assets/portraits/vigano.jpg',
-      group: '國際研究成員',
-      role: 'Universidad Carlos III de Madrid',
-      interests: '研究政治代表、選舉制度、政黨與政治暴力，並關注因果推論與量化文本分析。',
-      url: 'https://eavigano.github.io/'
+      "name": "Edoardo Alberto Viganò",
+      "photo": "assets/portraits/vigano.jpg",
+      "group": "國際研究成員",
+      "role": "西班牙馬德里卡洛斯三世大學",
+      "interests": "研究政治代表、選舉制度、政黨與政治暴力，並關注因果推論與量化文本分析。",
+      "url": "https://eavigano.github.io/",
+      "email": "eaviganoac@gmail.com",
+      "interestsSpacing": "one-line"
     },
     {
-      name: 'Javier Martínez-Cantó',
-      photo: 'assets/portraits/javier.jpg',
-      group: '國際研究成員',
-      role: 'IPP–CSIC',
-      interests: '研究政治代表、政黨與議會，關注極右政黨的興起，以及聯邦制度下的權力分配。',
-      url: 'https://javiermcanto.es/en/'
-    },
-    {
-      name: 'Slava Jankin',
-      photo: 'assets/portraits/jankin.jpg',
-      group: '國際研究成員',
-      role: 'Economic and Social Research Council (ESRC), UK',
-      interests: '關注人工智慧與民主治理，結合政治資訊處理、透明測量與資料科學研究公共制度。',
-      url: 'https://sjankin.com/'
+      "name": "Javier Martínez-Cantó",
+      "photo": "assets/portraits/javier.jpg",
+      "group": "國際研究成員",
+      "role": "西班牙高等科學研究理事會—公共政策與公共物品研究所",
+      "interests": "研究政治代表、政黨與議會，關注極右政黨的興起，以及聯邦制度下的權力分配。",
+      "url": "https://javiermcanto.es/en/",
+      "email": "javiermcanto@csic.es"
     }
   ],
-  contact: {
-    description: '歡迎探索 P²D 的研究與開放專案。研究合作與交流可透過成員個人網站的聯絡方式洽詢。',
-    label: '前往 P²D GitHub',
-    url: 'https://github.com/ppd-ntu'
-  }
+  "contact": {
+    "description": "歡迎探索 P²D 的研究與開放專案。研究合作與交流可透過成員個人網站的聯絡方式洽詢。",
+    "label": "前往 P²D GitHub",
+    "url": "https://github.com/ppd-ntu"
+  },
+  "aboutDescriptionParts": [
+    "政治、政策與資料研究群（P²D）是一個以",
+    {
+      "text": "國立臺灣大學",
+      "url": "https://www.ntu.edu.tw/"
+    },
+    {
+      "text": "社會科學院",
+      "url": "https://coss.ntu.edu.tw/"
+    },
+    {
+      "text": "國家發展研究所",
+      "url": "https://www.nd.ntu.edu.tw/"
+    },
+    "為基地的非正式研究群，匯聚來自臺灣、義大利、西班牙與英國的研究成員。"
+  ],
+  "publications": [
+    {
+      "title": "Aliança Catalana and Vox in Catalonia: united in nativism, divided by the nation",
+      "authors": [
+        "Javier Martínez-Cantó",
+        "Julià Tudó-Cisquella"
+      ],
+      "year": 2026,
+      "venue": "Regional & Federal Studies",
+      "citation": "36(5), 915–941",
+      "url": "https://doi.org/10.1080/13597566.2025.2581974"
+    },
+    {
+      "title": "Central Bank Communication and House Price Expectations",
+      "authors": [
+        "Carola Binder",
+        "Pei Kuang",
+        "Li Tang"
+      ],
+      "year": 2026,
+      "venue": "Journal of the European Economic Association",
+      "citation": "24(2), 769–799",
+      "url": "https://doi.org/10.1093/jeea/jvaf042"
+    },
+    {
+      "title": "Electoral systems and geographically targeted oversight: Evidence from the Taiwan Legislative Yuan",
+      "authors": [
+        "Yen-Chieh Liao",
+        "Li Tang"
+      ],
+      "year": 2026,
+      "venue": "Electoral Studies",
+      "citation": "99, 103026",
+      "url": "https://doi.org/10.1016/j.electstud.2025.103026"
+    },
+    {
+      "title": "Geographical representation and re-selection prospects in party-centred contexts",
+      "authors": [
+        "Edoardo Alberto Viganò"
+      ],
+      "year": 2026,
+      "venue": "Journal of Elections, Public Opinion and Parties",
+      "citation": "36(2), 320–343",
+      "url": "https://doi.org/10.1080/17457289.2024.2443679"
+    },
+    {
+      "title": "Macroprudential policy and housing market expectations",
+      "authors": [
+        "Pei Kuang",
+        "Kaushik Mitra",
+        "Li Tang",
+        "Shihan Xie"
+      ],
+      "year": 2026,
+      "venue": "European Economic Review",
+      "citation": "181, 105191",
+      "url": "https://doi.org/10.1016/j.euroecorev.2025.105191"
+    },
+    {
+      "title": "Reduced incentives, reduced party unity: Evidence from parliamentary speeches",
+      "authors": [
+        "Francesco Bromo",
+        "Paride Carrara",
+        "Paolo Gambacciani",
+        "Edoardo Alberto Viganò"
+      ],
+      "year": 2026,
+      "venue": "Party Politics",
+      "citation": "OnlineFirst",
+      "url": "https://doi.org/10.1177/13540688261427363"
+    },
+    {
+      "title": "The implementation of decentralisation reforms in multi-level systems",
+      "authors": [
+        "Javier Martínez-Cantó",
+        "Jorge M. Fernandes"
+      ],
+      "year": 2026,
+      "venue": "Journal of European Public Policy",
+      "citation": "33(3), 907–935",
+      "url": "https://doi.org/10.1080/13501763.2024.2448513"
+    },
+    {
+      "title": "(Mis)perception of party congruence and satisfaction with democracy",
+      "authors": [
+        "Royce Carroll",
+        "Yen-Chieh Liao",
+        "Li Tang"
+      ],
+      "year": 2025,
+      "venue": "Political Science Research and Methods",
+      "citation": "13(4), 885–902",
+      "url": "https://doi.org/10.1017/psrm.2024.48"
+    },
+    {
+      "title": "Are survey stock price forecasts anchored by fundamental forecasts? A long-run perspective",
+      "authors": [
+        "Pei Kuang",
+        "Li Tang",
+        "Renbin Zhang",
+        "Tongbin Zhang"
+      ],
+      "year": 2025,
+      "venue": "Economic Theory",
+      "citation": "79, 657–685",
+      "url": "https://doi.org/10.1007/s00199-024-01597-2"
+    },
+    {
+      "title": "Bureaucratic ‘Reinterpretation’ of Leaders’ Ideologies: A Case Study of People’s Daily’s Commentary on Xi Jinping Thought on Diplomacy",
+      "titleZh": "官僚「再詮釋」領導人意識形態：以《人民日報》習近平外交思想的評論為例",
+      "authors": [
+        "Yi-nung Tsai",
+        "Yen-Chieh Liao"
+      ],
+      "year": 2025,
+      "venue": "Mainland China Studies / 中國大陸研究",
+      "citation": "68(1), 91–128",
+      "url": "https://doi.org/10.30389/MCS.202503_68(1).0003"
+    },
+    {
+      "title": "Catalysts for progress? Mapping policy insights from energy research",
+      "authors": [
+        "Brian Boyle",
+        "Yen-Chieh Liao",
+        "Sarah King",
+        "Robin Rauner",
+        "Stefan Müller"
+      ],
+      "year": 2025,
+      "venue": "Energy Research & Social Science",
+      "citation": "121, 103955",
+      "url": "https://doi.org/10.1016/j.erss.2025.103955"
+    },
+    {
+      "title": "Do new participatory rights attract more party members? Evidence from Germany",
+      "authors": [
+        "Javier Martínez-Cantó"
+      ],
+      "year": 2025,
+      "venue": "Party Politics",
+      "citation": "31(2), 275–286",
+      "url": "https://doi.org/10.1177/13540688241306736"
+    },
+    {
+      "title": "Electoral reform and fragmented polarization: New evidence from Taiwan legislative roll calls",
+      "authors": [
+        "Yen-Chieh Liao"
+      ],
+      "year": 2025,
+      "venue": "Legislative Studies Quarterly",
+      "citation": "50(1), 3–21",
+      "url": "https://doi.org/10.1111/lsq.12459"
+    },
+    {
+      "title": "Geographical Representation on the Floor: Parliamentary Rules and Legislative Speeches in Party‐Centered Contexts",
+      "authors": [
+        "Edoardo Alberto Viganò"
+      ],
+      "year": 2025,
+      "venue": "Legislative Studies Quarterly",
+      "citation": "50(4), e70032",
+      "url": "https://doi.org/10.1111/lsq.70032"
+    },
+    {
+      "title": "Introducing the Archive of Interwar Europe Election Data & Assemblies (AIEEDA)",
+      "authors": [
+        "Lea Kaftan",
+        "Bruno Della Sala",
+        "Olga Jerjomina",
+        "Stefan Stojkovic",
+        "Edoardo Alberto Viganò",
+        "Nils-Christian Bormann"
+      ],
+      "year": 2025,
+      "venue": "Scientific Data",
+      "citation": "12, 630",
+      "url": "https://doi.org/10.1038/s41597-025-04969-y"
+    },
+    {
+      "title": "Navigating fiscal fog: Household expectations in an uncertain fiscal environment",
+      "authors": [
+        "Junjie Guo",
+        "Li Tang",
+        "Shihan Xie",
+        "Penghui Yin"
+      ],
+      "year": 2025,
+      "venue": "Journal of Economic Behavior & Organization",
+      "citation": "240, 107321",
+      "url": "https://doi.org/10.1016/j.jebo.2025.107321"
+    },
+    {
+      "title": "Political violence and anti-system voting in interwar Italy",
+      "authors": [
+        "Edoardo Alberto Viganò",
+        "Bruno Della Sala",
+        "Stefan Stojkovic",
+        "Nils-Christian Bormann"
+      ],
+      "year": 2025,
+      "venue": "Journal of Peace Research",
+      "citation": "62(5), 1581–1596",
+      "url": "https://doi.org/10.1177/00223433251347763"
+    },
+    {
+      "title": "Electoral Incentives and Geographical Representation: Evidence from an Italian Electoral Reform",
+      "authors": [
+        "Edoardo Alberto Viganò"
+      ],
+      "year": 2024,
+      "venue": "Legislative Studies Quarterly",
+      "citation": "49(2), 257–287",
+      "url": "https://doi.org/10.1111/lsq.12418"
+    },
+    {
+      "title": "Los Gobiernos de las diputaciones provinciales de España: composición e ideología",
+      "authors": [
+        "Javier Martínez-Cantó",
+        "Francisco Olucha-Sánchez"
+      ],
+      "year": 2024,
+      "venue": "Revista de Estudios Políticos",
+      "citation": "205, 187–220",
+      "url": "https://doi.org/10.18042/cepc/rep.205.07"
+    },
+    {
+      "title": "Worker productivity during Covid-19 and adaptation to working from home",
+      "authors": [
+        "Ashley Burdett",
+        "Ben Etheridge",
+        "Li Tang",
+        "Yikai Wang"
+      ],
+      "year": 2024,
+      "venue": "European Economic Review",
+      "citation": "167, 104788",
+      "url": "https://doi.org/10.1016/j.euroecorev.2024.104788"
+    },
+    {
+      "title": "Foxes and Hedgehogs in Legislatures: Why Do Some MPs Become Policy Specialists and Others Generalists?",
+      "authors": [
+        "Javier Martínez-Cantó",
+        "Christian Breunig",
+        "Laura Chaqués-Bonafont"
+      ],
+      "year": 2023,
+      "venue": "Legislative Studies Quarterly",
+      "citation": "48(4), 869–896",
+      "url": "https://doi.org/10.1111/lsq.12412"
+    },
+    {
+      "title": "Interpersonal Resources and Insider/Outsider Dynamics in Party Office",
+      "authors": [
+        "Javier Martínez-Cantó",
+        "Tània Verge"
+      ],
+      "year": 2023,
+      "venue": "Comparative Political Studies",
+      "citation": "56(1), 131–157",
+      "url": "https://doi.org/10.1177/00104140221089642"
+    },
+    {
+      "title": "The Role of Rituals in Adversarial Parliaments: An Analysis of Expressions of Collegiality in the British House of Commons",
+      "authors": [
+        "David Beck",
+        "David Yen-Chieh Liao",
+        "Thomas Saalfeld"
+      ],
+      "year": 2023,
+      "venue": "Historical Social Research",
+      "citation": "48(3), 209–234",
+      "url": "https://doi.org/10.12759/hsr.48.2023.31"
+    },
+    {
+      "title": "Working as a team: Do legislators coordinate their geographic representation efforts in party-centred environments?",
+      "authors": [
+        "Lucas Geese",
+        "Javier Martínez-Cantó"
+      ],
+      "year": 2023,
+      "venue": "Party Politics",
+      "citation": "29(5), 918–928",
+      "url": "https://doi.org/10.1177/13540688221098157"
+    },
+    {
+      "title": "Forecast disagreement about long-run macroeconomic relationships",
+      "authors": [
+        "Pei Kuang",
+        "Li Tang",
+        "Renbin Zhang",
+        "Tongbin Zhang"
+      ],
+      "year": 2022,
+      "venue": "Journal of Economic Behavior & Organization",
+      "citation": "200, 371–387",
+      "url": "https://doi.org/10.1016/j.jebo.2022.06.002"
+    }
+  ]
 };
