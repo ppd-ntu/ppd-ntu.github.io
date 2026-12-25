@@ -4,39 +4,39 @@ window.PPD_CONTENT = {
   "description": "P²D 是以國立臺灣大學社會科學院國家發展研究所為基地的非正式研究群，匯聚來自臺灣、義大利、西班牙與英國的研究成員。",
   "heroIntro": "結合大語言模型、調查研究與計算方法，探索政治代表、政治對立、城鄉分歧與民主治理。",
   "aboutDescription": "政治、政策與資料研究群（P²D）是一個以國立臺灣大學社會科學院國家發展研究所為基地的非正式研究群，匯聚來自臺灣、義大利、西班牙與英國的研究成員。",
-  "aboutNote": "我們以學術合作與專業交流為核心，連結政治研究、公共政策與資料方法的互補專長，透過研究討論、方法分享與資源交流，發展跨國比較研究及共同研究計畫。",
+  "aboutNote": "成員共同討論研究問題、分享資料與方法，並合作進行跨國比較研究。",
   "topics": [
     {
       "title": "原住民族政治代表",
-      "description": "探討原住民族的政治代表、資源分配與身分邊界，追問誰被代表、資源流向何處。",
+      "description": "本計畫探討臺灣原住民族保留席次下，政治代表、資源分配與身分邊界之間的關係。",
       "question": "代表宣稱與實際資源分配是否指向相同群體？當身分與制度邊界改變時，政治菁英如何回應？",
-      "methods": "規劃結合立法文本分析、地方資源分配追蹤資料、專家調查設計與錨點校準。",
+      "methods": "擬分析立法文本與地方資源分配追蹤資料，並結合專家調查設計與錨點校準。",
       "projectTitle": "Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats",
       "projectLabel": "國科會計畫"
     },
     {
       "title": "政治對立與民主韌性",
-      "description": "研究公民如何解釋政治對立，以及跨陣營誤解如何連結民主態度。",
+      "description": "研究公民如何解釋政治對立，以及跨陣營的誤解與民主態度有何關係。",
       "question": "對政治對立的不同解釋，如何連結敵意與民主態度？校正跨陣營的誤解，能否改變公民的看法？",
-      "methods": "規劃運用開放式調查、因果圖編碼與跨國調查實驗。",
+      "methods": "預計採用開放式調查、因果圖編碼與跨國調查實驗。",
       "projectLabel": "研究計畫",
       "projectTitle": "Less Polarized, Less Democratic? Citizens’ Causal Accounts of Partisan Conflict",
       "support": "研究支持：英國伯明罕大學政府學院與經濟系研究基金。"
     },
     {
       "title": "民粹論述與城鄉分歧",
-      "description": "比較臺灣與歐洲的國會言說，研究民粹論述如何連結城鄉與地域分歧。",
+      "description": "這項臺歐比較研究關注國會言說中的民粹論述，以及它與城鄉、地域分歧的關係。",
       "question": "地方與城鄉的政治表述，如何連結反菁英與人民中心的論述？制度誘因又如何影響政治人物的言說？",
-      "methods": "規劃結合跨語言文本測量、人工標註與跨國調查實驗設計。",
+      "methods": "計畫將結合跨語言文本測量與人工標註，並設計跨國調查實驗。",
       "projectLabel": "研究計畫",
       "projectTitle": "民粹論述的城鄉裂解：菁英怎麼說，選民怎麼聽",
       "application": "申請中：NSTC–CSIC 2027–2028 年雙邊人員交流計畫。"
     },
     {
       "title": "語言模型與調查研究",
-      "description": "以真人資料檢驗語言模型，探索開放式回答編碼、合成受訪者與多代理人模擬的能力及限制。",
+      "description": "以真人資料為基準，評估語言模型在開放式回答編碼、合成受訪者與多代理人模擬中的表現與限制。",
       "question": "如何以人工編碼與真人實驗為基準，檢驗模型輸出的效度？在不同語言與政治脈絡中，模型的表現與限制為何？",
-      "methods": "規劃結合在地部署的開源權重模型、參數高效微調與真人資料基準檢驗。",
+      "methods": "研究規劃採用本地部署的開源權重模型與參數高效微調。",
       "projectLabel": "研究計畫",
       "projectTitle": "Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences",
       "support": "研究助理實習支持：英國伯明罕大學 IDAS Internship Fund。"
@@ -127,7 +127,7 @@ window.PPD_CONTENT = {
     }
   ],
   "contact": {
-    "description": "歡迎探索 P²D 的研究與開放專案。研究合作與交流可透過成員個人網站的聯絡方式洽詢。",
+    "description": "研究合作與交流，請透過成員的 Email 或個人網站聯絡。",
     "label": "前往 P²D GitHub",
     "url": "https://github.com/ppd-ntu"
   },

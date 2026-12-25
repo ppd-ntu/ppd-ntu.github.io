@@ -4,7 +4,7 @@ window.PPD_CONTENT_EN = {
   "description": "P²D is an informal research group based at GIND, College of Social Sciences, National Taiwan University, bringing together researchers from Taiwan, Italy, Spain, and the United Kingdom.",
   "heroIntro": "Combining large language models, survey research, and computational methods to study political representation, political conflict, urban–rural divides, and democratic governance.",
   "aboutDescription": "The Politics, Policy and Data Research Group (P²D) is an informal research group based at the Graduate Institute of National Development, College of Social Sciences, National Taiwan University, bringing together researchers from Taiwan, Italy, Spain, and the United Kingdom.",
-  "aboutNote": "Academic collaboration and scholarly exchange are central to P²D. We connect complementary expertise in politics, public policy, and data methods, sharing ideas and research resources to develop comparative studies and joint research projects.",
+  "aboutNote": "P²D members discuss ongoing work, share data and methods, and collaborate on cross-national comparative research.",
   "labels": {
     "details": "Research question and methods",
     "readMore": "Read more",
@@ -14,35 +14,35 @@ window.PPD_CONTENT_EN = {
   "topics": [
     {
       "title": "Indigenous Political Representation",
-      "description": "We study Indigenous political representation, resource allocation and identity boundaries, asking who is represented and where resources flow.",
+      "description": "This project examines political representation, resource allocation and identity boundaries under Taiwan’s Indigenous reserved seats.",
       "question": "Do representative claims and resource allocation reach the same groups? How do political elites respond when identity and institutional boundaries change?",
-      "methods": "Planned research combines legislative text analysis, panel data on local resource allocation, expert survey design, and anchor calibration.",
+      "methods": "The planned approach combines legislative text analysis and panel data on local resource allocation with expert survey design and anchor calibration.",
       "projectTitle": "Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats",
       "projectLabel": "NSTC project"
     },
     {
       "title": "Political Conflict and Democratic Resilience",
-      "description": "We study how citizens explain political conflict and how misunderstandings across political camps relate to democratic attitudes.",
+      "description": "We ask how citizens explain political conflict and how misunderstandings between political camps relate to democratic attitudes.",
       "question": "How do different explanations of political conflict relate to hostility and democratic attitudes? Can correcting misunderstandings across political camps change citizens’ views?",
-      "methods": "Planned research uses open-ended surveys, causal graph coding and cross-national survey experiments.",
+      "methods": "The study will use open-ended surveys, causal graph coding and cross-national survey experiments.",
       "projectLabel": "Research project",
       "projectTitle": "Less Polarized, Less Democratic? Citizens’ Causal Accounts of Partisan Conflict",
       "support": "Research support: research funds from the School of Government and the Department of Economics, University of Birmingham."
     },
     {
       "title": "Populist Rhetoric and the Urban–Rural Divide",
-      "description": "We compare parliamentary speech in Taiwan and Europe to examine how populist rhetoric connects with urban–rural and territorial divisions.",
+      "description": "The project compares parliamentary speech in Taiwan and Europe, focusing on how populist rhetoric relates to urban–rural and territorial divisions.",
       "question": "How do political appeals to places and urban–rural divisions connect with anti-elite and people-centred rhetoric? How do institutional incentives shape politicians’ speech?",
-      "methods": "Planned research combines cross-language text measurement, human annotation and the design of cross-national survey experiments.",
+      "methods": "Proposed methods include cross-language text measurement, human annotation and the design of cross-national survey experiments.",
       "projectLabel": "Research project",
       "projectTitle": "The Geography of Populist Rhetoric: Elite Communication and Voter Perception",
       "application": "Application in progress: 2027–2028 NSTC–CSIC bilateral personnel exchange programme."
     },
     {
       "title": "Language Models and Survey Research",
-      "description": "We evaluate language models against human data, examining their capabilities and limits in coding open-ended responses, generating synthetic respondents and running multi-agent simulations.",
+      "description": "We use human data as a benchmark for assessing how reliably language models code open-ended responses, generate synthetic respondents and run multi-agent simulations.",
       "question": "How can human coding and experiments with human participants serve as benchmarks for model validity? How do model performance and limitations vary across languages and political contexts?",
-      "methods": "Planned research combines locally deployed open-weight models, parameter-efficient fine-tuning and benchmarking against human data.",
+      "methods": "The research will use locally deployed open-weight models and parameter-efficient fine-tuning.",
       "projectLabel": "Research project",
       "projectTitle": "Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences",
       "support": "Research assistant internship support: IDAS Internship Fund, University of Birmingham."
@@ -133,7 +133,7 @@ window.PPD_CONTENT_EN = {
     }
   ],
   "contact": {
-    "description": "Explore P²D’s research and open projects. For collaboration and academic exchange, please use the contact details on members’ personal websites.",
+    "description": "For research enquiries and collaboration, please contact a member by email or through their personal website.",
     "label": "Visit P²D on GitHub",
     "url": "https://github.com/ppd-ntu"
   },

@@ -21,13 +21,11 @@
     const translations = {
       '#hero-title': 'Politics, Policy and Data Research Group',
       '#about-title': 'About P²D',
-      '#research .section-intro': 'Four research themes connecting political questions, data, and methods.',
       '#publications-title': 'Research Updates',
       '.research-copy > p:not(.eyebrow)': 'Conference presentations and research updates for 2025–2027.',
       '#outputs-title': 'Research Outputs',
       '#outputs-intro': 'Published articles by Yen-Chieh Liao, Li Tang, Edoardo Alberto Viganò, and Javier Martínez-Cantó, 2022–2026.',
       '#team-title': 'Meet the Team',
-      '.team-copy > p:not(.eyebrow)': 'Meet the members and international collaborators of P²D.',
       '#contact-title': 'Contact'
     };
     for (const [selector, text] of Object.entries(translations)) {
