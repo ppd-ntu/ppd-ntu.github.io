@@ -111,7 +111,7 @@ window.PPD_CONTENT = {
       "name": "Edoardo Alberto Viganò",
       "photo": "assets/portraits/vigano.jpg",
       "group": "國際研究成員",
-      "role": "西班牙馬德里卡洛斯三世大學",
+      "role": "西班牙馬德里卡洛斯三世大學｜量化方法客座教授",
       "interests": "研究政治代表、選舉制度、政黨與政治暴力，並關注因果推論與量化文本分析。",
       "url": "https://eavigano.github.io/",
       "email": "eaviganoac@gmail.com",

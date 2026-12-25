@@ -117,7 +117,7 @@ window.PPD_CONTENT_EN = {
       "name": "Edoardo Alberto Viganò",
       "photo": "assets/portraits/vigano.jpg",
       "group": "International Research Members",
-      "role": "Universidad Carlos III de Madrid",
+      "role": "Visiting Professor in Quantitative Methods, Universidad Carlos III de Madrid",
       "interests": "Studies political representation, electoral systems, parties and political violence, with interests in causal inference and quantitative text analysis.",
       "url": "https://eavigano.github.io/",
       "email": "eaviganoac@gmail.com",
