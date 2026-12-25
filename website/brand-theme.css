@@ -90,7 +90,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 .member-category-title { margin: 0 0 1.7rem; padding-bottom: .6rem; border-bottom: 1px solid #cdd6e3; color: #344158; font-size: 1.125rem; font-weight: 500; line-height: 1.6; letter-spacing: 0; }
 .member-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.3rem 2rem; align-items: start; }
 .member { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 0; border: 0; background: transparent; text-align: center; }
-.member-portrait, .member-portrait-placeholder { display: block; width: 120px; height: 120px; max-width: 100%; aspect-ratio: 1; margin: 0 auto 1.1rem; border: 0; outline: 1px solid #dce2eb; border-radius: 50%; object-fit: cover; object-position: center; background: #e9edf4; box-shadow: 0 0 0 5px #edf0f4, 0 0 16px 6px rgba(82,96,116,.1); }
+.member-portrait, .member-portrait-placeholder { display: block; width: 120px; height: 120px; max-width: 100%; aspect-ratio: 1; margin: 0 auto 1.1rem; border: 0; outline: 1px solid #c5ceda; border-radius: 50%; object-fit: cover; object-position: center; background: #e9edf4; box-shadow: 0 0 0 5px #d6dde6, 0 0 16px 6px rgba(82,96,116,.18); }
 .member-portrait-placeholder { display: grid; place-items: center; color: var(--ink); font-size: 2rem; }
 .member-portrait-link { display: block; flex: none; width: 120px; height: 120px; max-width: 100%; margin: 0 auto 1.1rem; border-radius: 50%; line-height: 0; }
 .member-portrait-link > .member-portrait, .member-portrait-link > .member-portrait-placeholder { width: 100%; height: 100%; margin: 0; }
