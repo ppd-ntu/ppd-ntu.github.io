@@ -22,12 +22,12 @@ window.PPD_CONTENT_EN = {
     },
     {
       "title": "Political Conflict and Democratic Resilience",
-      "description": "We ask how citizens explain political conflict and how misunderstandings between political camps relate to democratic attitudes.",
+      "description": "This project compares citizens’ explanations of partisan conflict in Taiwan, Germany, the United Kingdom and Italy, examining how these folk causal theories relate to democratic attitudes.",
       "question": "How do different explanations of political conflict relate to hostility and democratic attitudes? Can correcting misunderstandings across political camps change citizens’ views?",
-      "methods": "The study will use open-ended surveys, causal graph coding and cross-national survey experiments.",
+      "methods": "The proposed research will use open-ended surveys and causal graph coding, with survey experiments in selected countries.",
       "projectLabel": "Research project",
-      "projectTitle": "Less Polarized, Less Democratic? Citizens’ Causal Accounts of Partisan Conflict",
-      "support": "Research support: research funds from the School of Government and the Department of Economics, University of Birmingham."
+      "projectTitle": "How Citizens Explain Partisan Conflict: Folk Causal Theories and Democratic Resilience in Taiwan, Germany, the United Kingdom, and Italy",
+      "support": "Part of this research was supported by 2026 research funds from the School of Government and the Department of Economics, University of Birmingham."
     },
     {
       "title": "Populist Rhetoric and the Urban–Rural Divide",

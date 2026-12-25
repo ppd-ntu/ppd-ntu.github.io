@@ -16,12 +16,12 @@ window.PPD_CONTENT = {
     },
     {
       "title": "政治對立與民主韌性",
-      "description": "研究公民如何解釋政治對立，以及跨陣營的誤解與民主態度有何關係。",
+      "description": "比較臺灣、德國、英國與義大利公民對政治對立的因果解釋，研究這些「民間因果理論」與民主態度的關係。",
       "question": "對政治對立的不同解釋，如何連結敵意與民主態度？校正跨陣營的誤解，能否改變公民的看法？",
-      "methods": "預計採用開放式調查、因果圖編碼與跨國調查實驗。",
+      "methods": "預計運用開放式調查與因果圖編碼，並在部分國家進行調查實驗。",
       "projectLabel": "研究計畫",
-      "projectTitle": "Less Polarized, Less Democratic? Citizens’ Causal Accounts of Partisan Conflict",
-      "support": "研究支持：英國伯明罕大學政府學院與經濟系研究基金。"
+      "projectTitle": "公民如何解釋政治對立？民間因果理論與民主韌性的四個國家比較",
+      "support": "部分研究由英國伯明罕大學政府學院與經濟系的 2026 年研究經費支持。"
     },
     {
       "title": "民粹論述與城鄉分歧",
