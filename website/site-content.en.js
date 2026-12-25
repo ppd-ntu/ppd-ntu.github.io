@@ -16,7 +16,7 @@ window.PPD_CONTENT_EN = {
       "title": "Indigenous Political Representation",
       "description": "We study Indigenous political representation, resource allocation and identity boundaries, asking who is represented and where resources flow.",
       "question": "Do representative claims and resource allocation reach the same groups? How do political elites respond when identity and institutional boundaries change?",
-      "methods": "Planned research combines legislative text analysis, local resource-allocation data, expert survey design, and anchor calibration.",
+      "methods": "Planned research combines legislative text analysis, panel data on local resource allocation, expert survey design, and anchor calibration.",
       "projectTitle": "Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats",
       "projectLabel": "NSTC project"
     },
