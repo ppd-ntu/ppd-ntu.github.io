@@ -28,7 +28,13 @@ No private donation record or original source proposal is included.
 
 Research Projects shows each of the four themes as a heading and a single paragraph with the supplied project name, summary, methods and relevant support or application note. The first uses the NSTC project label. The second credits University of Birmingham School of Government and Department of Economics research funds. The third marks the 2027–2028 NSTC–CSIC personnel-exchange application as in progress. The fourth credits the user-supplied IDAS Internship Fund name for research assistant internship support. Project labels are set per theme. There are no expandable bars.
 
-## Edit
+## Analytics
+
+Google Analytics 4 measures the published `ppd-ntu.github.io` website in both languages. The P²D Website stream uses Measurement ID `G-SN1NLSL2HJ` and the Google tag generated for that stream, `GTM-MRVTHXJL`. `website/analytics.js` loads once, after the page title is translated, and excludes localhost and other preview hostnames. Initial pageviews are handled by the Google tag; no additional manual pageview is sent. Google signals and ad personalization are disabled in the on-page settings.
+
+The implementation follows the [Google tag installation guide](https://developers.google.com/tag-platform/gtagjs). View visits in the P²D property in Google Analytics, including Realtime and Pages and screens.
+
+## Source files
 
 - Chinese copy: `website/site-content.js`
 - English copy: `website/site-content.en.js`
