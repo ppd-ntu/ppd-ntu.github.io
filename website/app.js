@@ -81,6 +81,22 @@
   setText('#about-note', content.aboutNote);
   setText('#year', new Date().getFullYear().toString());
 
+  // Match the Chinese mark to the title itself, including when the title wraps.
+  if (!english) {
+    const heroTitle = document.querySelector('#hero-title');
+    const heroRow = document.querySelector('.hero-title-row');
+    const alignHeroMark = () => {
+      const height = heroTitle.getBoundingClientRect().height;
+      if (height > 0) heroRow.style.setProperty('--hero-title-height', `${height}px`);
+    };
+    alignHeroMark();
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(alignHeroMark).observe(heroTitle);
+    } else {
+      window.addEventListener('resize', alignHeroMark);
+    }
+  }
+
   // Treat content as text, and allow only standard public web or email links.
   const safeUrl = value => {
     try {
