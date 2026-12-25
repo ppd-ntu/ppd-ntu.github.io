@@ -52,7 +52,7 @@ window.PPD_CONTENT_EN = {
     {
       "type": "Scheduled presentation · 2027",
       "title": "Masking the Slogan: Measuring Formulaic State Language in Corporate Reports with Language Models",
-      "description": "Gui Ping Liang. Poster presentation at the Asian Political Methodology Meeting (Asian PolMeth 2027), Hong Kong, January 8–9, 2027.",
+      "description": "Gui Ping Liang. Presentation at the Asian Political Methodology Meeting (Asian PolMeth 2027), Hong Kong, January 8–9, 2027.",
       "url": "https://royliang12.github.io/research/"
     },
     {
