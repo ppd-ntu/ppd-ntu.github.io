@@ -127,7 +127,7 @@ window.PPD_CONTENT_EN = {
       "name": "Javier Martínez-Cantó",
       "photo": "assets/portraits/javier.jpg",
       "group": "International Research Members",
-      "role": "César Nombela Postdoctoral Research Fellow, Institute of Public Goods and Policies – Spanish National Research Council",
+      "role": "César Nombela Research Fellow, Institute of Public Goods and Policies – Spanish National Research Council",
       "interests": "Studies political representation, parties and parliaments, focusing on the rise of the radical right and the distribution of power under federalism.",
       "url": "https://javiermcanto.es/en/",
       "email": "javiermcanto@csic.es"
