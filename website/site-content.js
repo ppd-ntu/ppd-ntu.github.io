@@ -69,7 +69,7 @@ window.PPD_CONTENT = {
       "name": "廖彥傑",
       "englishName": "Yen-Chieh Liao",
       "group": "臺灣研究成員",
-      "role": "國立臺灣大學國家發展研究所",
+      "role": "國立臺灣大學國家發展研究所｜中國與東亞組助理教授",
       "interests": "政治代表、政治行為與計算社會科學。",
       "url": "https://davidycliao.github.io/",
       "photo": "assets/portraits/liao.png",

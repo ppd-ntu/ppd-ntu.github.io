@@ -75,7 +75,7 @@ window.PPD_CONTENT_EN = {
       "name": "廖彥傑",
       "englishName": "Yen-Chieh Liao",
       "group": "Taiwan Research Members",
-      "role": "GIND, National Taiwan University",
+      "role": "Assistant Professor, China and East Asian Studies, GIND, National Taiwan University",
       "interests": "Political representation, political behaviour and computational social science.",
       "url": "https://davidycliao.github.io/",
       "photo": "assets/portraits/liao.png",
