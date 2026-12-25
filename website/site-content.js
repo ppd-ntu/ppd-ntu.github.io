@@ -38,7 +38,7 @@ window.PPD_CONTENT = {
       "question": "如何以人工編碼與真人實驗為基準，檢驗模型輸出的效度？在不同語言與政治脈絡中，模型的表現與限制為何？",
       "methods": "研究規劃採用本地部署的開源權重模型與參數高效微調。",
       "projectLabel": "研究計畫",
-      "projectTitle": "Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences",
+      "projectTitle": "開放權重大型語言模型的治理價值觀：可靠性與跨國差異",
       "support": "研究助理實習支持：英國伯明罕大學 IDAS Internship Fund。"
     }
   ],
