@@ -48,8 +48,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 
 /* Full-width early network connects the original Fu Bell and palm illustrations. */
 .hero { --hero-space-top: 44px; --hero-space-bottom: 44px; --hero-art-shift: 64px; --hero-art-height: 200px; position: relative; isolation: isolate; display: block; width: 100%; min-height: var(--hero-art-height); margin: 0; padding: var(--hero-space-top) 0 var(--hero-space-bottom); overflow: hidden; color: #fff; background: var(--brand-navy); }
-.hero-network { position: absolute; z-index: -2; inset: -20px; pointer-events: none; --network-drift-x: 14px; --network-drift-y: 6px; animation: network-drift 48s ease-in-out -12s infinite alternate; will-change: transform; opacity: .24; background-image: url('assets/network-field.svg'), url('assets/network-field.svg'); background-repeat: repeat-x; background-size: auto calc(var(--hero-art-height) * 1.9); background-position: calc(-1.8 * var(--hero-art-height)) center, calc(.6 * var(--hero-art-height)) center; -webkit-mask-image: linear-gradient(90deg, #000 12%, rgba(0, 0, 0, .65) 35%, rgba(0, 0, 0, .65) 68%, #000 90%); mask-image: linear-gradient(90deg, #000 12%, rgba(0, 0, 0, .65) 35%, rgba(0, 0, 0, .65) 68%, #000 90%); }
-@keyframes network-drift { from { transform: translate3d(calc(-1 * var(--network-drift-x)), calc(-1 * var(--network-drift-y)), 0); } to { transform: translate3d(var(--network-drift-x), var(--network-drift-y), 0); } }
+.hero-network { position: absolute; z-index: -2; inset: 0; pointer-events: none; opacity: .24; background-image: url('assets/network-field.svg'), url('assets/network-field.svg'); background-repeat: repeat-x; background-size: auto calc(var(--hero-art-height) * 1.9); background-position: calc(-1.8 * var(--hero-art-height)) center, calc(.6 * var(--hero-art-height)) center; -webkit-mask-image: linear-gradient(90deg, #000 12%, rgba(0, 0, 0, .65) 35%, rgba(0, 0, 0, .65) 68%, #000 90%); mask-image: linear-gradient(90deg, #000 12%, rgba(0, 0, 0, .65) 35%, rgba(0, 0, 0, .65) 68%, #000 90%); }
+.hero-network-dynamic { background-image: none; }
+.hero-network-svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .hero::before { content: ''; position: absolute; z-index: -1; inset: 50% 0 auto; height: var(--hero-art-height); pointer-events: none; opacity: .15; background: url('assets/ntu-palm-avenue-lineart.png') no-repeat right center / auto 108%; transform: translate(calc(-1 * var(--hero-art-shift)), -50%) scaleX(1.35); transform-origin: right center; -webkit-mask-image: linear-gradient(90deg, transparent 22%, #000 80%); mask-image: linear-gradient(90deg, transparent 22%, #000 80%); }
 .hero::after { content: ''; position: absolute; z-index: -1; inset: 50% 0 auto; height: var(--hero-art-height); pointer-events: none; transform: translateY(-50%); opacity: .13; background: url('assets/ntu-fu-bell-lineart.png') no-repeat max(12px, calc((100vw - 1180px) / 2)) center / auto 100%; -webkit-mask-image: linear-gradient(90deg, #000, #000 26%, transparent 52%); mask-image: linear-gradient(90deg, #000, #000 26%, transparent 52%); }
 .hero-inner { position: relative; }
@@ -225,7 +226,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   .hero-intro { margin-top: 1.1rem; font-size: 1rem; line-height: 1.8; }
   .hero::before { opacity: .09; }
   .hero::after { opacity: .055; background-size: auto 65%; }
-  .hero-network { inset: -14px; --network-drift-x: 8px; --network-drift-y: 4px; opacity: .12; animation-duration: 64s; animation-delay: -16s; }
+  .hero-network { opacity: .12; }
   .section { padding-block: 30px; }
   #about { padding-block: 25px 30px; }
   h2, .contact-copy h2 { font-size: 1.5rem; }
@@ -280,7 +281,6 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 .member-category .member-info .member-interests { margin-top: .65rem; }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-network { transform: none; will-change: auto; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .button:hover { transform: none; }

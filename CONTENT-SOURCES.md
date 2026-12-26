@@ -55,7 +55,7 @@ Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人
 
 ## 主視覺插畫
 
-- Network：沿用早期網站的 `website/assets/network-field.svg` 純節點與連線圖，以 CSS 延展為全幅背景。
+- Network：沿用早期網站的 `website/assets/network-field.svg` 純節點與連線圖，以相同座標與連線延展為全幅 SVG 背景，節點在各自原點附近緩慢隨機移動，連線跟隨端點，保留原圖的顏色與節點大小。
 - 椰林大道：沿用既有 `website/assets/ntu-palm-avenue-lineart.png`，未更動原圖。
 - 傅鐘：`website/assets/ntu-fu-bell-lineart.png` 由內建 imagegen 產生，以[台大訪客中心傅鐘介紹](https://visitorcenter.ntu.edu.tw/eng/News_Photo_Content_n_74866_s_82585.html)內的圖樣核對圓環鐘架、懸鐘與基座，採與椰林相同的淡色線稿風格。官方原始參考圖僅用於外形核對，未放入發布資料夾。
 
