@@ -32,7 +32,7 @@ Both languages use concise introductions, direct project summaries, plain-text n
 
 ## Current content
 
-The English introduction is justified with its last line left-aligned and automatic hyphenation, matching the English project summaries.
+Both introductions are justified with their last line left-aligned. The English introduction also allows automatic hyphenation, matching the English project summaries.
 
 The introduction identifies P²D as an informal interdisciplinary academic research collaboration based at GIND, College of Social Sciences, National Taiwan University. It links each institution to its official website, separates the three institution names with “x” in both languages and both READMEs, and uses the same content width as the following sections. Members come from Taiwan, Italy, Spain and the United Kingdom. The introduction describes collaboration on cross-national research projects and papers, and the aim of using this work to develop policy recommendations.
 
