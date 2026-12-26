@@ -12,6 +12,24 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory website
 
 Open http://127.0.0.1:8080/ . Use the language switch or add `?lang=en` for English.
 
+## Editing in VS Code
+
+Open this repository folder in VS Code, including its `.git` folder and the `website/` subfolder. The site is plain HTML, CSS and JavaScript: no compilation, npm install or build command is needed.
+
+- Chinese copy: `website/site-content.js`
+- English copy: `website/site-content.en.js`
+- Layout and styling: `website/brand-theme.css`
+- Page structure and asset references: `website/index.html`
+- Logo, artwork and portraits: `website/assets/`
+
+Use the VS Code terminal to run the preview command above. Save edits, then refresh the browser. When changing a CSS or JavaScript file, update its `?v=` value in `website/index.html` to a new value so published browsers load the new version. The existing values use the first eight characters of each file's SHA-256 hash; a new unique version string also works.
+
+Commit the intended changes using VS Code Source Control or Git. With the existing SSH setup, publish from the repository folder using `git push git@github.com:ppd-ntu/ppd-ntu.github.io.git main`. GitHub Actions then deploys the `website/` folder automatically. Chinese and English share the layout; edit both content files when changing their corresponding text.
+
+## Academic style
+
+Both languages use a first-person introduction, direct project summaries, plain-text navigation, a white page background and restrained heading styles. The logo, Palm Boulevard artwork, circular portraits, portrait halos and contact links are retained. Formal project names, funding and application notes, member records, conference notices and publication citations follow the supplied records. Empty introductory notes are hidden, and formal project names appear on their own line within each project paragraph. The Chinese hero mark follows the title height with a 40vw size limit to protect the mobile layout.
+
 ## Current content
 
 The introduction identifies P²D as an informal research group based at GIND, College of Social Sciences, National Taiwan University, and links each institution to its official website. Collaborators are in Taiwan, Italy, Spain and the United Kingdom. The hero reads “P²D RESEARCH GROUP @ NTU” and uses a faint, transparent line drawing inspired by NTU’s Royal Palm Boulevard. It sits on the right, with its top and bottom aligned to the full adjacent copy block, from the eyebrow to the introduction. A horizontal-only 1.35× stretch extends the artwork. It is then shifted left toward the copy by 64px on desktop, 32px on tablet and 16px on mobile, preserving its width and vertical alignment. Shared padding variables keep this alignment responsive without changing text or logo placement; slight overscan removes transparent image margins. Both languages share this styling. The transparent PNG in `website/assets/ntu-palm-avenue-lineart.png` was generated for this website with imagegen.

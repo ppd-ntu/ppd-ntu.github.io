@@ -25,7 +25,7 @@
       '.research-copy > p:not(.eyebrow)': 'Conference presentations and research updates for 2025–2027.',
       '#outputs-title': 'Research Outputs',
       '#outputs-intro': 'Published articles by Yen-Chieh Liao, Li Tang, Edoardo Alberto Viganò, and Javier Martínez-Cantó, 2022–2026.',
-      '#team-title': 'Meet the Team',
+      '#team-title': 'Research Members',
       '#contact-title': 'Contact'
     };
     for (const [selector, text] of Object.entries(translations)) {
@@ -38,7 +38,6 @@
       });
     }
     document.querySelector('.skip-link').textContent = 'Skip to main content';
-    document.querySelector('#research .eyebrow').textContent = 'RESEARCH';
     document.querySelector('.menu-toggle').childNodes[0].nodeValue = 'Menu ';
     document.querySelectorAll('.about-text > .link-text').forEach(link => link.textContent = 'P²D on GitHub');
   }
@@ -77,6 +76,7 @@
   setText('#hero-intro', content.heroIntro);
   setText('#about-description', content.aboutDescription);
   setText('#about-note', content.aboutNote);
+  document.querySelector('#about-note').hidden = !content.aboutNote;
   setText('#year', new Date().getFullYear().toString());
 
   // Match the Chinese mark to the title itself, including when the title wraps.
@@ -164,7 +164,7 @@
       const paragraph = element('p');
       if (topic.projectTitle) {
         const projectLabel = topic.projectLabel || (english ? 'Research project' : '研究計畫');
-        paragraph.append(element('strong', 'project-name', projectLabel + (english ? ': ' : '：') + topic.projectTitle), document.createTextNode(' — '));
+        paragraph.append(element('strong', 'project-name', projectLabel + (english ? ': ' : '：') + topic.projectTitle), document.createTextNode(' '));
       }
       paragraph.append(document.createTextNode(description));
       if (topic.support) paragraph.append(document.createTextNode(' ' + topic.support));

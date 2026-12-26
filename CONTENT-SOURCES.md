@@ -4,7 +4,7 @@
 
 ## 研究主題
 
-- 原住民族政治代表：計畫名稱 “Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats” 與國科會 2027–2029 年研究經費支持說明由使用者提供。摘要依原住民族研究專案計畫整理，呈現代表宣稱、分配政治、身分邊界及研究方法，不公開申請個資或預算。資助機關採官方名稱「國家科學及技術委員會／National Science and Technology Council（NSTC）」，參見[國科會官方簡介](https://www.nstc.gov.tw/uk/ch/list/cfc9b778-b705-4ca0-8069-45f708638ac8)。
+- 原住民族政治代表：中文正式名稱「原住民政治菁英之代表宣稱、分配政治與身分邊界政治」、英文名稱 “Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats” 與國科會 2027–2029 年研究經費支持說明由使用者提供。摘要依原住民族研究專案計畫整理，呈現代表宣稱、分配政治、身分邊界及研究方法，不公開申請個資或預算。資助機關採官方名稱「國家科學及技術委員會／National Science and Technology Council（NSTC）」，參見[國科會官方簡介](https://www.nstc.gov.tw/uk/ch/list/cfc9b778-b705-4ca0-8069-45f708638ac8)。
 - 政治對立與民主韌性：依使用者指定，採《公民如何解釋政治對立.pdf》青穗學者計畫申請版本的中英文正式題名「公民如何解釋政治對立？民間因果理論與民主韌性的四個國家比較」／“How Citizens Explain Partisan Conflict: Folk Causal Theories and Democratic Resilience in Taiwan, Germany, the United Kingdom, and Italy” 與研究摘要。內容呈現臺灣、德國、英國與義大利的四國比較、開放式調查與因果圖編碼，以及部分國家的調查實驗規劃。部分研究由伯明罕大學政府學院、經濟系 2026 年研究經費支持的說明依使用者提供資訊。
 
   單位英文名稱參照伯明罕大學官方頁面的 [School of Government](https://www.birmingham.ac.uk/about/college-of-social-sciences/school-of-government) 與 [Department of Economics](https://www.birmingham.ac.uk/about/college-of-social-sciences/department-of-economics)。
