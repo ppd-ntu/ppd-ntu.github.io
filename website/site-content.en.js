@@ -3,7 +3,7 @@ window.PPD_CONTENT_EN = {
   "title": "P²D | Politics, Policy and Data Research Group",
   "description": "P²D is an informal research collaboration based at GIND, College of Social Sciences, National Taiwan University, with members from Taiwan, Italy, Spain, and the United Kingdom.",
   "heroIntro": "We study political representation, political conflict, urban–rural divides and democratic governance. Our work uses surveys, large language models and computational methods.",
-  "aboutDescription": "We are P²D (Politics, Policy and Data Research Group), an informal research collaboration based at the Graduate Institute of National Development, College of Social Sciences, National Taiwan University. Our members come from Taiwan, Italy, Spain, and the United Kingdom. We share ideas and work together on cross-national research projects and papers. We also aim to use this work to develop policy recommendations.",
+  "aboutDescription": "P²D is an informal research collaboration based at GIND, College of Social Sciences, National Taiwan University. Members from Taiwan, Italy, Spain and the UK work on cross-national research projects and joint papers, and aim to offer policy advice to government agencies and businesses.",
   "aboutNote": "",
   "labels": {
     "details": "Research question and methods",
@@ -140,9 +140,9 @@ window.PPD_CONTENT_EN = {
     "url": "https://github.com/ppd-ntu"
   },
   "aboutDescriptionParts": [
-    "We are P²D (Politics, Policy and Data Research Group), an informal research collaboration based at the ",
+    "P²D is an informal research collaboration based at ",
     {
-      "text": "Graduate Institute of National Development",
+      "text": "GIND",
       "url": "https://www.nd.ntu.edu.tw/nd_en/"
     },
     ", ",
@@ -155,7 +155,7 @@ window.PPD_CONTENT_EN = {
       "text": "National Taiwan University",
       "url": "https://www.ntu.edu.tw/english/"
     },
-    ". Our members come from Taiwan, Italy, Spain, and the United Kingdom. We share ideas and work together on cross-national research projects and papers. We also aim to use this work to develop policy recommendations."
+    ". Members from Taiwan, Italy, Spain and the UK work on cross-national research projects and joint papers, and aim to offer policy advice to government agencies and businesses."
   ],
   "publications": [
     {
