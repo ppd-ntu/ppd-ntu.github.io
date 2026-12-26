@@ -159,7 +159,9 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 .topic-icon { display: none; }
 .topic-item h3 { margin: 0 0 .5rem; color: var(--ink); font-size: 1.25rem; line-height: 1.5; font-weight: 600; letter-spacing: 0; }
 .topic-item p { width: 100%; max-width: none; color: #526074; font-size: 1rem; line-height: 1.8; }
-.project-name { display: block; margin-bottom: .35rem; font-size: .9375rem; line-height: 1.6; font-weight: 500; }
+.project-name { display: block; margin-bottom: .35rem; font-size: .9375rem; line-height: 1.6; font-weight: 700; }
+html[lang='en'] .topic-item p { text-align: justify; text-align-last: left; hyphens: auto; }
+html[lang='en'] .project-name { hyphens: manual; }
 .topic-details { margin-top: .65rem; }
 .topic-details summary { display: list-item; width: fit-content; max-width: 100%; color: var(--ink); font-size: .90625rem; line-height: 1.7; font-weight: 500; cursor: pointer; }
 .topic-details p { margin-top: .7rem; }
