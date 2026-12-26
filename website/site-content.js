@@ -3,7 +3,7 @@ window.PPD_CONTENT = {
   "title": "P²D｜政治、政策與資料研究群",
   "description": "P²D 是以國立臺灣大學社會科學院國家發展研究所為基地的非正式學術合作團隊，成員來自臺灣、義大利、西班牙與英國。",
   "heroIntro": "我們用大語言模型、調查與計算方法，研究政治代表、政治對立、城鄉分歧與民主治理。",
-  "aboutDescription": "我們是政治、政策與資料研究群（P²D），一個以國立臺灣大學社會科學院國家發展研究所為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，一起交流想法、合作做研究。",
+  "aboutDescription": "我們是政治、政策與資料研究群（P²D），一個以國立臺灣大學社會科學院國家發展研究所為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，一起交流想法、合作做研究。也希望透過研究，為公共政策提供建議。",
   "aboutNote": "",
   "topics": [
     {
@@ -28,10 +28,10 @@ window.PPD_CONTENT = {
       "title": "民粹論述與城鄉分歧",
       "description": "比較臺灣與歐洲的國會言說，研究民粹論述與城鄉、地域分歧的關係。",
       "question": "地方與城鄉的政治表述，如何連結反菁英與人民中心的論述？制度誘因又如何影響政治人物的言說？",
-      "methods": "計畫將以跨語言文本測量與人工標註分析國會言說，並設計跨國調查實驗。",
+      "methods": "我們以跨語言文本測量與人工標註分析國會言說，並設計跨國調查實驗。",
       "projectLabel": "研究計畫",
       "projectTitle": "民粹論述的城鄉裂解：菁英怎麼說，選民怎麼聽",
-      "application": "申請中：NSTC–CSIC 2027–2028 年雙邊人員交流計畫。"
+      "application": "申請中。"
     },
     {
       "title": "語言模型與調查研究",
@@ -68,8 +68,8 @@ window.PPD_CONTENT = {
     {
       "name": "廖彥傑",
       "englishName": "Yen-Chieh Liao",
-      "group": "臺灣研究成員",
-      "role": "國立臺灣大學國家發展研究所｜中國與東亞組助理教授",
+      "group": "研究成員 @ 台灣大學",
+      "role": "國立臺灣大學國家發展研究所｜助理教授",
       "interests": "政治代表、政治行為與計算社會科學。",
       "url": "https://davidycliao.github.io/",
       "photo": "assets/portraits/liao.png",
@@ -81,7 +81,7 @@ window.PPD_CONTENT = {
       "name": "梁貴評",
       "photo": "assets/portraits/liang.jpg",
       "englishName": "Gui Ping Liang",
-      "group": "臺灣研究成員",
+      "group": "研究成員 @ 台灣大學",
       "role": "國立臺灣大學國家發展研究所｜碩士生",
       "interests": "關注政治語言與態度的測量，運用語言模型與文本分析研究中國相關的企業論述及立法行為。",
       "url": "https://royliang12.github.io/",
@@ -92,7 +92,7 @@ window.PPD_CONTENT = {
       "name": "賴禹融",
       "photo": "assets/portraits/lai.jpg",
       "englishName": "Stanley Lai",
-      "group": "臺灣研究成員",
+      "group": "研究成員 @ 台灣大學",
       "role": "國立臺灣大學國家發展研究所｜碩士生",
       "interests": "關注比較政治制度、中國政治與政府回應，探討不同制度下政治參與如何連結政策回應。",
       "url": "https://you28008841.github.io/stanleylai.github.io/",
@@ -147,11 +147,11 @@ window.PPD_CONTENT = {
       "text": "國家發展研究所",
       "url": "https://www.nd.ntu.edu.tw/"
     },
-    "為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，一起交流想法、合作做研究。"
+    "為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，一起交流想法、合作做研究。也希望透過研究，為公共政策提供建議。"
   ],
   "publications": [
     {
-      "title": "Aliança Catalana and Vox in Catalonia: united in nativism, divided by the nation",
+      "title": "Aliança Catalana and Vox in Catalonia: United in nativism, divided by the nation",
       "authors": [
         "Javier Martínez-Cantó",
         "Julià Tudó-Cisquella"
@@ -162,7 +162,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1080/13597566.2025.2581974"
     },
     {
-      "title": "Central Bank Communication and House Price Expectations",
+      "title": "Central bank communication and house price expectations",
       "authors": [
         "Carola Binder",
         "Pei Kuang",
@@ -257,7 +257,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1007/s00199-024-01597-2"
     },
     {
-      "title": "Bureaucratic ‘Reinterpretation’ of Leaders’ Ideologies: A Case Study of People’s Daily’s Commentary on Xi Jinping Thought on Diplomacy",
+      "title": "Bureaucratic ‘reinterpretation’ of leaders’ ideologies: A case study of People’s Daily’s commentary on Xi Jinping Thought on Diplomacy",
       "titleZh": "官僚「再詮釋」領導人意識形態：以《人民日報》習近平外交思想的評論為例",
       "authors": [
         "Yi-nung Tsai",
@@ -303,7 +303,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1111/lsq.12459"
     },
     {
-      "title": "Geographical Representation on the Floor: Parliamentary Rules and Legislative Speeches in Party‐Centered Contexts",
+      "title": "Geographical representation on the floor: Parliamentary rules and legislative speeches in party‐centered contexts",
       "authors": [
         "Edoardo Alberto Viganò"
       ],
@@ -354,7 +354,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1177/00223433251347763"
     },
     {
-      "title": "Electoral Incentives and Geographical Representation: Evidence from an Italian Electoral Reform",
+      "title": "Electoral incentives and geographical representation: Evidence from an Italian electoral reform",
       "authors": [
         "Edoardo Alberto Viganò"
       ],
@@ -364,7 +364,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1111/lsq.12418"
     },
     {
-      "title": "Los Gobiernos de las diputaciones provinciales de España: composición e ideología",
+      "title": "Los gobiernos de las diputaciones provinciales de España: Composición e ideología",
       "authors": [
         "Javier Martínez-Cantó",
         "Francisco Olucha-Sánchez"
@@ -388,7 +388,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1016/j.euroecorev.2024.104788"
     },
     {
-      "title": "Foxes and Hedgehogs in Legislatures: Why Do Some MPs Become Policy Specialists and Others Generalists?",
+      "title": "Foxes and hedgehogs in legislatures: Why do some MPs become policy specialists and others generalists?",
       "authors": [
         "Javier Martínez-Cantó",
         "Christian Breunig",
@@ -400,7 +400,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1111/lsq.12412"
     },
     {
-      "title": "Interpersonal Resources and Insider/Outsider Dynamics in Party Office",
+      "title": "Interpersonal resources and insider/outsider dynamics in party office",
       "authors": [
         "Javier Martínez-Cantó",
         "Tània Verge"
@@ -411,7 +411,7 @@ window.PPD_CONTENT = {
       "url": "https://doi.org/10.1177/00104140221089642"
     },
     {
-      "title": "The Role of Rituals in Adversarial Parliaments: An Analysis of Expressions of Collegiality in the British House of Commons",
+      "title": "The role of rituals in adversarial parliaments: An analysis of expressions of collegiality in the British House of Commons",
       "authors": [
         "David Beck",
         "David Yen-Chieh Liao",

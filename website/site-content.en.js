@@ -3,7 +3,7 @@ window.PPD_CONTENT_EN = {
   "title": "P²D | Politics, Policy and Data Research Group",
   "description": "P²D is an informal research collaboration based at GIND, College of Social Sciences, National Taiwan University, with members from Taiwan, Italy, Spain, and the United Kingdom.",
   "heroIntro": "We study political representation, political conflict, urban–rural divides and democratic governance. Our work uses surveys, large language models and computational methods.",
-  "aboutDescription": "We are P²D (Politics, Policy and Data Research Group), an informal research collaboration based at the Graduate Institute of National Development, College of Social Sciences, National Taiwan University. Our members come from Taiwan, Italy, Spain, and the United Kingdom. We share ideas and work together on research.",
+  "aboutDescription": "We are P²D (Politics, Policy and Data Research Group), an informal research collaboration based at the Graduate Institute of National Development, College of Social Sciences, National Taiwan University. Our members come from Taiwan, Italy, Spain, and the United Kingdom. We share ideas and work together on research. We also aim to offer policy recommendations through our research.",
   "aboutNote": "",
   "labels": {
     "details": "Research question and methods",
@@ -32,12 +32,12 @@ window.PPD_CONTENT_EN = {
     },
     {
       "title": "Populist Rhetoric and the Urban–Rural Divide",
-      "description": "We plan to compare parliamentary speech in Taiwan and Europe to examine how populist rhetoric relates to urban–rural and territorial divisions.",
+      "description": "We compare parliamentary speech in Taiwan and Europe to examine how populist rhetoric relates to urban–rural and territorial divisions.",
       "question": "How do political appeals to places and urban–rural divisions connect with anti-elite and people-centred rhetoric? How do institutional incentives shape politicians’ speech?",
-      "methods": "The proposed methods include cross-language text measurement, human annotation and cross-national survey experiment design.",
+      "methods": "Our methods include cross-language text measurement, human annotation and cross-national survey experiment design.",
       "projectLabel": "Research project",
       "projectTitle": "The Geography of Populist Rhetoric: Elite Communication and Voter Perception",
-      "application": "Application in progress: 2027–2028 NSTC–CSIC bilateral personnel exchange programme."
+      "application": "Application in progress."
     },
     {
       "title": "Language Models and Survey Research",
@@ -74,8 +74,8 @@ window.PPD_CONTENT_EN = {
     {
       "name": "廖彥傑",
       "englishName": "Yen-Chieh Liao",
-      "group": "Taiwan Research Members",
-      "role": "Assistant Professor, China and East Asian Studies, GIND, National Taiwan University",
+      "group": "Research Members @ National Taiwan University",
+      "role": "Assistant Professor, GIND, National Taiwan University",
       "interests": "Political representation, political behaviour and computational social science.",
       "url": "https://davidycliao.github.io/",
       "photo": "assets/portraits/liao.png",
@@ -87,7 +87,7 @@ window.PPD_CONTENT_EN = {
       "name": "梁貴評",
       "photo": "assets/portraits/liang.jpg",
       "englishName": "Gui Ping Liang",
-      "group": "Taiwan Research Members",
+      "group": "Research Members @ National Taiwan University",
       "role": "MA Student, GIND, National Taiwan University",
       "interests": "Studies the measurement of political language and attitudes, using language models and text analysis to examine China-related corporate discourse and legislative behaviour.",
       "url": "https://royliang12.github.io/",
@@ -98,7 +98,7 @@ window.PPD_CONTENT_EN = {
       "name": "賴禹融",
       "photo": "assets/portraits/lai.jpg",
       "englishName": "Stanley Lai",
-      "group": "Taiwan Research Members",
+      "group": "Research Members @ National Taiwan University",
       "role": "MA Student, GIND, National Taiwan University",
       "interests": "Studies comparative political institutions, Chinese politics and government responsiveness, examining how political participation connects with policy responses across institutions.",
       "url": "https://you28008841.github.io/stanleylai.github.io/",
@@ -155,11 +155,11 @@ window.PPD_CONTENT_EN = {
       "text": "National Taiwan University",
       "url": "https://www.ntu.edu.tw/english/"
     },
-    ". Our members come from Taiwan, Italy, Spain, and the United Kingdom. We share ideas and work together on research."
+    ". Our members come from Taiwan, Italy, Spain, and the United Kingdom. We share ideas and work together on research. We also aim to offer policy recommendations through our research."
   ],
   "publications": [
     {
-      "title": "Aliança Catalana and Vox in Catalonia: united in nativism, divided by the nation",
+      "title": "Aliança Catalana and Vox in Catalonia: United in nativism, divided by the nation",
       "authors": [
         "Javier Martínez-Cantó",
         "Julià Tudó-Cisquella"
@@ -170,7 +170,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1080/13597566.2025.2581974"
     },
     {
-      "title": "Central Bank Communication and House Price Expectations",
+      "title": "Central bank communication and house price expectations",
       "authors": [
         "Carola Binder",
         "Pei Kuang",
@@ -265,7 +265,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1007/s00199-024-01597-2"
     },
     {
-      "title": "Bureaucratic ‘Reinterpretation’ of Leaders’ Ideologies: A Case Study of People’s Daily’s Commentary on Xi Jinping Thought on Diplomacy",
+      "title": "Bureaucratic ‘reinterpretation’ of leaders’ ideologies: A case study of People’s Daily’s commentary on Xi Jinping Thought on Diplomacy",
       "titleZh": "官僚「再詮釋」領導人意識形態：以《人民日報》習近平外交思想的評論為例",
       "authors": [
         "Yi-nung Tsai",
@@ -311,7 +311,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1111/lsq.12459"
     },
     {
-      "title": "Geographical Representation on the Floor: Parliamentary Rules and Legislative Speeches in Party‐Centered Contexts",
+      "title": "Geographical representation on the floor: Parliamentary rules and legislative speeches in party‐centered contexts",
       "authors": [
         "Edoardo Alberto Viganò"
       ],
@@ -362,7 +362,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1177/00223433251347763"
     },
     {
-      "title": "Electoral Incentives and Geographical Representation: Evidence from an Italian Electoral Reform",
+      "title": "Electoral incentives and geographical representation: Evidence from an Italian electoral reform",
       "authors": [
         "Edoardo Alberto Viganò"
       ],
@@ -372,7 +372,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1111/lsq.12418"
     },
     {
-      "title": "Los Gobiernos de las diputaciones provinciales de España: composición e ideología",
+      "title": "Los gobiernos de las diputaciones provinciales de España: Composición e ideología",
       "authors": [
         "Javier Martínez-Cantó",
         "Francisco Olucha-Sánchez"
@@ -396,7 +396,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1016/j.euroecorev.2024.104788"
     },
     {
-      "title": "Foxes and Hedgehogs in Legislatures: Why Do Some MPs Become Policy Specialists and Others Generalists?",
+      "title": "Foxes and hedgehogs in legislatures: Why do some MPs become policy specialists and others generalists?",
       "authors": [
         "Javier Martínez-Cantó",
         "Christian Breunig",
@@ -408,7 +408,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1111/lsq.12412"
     },
     {
-      "title": "Interpersonal Resources and Insider/Outsider Dynamics in Party Office",
+      "title": "Interpersonal resources and insider/outsider dynamics in party office",
       "authors": [
         "Javier Martínez-Cantó",
         "Tània Verge"
@@ -419,7 +419,7 @@ window.PPD_CONTENT_EN = {
       "url": "https://doi.org/10.1177/00104140221089642"
     },
     {
-      "title": "The Role of Rituals in Adversarial Parliaments: An Analysis of Expressions of Collegiality in the British House of Commons",
+      "title": "The role of rituals in adversarial parliaments: An analysis of expressions of collegiality in the British House of Commons",
       "authors": [
         "David Beck",
         "David Yen-Chieh Liao",

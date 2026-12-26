@@ -26,13 +26,14 @@
       '#outputs-title': 'Research Outputs',
       '#outputs-intro': 'Published articles by Yen-Chieh Liao, Li Tang, Edoardo Alberto Viganò, and Javier Martínez-Cantó, 2022–2026.',
       '#team-title': 'Research Members',
-      '#contact-title': 'Contact'
+      '#contact-title': 'Contact',
+      '#funding-title': 'Funding'
     };
     for (const [selector, text] of Object.entries(translations)) {
       const target = document.querySelector(selector);
       if (target) target.textContent = text;
     }
-    for (const [hash, text] of Object.entries({'#about':'About P²D','#research':'Projects','#publications':'Research Updates','#research-outputs':'Outputs','#team':'Team','#contact':'Contact','#main':'Back to top'})) {
+    for (const [hash, text] of Object.entries({'#about':'About P²D','#research':'Projects','#publications':'Research Updates','#research-outputs':'Outputs','#team':'Team','#contact':'Contact','#funding':'Funding','#main':'Back to top'})) {
       document.querySelectorAll('a[href="' + hash + '"]').forEach(link => {
         if (!link.classList.contains('skip-link')) (link.querySelector('.nav-label') || link).textContent = text;
       });
@@ -292,6 +293,7 @@
     const groups = [...new Set(content.members.map(person => person.group || labels.defaultGroup))];
     team.replaceChildren(...groups.map(group => {
       const section = element('section', 'member-category');
+      if (group === '國際研究成員' || group === 'International Research Members') section.classList.add('member-category-international');
       const heading = element('h3', 'member-category-title', group);
       const grid = element('div', 'member-grid');
       grid.append(...content.members.filter(person => (person.group || labels.defaultGroup) === group).map(renderMember));

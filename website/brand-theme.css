@@ -47,8 +47,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .preview-notice .shell { padding-block: .6rem; }
 
 /* Faint Royal Palm Boulevard line art stays behind the hero copy. */
-.hero { --hero-space-top: 44px; --hero-space-bottom: 44px; --hero-art-shift: 64px; position: relative; isolation: isolate; display: block; width: 100%; margin: 0; padding: var(--hero-space-top) 0 var(--hero-space-bottom); overflow: hidden; color: #fff; background: var(--brand-navy); }
-.hero::before { content: ''; position: absolute; z-index: -1; inset: var(--hero-space-top) 0 var(--hero-space-bottom); pointer-events: none; opacity: .15; background: url('assets/ntu-palm-avenue-lineart.png') no-repeat right center / auto 108%; transform: translateX(calc(-1 * var(--hero-art-shift))) scaleX(1.35); transform-origin: right center; -webkit-mask-image: linear-gradient(90deg, transparent 22%, #000 80%); mask-image: linear-gradient(90deg, transparent 22%, #000 80%); }
+.hero { --hero-space-top: 44px; --hero-space-bottom: 44px; --hero-art-shift: 64px; --hero-art-height: 200px; position: relative; isolation: isolate; display: block; width: 100%; min-height: var(--hero-art-height); margin: 0; padding: var(--hero-space-top) 0 var(--hero-space-bottom); overflow: hidden; color: #fff; background: var(--brand-navy); }
+.hero::before { content: ''; position: absolute; z-index: -1; inset: 50% 0 auto; height: var(--hero-art-height); pointer-events: none; opacity: .15; background: url('assets/ntu-palm-avenue-lineart.png') no-repeat right center / auto 108%; transform: translate(calc(-1 * var(--hero-art-shift)), -50%) scaleX(1.35); transform-origin: right center; -webkit-mask-image: linear-gradient(90deg, transparent 22%, #000 80%); mask-image: linear-gradient(90deg, transparent 22%, #000 80%); }
 .hero::after { content: none; }
 .hero-inner { position: relative; }
 .hero-copy { width: 100%; max-width: 790px; min-width: 0; }
@@ -74,11 +74,15 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 .section-intro { max-width: none; margin-top: .75rem; color: var(--muted); font-size: 1rem; line-height: 1.8; }
 #about { padding-block: 28px 32px; border-top: 0; }
 .about-grid { display: block; }
-.about-text { max-width: 80ch; color: #344158; font-size: 1rem; line-height: 1.85; }
+.about-text { width: 100%; max-width: none; color: #344158; font-size: 1rem; line-height: 1.85; }
 .about-text p + p { margin-top: .75rem; }
 .about-text .empty-note { margin-top: .7rem; font-size: 1rem; color: var(--muted); }
 .about-text > .link-text { display: inline-block; margin-top: .75rem; font-size: .9375rem; }
 .inline-link { color: inherit; text-decoration-thickness: 1px; }
+.funding-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 2rem; }
+.funding-logo-link { display: flex; align-items: center; justify-content: center; min-height: 96px; padding: .5rem 0; }
+.funding-logo { width: 260px; height: auto; max-width: 100%; max-height: 76px; object-fit: contain; }
+.funding-logo-birmingham { width: 210px; }
 
 /* Team portraits remain circular, with a restrained three-column grid. */
 .team-layout { display: block; }
@@ -188,7 +192,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   .language-switch { margin-left: auto; }
   .menu-toggle { display: inline-flex; align-items: center; gap: .4rem; }
   .mobile-nav { width: calc(100% - 48px); }
-  .hero { --hero-space-top: 38px; --hero-space-bottom: 38px; --hero-art-shift: 32px; }
+  .hero { --hero-space-top: 38px; --hero-space-bottom: 38px; --hero-art-shift: 32px; --hero-art-height: 220px; }
   .hero-copy { max-width: 100%; }
   .hero-title-row { column-gap: 1.2rem; }
   .hero-mark { width: 76px; height: 76px; }
@@ -208,7 +212,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   .shell.header-inner { width: calc(100% - 32px); gap: .85rem; }
   .mobile-nav { width: calc(100% - 40px); }
   .site-header .brand-logo { width: 42px; height: 42px; }
-  .hero { --hero-space-top: 32px; --hero-space-bottom: 32px; --hero-art-shift: 16px; }
+  .hero { --hero-space-top: 32px; --hero-space-bottom: 32px; --hero-art-shift: 16px; --hero-art-height: 240px; }
   .hero-title-row { column-gap: 1rem; align-items: center; }
   .hero-mark { width: 62px; height: 62px; }
   .hero-heading .eyebrow { font-size: .8125rem; letter-spacing: .05em; }
@@ -229,6 +233,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   .research-row > span, .research-row .research-type { margin: 0 0 .4rem; }
   .research-row h3, .research-row h4 { font-size: 1.125rem; }
   .topic-grid { gap: 1.65rem; }
+  .funding-grid { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
   .topic-item h3 { font-size: 1.25rem; }
   .contact-actions { flex-direction: row; align-items: center; gap: 1.1rem; }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: .7rem; padding-block: 1.2rem 1.5rem; }
@@ -242,6 +247,28 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   .shell.header-inner { gap: .65rem; }
   .menu-toggle { padding-inline: .55rem; }
 }
+/* Share the international member rows so research summaries start together. */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 601px) {
+    .member-category-international .member-grid { row-gap: 0; }
+    .member-category-international .member { display: grid; grid-row: span 6; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; align-items: start; justify-items: center; }
+    .member-category-international .member:nth-child(n+4) { margin-top: 2.3rem; }
+    .member-category-international .member-info { display: contents; }
+    .member-category-international .member-info > * { width: 100%; max-width: 265px; justify-self: center; }
+    .member-category-international .member > .member-portrait-link,
+    .member-category-international .member > .member-portrait,
+    .member-category-international .member > .member-portrait-placeholder { grid-row: 1; }
+    .member-category-international .member-info > h4 { grid-row: 2; }
+    .member-category-international .member-english { grid-row: 3; }
+    .member-category-international .member-links { grid-row: 4; }
+    .member-category-international .member-info .member-role { grid-row: 5; margin-bottom: 0; }
+    .member-category-international .member-info .member-interests { grid-row: 6; margin-top: 0; }
+  }
+  @media (min-width: 601px) and (max-width: 800px) {
+    .member-category-international .member:nth-child(n+3) { margin-top: 2.25rem; }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

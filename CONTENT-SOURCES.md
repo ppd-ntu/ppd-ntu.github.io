@@ -8,7 +8,7 @@
 - 政治對立與民主韌性：依使用者指定，採《公民如何解釋政治對立.pdf》青穗學者計畫申請版本的中英文正式題名「公民如何解釋政治對立？民間因果理論與民主韌性的四個國家比較」／“How Citizens Explain Partisan Conflict: Folk Causal Theories and Democratic Resilience in Taiwan, Germany, the United Kingdom, and Italy” 與研究摘要。內容呈現臺灣、德國、英國與義大利的四國比較、開放式調查與因果圖編碼，以及部分國家的調查實驗規劃。部分研究由伯明罕大學政府學院、經濟系 2026 年研究經費支持的說明依使用者提供資訊。
 
   單位英文名稱參照伯明罕大學官方頁面的 [School of Government](https://www.birmingham.ac.uk/about/college-of-social-sciences/school-of-government) 與 [Department of Economics](https://www.birmingham.ac.uk/about/college-of-social-sciences/department-of-economics)。
-- 民粹論述與城鄉分歧：中英文計畫名稱「民粹論述的城鄉裂解：菁英怎麼說，選民怎麼聽」／“The Geography of Populist Rhetoric: Elite Communication and Voter Perception”、NSTC–CSIC 2027–2028 年雙邊人員交流計畫及「申請中」狀態由使用者提供。摘要呈現跨國國會言說與調查實驗設計。
+- 民粹論述與城鄉分歧：中英文計畫名稱「民粹論述的城鄉裂解：菁英怎麼說，選民怎麼聽」／“The Geography of Populist Rhetoric: Elite Communication and Voter Perception”及「申請中」狀態由使用者提供。依使用者最新說明，研究已在進行；網站申請註記只顯示「申請中」，不列補助計畫細節。摘要呈現跨國國會言說與調查實驗設計。
 - 語言模型與調查研究：計畫名稱 “Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences” 與 University of Birmingham IDAS Internship Fund 的研究助理實習支持說明由使用者提供。摘要依方法規劃文件整理開放式回答編碼、合成受訪者、真人基準檢驗與多代理人模擬。
 
 ## 成員個人網站與照片
@@ -42,3 +42,11 @@ Javier 的職稱參照其[英文履歷](https://javiermcanto.es/en/cv/)，依使
 Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人網站（賴禹融的照片為其頁面內嵌圖片）。Email 與個人 GitHub 連結採已核實的公開資料；賴禹融的 Email 由使用者提供。Logo 使用使用者提供的 P²D Brand Kit。版面風格參考 [Politics and Data](https://politics-and-data.com/)，未使用其團隊成員資料、文案或視覺素材。
 
 核對日期：2026-12-25。職務可能變動，個人網站為最新資訊來源。
+
+## 研究支持標誌
+
+依使用者要求，在頁尾前新增研究支持／Funding 區。標誌保留官方原色、完整圖文與長寬比例，僅以 CSS 調整顯示尺寸。
+
+- 國科會：`website/assets/funding/nstc-official.png`，取自[官方標誌下載頁](https://www.nstc.gov.tw/folksonomy/detail/95e64744-1e2e-42ed-8a16-1b95c91f21d5?l=ch)的[官方壓縮檔](https://www.nstc.gov.tw/nstc/attachments/83433777-826e-4309-8e3c-94251a0562be)，完整中英文橫式標誌。
+- University of Birmingham：`website/assets/funding/birmingham-official.svg`，取自[官方品牌指南](https://brand.birmingham.ac.uk/guidelines/logo/)的[Primary Logo ZIP](https://brand.birmingham.ac.uk/wp-content/uploads/2023/07/UoB-Primary-Logo-Lanscape.zip)，RGB positive landscape 版本。
+- 國立臺灣大學：`website/assets/funding/ntu-official.svg`，取自[臺大官方網站](https://www.ntu.edu.tw/about/CIS.html)所用的[頁首橫式標誌](https://www.ntu.edu.tw/images/icon-logo-header.svg)。
