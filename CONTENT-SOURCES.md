@@ -52,3 +52,11 @@ Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人
 - 國科會：`website/assets/funding/nstc-official.png`，取自[官方標誌下載頁](https://www.nstc.gov.tw/folksonomy/detail/95e64744-1e2e-42ed-8a16-1b95c91f21d5?l=ch)的[官方壓縮檔](https://www.nstc.gov.tw/nstc/attachments/83433777-826e-4309-8e3c-94251a0562be)，完整中英文橫式標誌。
 - University of Birmingham：`website/assets/funding/birmingham-official.svg`，取自[官方品牌指南](https://brand.birmingham.ac.uk/guidelines/logo/)的[Primary Logo ZIP](https://brand.birmingham.ac.uk/wp-content/uploads/2023/07/UoB-Primary-Logo-Lanscape.zip)，RGB positive landscape 版本。
 - 國立臺灣大學：`website/assets/funding/ntu-official.svg`，取自[臺大官方網站](https://www.ntu.edu.tw/about/CIS.html)所用的[頁首橫式標誌](https://www.ntu.edu.tw/images/icon-logo-header.svg)。
+
+## 主視覺插畫
+
+- Network：沿用早期網站的 `website/assets/network-field.svg` 純節點與連線圖，以 CSS 延展為全幅背景。
+- 椰林大道：沿用既有 `website/assets/ntu-palm-avenue-lineart.png`，未更動原圖。
+- 傅鐘：`website/assets/ntu-fu-bell-lineart.png` 由內建 imagegen 產生，以[台大訪客中心傅鐘介紹](https://visitorcenter.ntu.edu.tw/eng/News_Photo_Content_n_74866_s_82585.html)內的圖樣核對圓環鐘架、懸鐘與基座，採與椰林相同的淡色線稿風格。官方原始參考圖僅用於外形核對，未放入發布資料夾。
+
+三層背景保留圖像比例與主要特色，配色、Logo、字體、文案版型及成員照片樣式維持原有設定。
