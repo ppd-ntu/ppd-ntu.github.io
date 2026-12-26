@@ -269,9 +269,9 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   }
 }
 
-/* A small pause separates international appointments from research interests. */
-.member-category-international .member-info .member-role { margin-bottom: 0; }
-.member-category-international .member-info .member-interests { margin-top: .65rem; }
+/* A small pause separates appointments from research interests. */
+.member-category .member-info .member-role { margin-bottom: 0; }
+.member-category .member-info .member-interests { margin-top: .65rem; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
