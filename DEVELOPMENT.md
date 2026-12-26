@@ -32,7 +32,7 @@ Both languages use a first-person introduction, direct project summaries, plain-
 
 ## Current content
 
-The introduction identifies P²D as an informal academic research collaboration based at GIND, College of Social Sciences, National Taiwan University. It links each institution to its official website and uses the same content width as the following sections. Members come from Taiwan, Italy, Spain and the United Kingdom. The introduction also notes the aim of offering policy recommendations through research.
+The introduction identifies P²D as an informal academic research collaboration based at GIND, College of Social Sciences, National Taiwan University. It links each institution to its official website and uses the same content width as the following sections. Members come from Taiwan, Italy, Spain and the United Kingdom. The introduction describes collaboration on cross-national research projects and papers, and the aim of using this work to develop policy recommendations.
 
 The hero reads “P²D RESEARCH GROUP @ NTU” and uses a faint, transparent line drawing inspired by NTU’s Royal Palm Boulevard. Both languages share the same navy background, artwork, opacity and responsive image box (200px desktop, 220px tablet, 240px phone). The artwork is centred vertically on the right and shifted left by 64px, 32px or 16px, with a horizontal 1.35× stretch. Its size is independent of each language’s text height. The transparent PNG in `website/assets/ntu-palm-avenue-lineart.png` was generated for this website with imagegen.
 
@@ -40,7 +40,7 @@ Member summaries within each group share grid rows on wider screens, with the or
 
 The team categories are Research Members @ National Taiwan University and International Research Members (「研究成員 @ 台灣大學」與「國際研究成員」). There are six displayed members, with three people per desktop row and 120px circular portraits. The international members are Li Tang, Edoardo Alberto Viganò and Javier Martínez-Cantó. Li Tang uses the photo supplied by the user. Email, website and verified GitHub badges appear directly below each name, before the affiliation. All six Email links are supplied or publicly verified.
 
-International affiliations are translated into Chinese on the Chinese page; Javier’s affiliation uses full institution names without a parenthetical abbreviation. Portraits have a pale gray ring and soft glow, bounce gently on hover and open the member’s website in a new tab. Reduced-motion preferences disable the animation. Li Tang’s interest paragraph has one line of extra space above it in both languages. Yen-Chieh Liao and Edoardo’s interest paragraphs use compact spacing. Gui Ping Liang and Stanley Lai are listed as MA students at GIND, National Taiwan University.
+International affiliations are translated into Chinese on the Chinese page; Javier’s affiliation uses full institution names without a parenthetical abbreviation. Portraits have a pale gray ring and soft glow, bounce gently on hover and open the member’s website in a new tab. Reduced-motion preferences disable the animation. All six members use the same small gap between their role and research interests; summaries within each group align horizontally on wider screens. Gui Ping Liang and Stanley Lai are listed as MA students at GIND, National Taiwan University.
 
 Research Updates is a single list, with no year or theme group headings. It contains three conference notices (2026 EPSA/APSA and two 2027 presentations). No working-paper entries are currently displayed. No R&R label is displayed for Knocking on the Wrong Door.
 
