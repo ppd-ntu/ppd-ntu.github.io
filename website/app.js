@@ -164,8 +164,9 @@
       const description = [topic.description, topic.methods].filter(Boolean).join(' ');
       const paragraph = element('p');
       if (topic.projectTitle) {
-        const projectLabel = topic.projectLabel || (english ? 'Research project' : '研究計畫');
-        paragraph.append(element('strong', 'project-name', projectLabel + (english ? ': ' : '：') + topic.projectTitle), document.createTextNode(' '));
+        const projectLabel = topic.projectLabel ?? (english ? 'Research project' : '研究計畫');
+        const projectName = (projectLabel ? projectLabel + (english ? ': ' : '：') : '') + topic.projectTitle;
+        paragraph.append(element(topic.projectTitleItalic ? 'em' : 'strong', 'project-name', projectName), document.createTextNode(' '));
       }
       paragraph.append(document.createTextNode(description));
       if (topic.support) paragraph.append(document.createTextNode(' ' + topic.support));

@@ -2,63 +2,67 @@ window.PPD_CONTENT = {
   "preview": false,
   "title": "P²D｜政治、政策與資料研究群",
   "description": "P²D 是以國立臺灣大學社會科學院國家發展研究所為基地的非正式學術合作團隊，成員來自臺灣、義大利、西班牙與英國。",
-  "heroIntro": "我們用大語言模型、調查與計算方法，研究政治代表、政治對立、城鄉分歧與民主治理。",
-  "aboutDescription": "我們是政治、政策與資料研究群（P²D），以國立臺灣大學社會科學院國家發展研究所為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，合作推進跨國研究計畫、撰寫論文，也希望透過研究，為政府部門與企業提供政策建議。",
+  "heroIntro": "我們用大語言模型、調查、實驗與計算方法，研究政治代表、政治對立、城鄉分歧與民主治理。",
+  "aboutDescription": "我們是政治、政策與資料研究群（P²D），一個以國立臺灣大學社會科學院國家發展研究所為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，合作進行跨國研究計畫、撰寫論文，也希望為政府部門與企業提供政策建議。",
   "aboutNote": "",
   "topics": [
     {
       "title": "原住民族政治代表",
-      "description": "我們研究臺灣原住民族保留席次下，政治代表、資源分配與身分邊界的關係。",
+      "description": "我們研究臺灣原住民族保障席次下，政治菁英宣稱代表誰、資源實際流向誰，以及原鄉與都會族人的需求是否被納入。分析區分全體原住民族、己族與己部落的代表宣稱。另以西拉雅正名與平埔相關修法，觀察法律身分與選民範圍變動時的代表回應。",
       "question": "代表宣稱與實際資源分配是否指向相同群體？當身分與制度邊界改變時，政治菁英如何回應？",
-      "methods": "計畫分析立法文本與地方資源分配追蹤資料，並設計專家調查、進行錨點校準。",
+      "methods": "研究結合立法文本分析、地方資源分配的鄉鎮年度追蹤資料，以及政治菁英訪談與專家評分；以大語言模型輔助編碼，並用錨定情境校準評分尺度，對照代表宣稱、資源分配與選舉支持。",
       "projectTitle": "原住民政治菁英之代表宣稱、分配政治與身分邊界政治",
-      "projectLabel": "國科會計畫",
-      "support": "研究經費支持：臺灣國家科學及技術委員會（國科會），2027–2029 年。"
+      "projectLabel": "",
+      "support": "研究經費獎助：臺灣國家科學及技術委員會（國科會），2027–2029 年。",
+      "projectTitleItalic": true
     },
     {
       "title": "政治對立與民主韌性",
-      "description": "比較臺灣、德國、英國與義大利公民如何解釋政治對立，分析這些「民間因果理論」與民主態度的關係。",
+      "description": "本研究比較臺灣、德國、英國與義大利公民如何解釋政治對立，分析責任歸屬、衝突是否可改善，以及這些「民間因果理論」與跨陣營敵意、民主態度的關係，包括對己方違反民主規範的容忍。",
       "question": "對政治對立的不同解釋，如何連結敵意與民主態度？校正跨陣營的誤解，能否改變公民的看法？",
-      "methods": "預計運用開放式調查與因果圖編碼；部分國家另規劃調查實驗。",
-      "projectLabel": "研究計畫",
+      "methods": "研究以開放式問卷蒐集解釋，編碼為因果圖，並對照各陣營對彼此解釋的推測與實際回答。後續規劃在臺、英、德進行敘事實驗，另在臺、英檢驗提供對方的實際解釋，能否修正誤解並影響民主態度。",
+      "projectLabel": "",
       "projectTitle": "公民如何解釋政治對立？民間因果理論與民主韌性的四個國家比較",
-      "support": "部分研究由英國伯明罕大學政府學院與經濟系的 2026 年研究經費支持。"
+      "support": "部分研究獲英國伯明罕大學政府學院與經濟系的 2026 年研究經費獎助。",
+      "projectTitleItalic": true
     },
     {
       "title": "民粹論述與城鄉分歧",
-      "description": "比較臺灣與歐洲的國會言說，研究民粹論述與城鄉、地域分歧的關係。",
+      "description": "我們比較臺灣與丹麥、德國、義大利、西班牙、英國的國會言說，研究反菁英、「一般人民」與地域怨懟的論述如何連結城鄉分歧，並比較民粹與主流政黨的策略。",
       "question": "地方與城鄉的政治表述，如何連結反菁英與人民中心的論述？制度誘因又如何影響政治人物的言說？",
-      "methods": "我們以跨語言文本測量與人工標註分析國會言說，並設計跨國調查實驗。",
-      "projectLabel": "研究計畫",
+      "methods": "方法結合地名辨識、選區社經資料與跨語言文本測量，以雙盲人工標註檢驗效度，尤其關注繁體中文的表現。後續規劃以真實國會修辭設計跨國調查實驗，檢驗地域線索如何影響民粹訴求的說服力與選民感知。",
+      "projectLabel": "",
       "projectTitle": "民粹論述的城鄉裂解：菁英怎麼說，選民怎麼聽",
-      "application": "申請中。"
+      "application": "申請中。",
+      "projectTitleItalic": true
     },
     {
       "title": "語言模型與調查研究",
-      "description": "以真人資料為基準，檢驗語言模型在開放式回答編碼、合成受訪者與多代理人模擬中的表現及限制。",
+      "description": "我們以真人調查、人工編碼與真人實驗為基準，檢驗語言模型在開放式回答編碼、合成受訪者與多代理人模擬中的可靠性。分析同時記錄受訪者提到的成因與因果連結，並比較模型能否重現真人的解釋與實驗效果。",
       "question": "如何以人工編碼與真人實驗為基準，檢驗模型輸出的效度？在不同語言與政治脈絡中，模型的表現與限制為何？",
-      "methods": "規劃在本地部署開放權重模型，並採用參數高效微調。",
-      "projectLabel": "研究計畫",
+      "methods": "方法規劃結合在地部署的開放權重模型與參數高效微調，比較提示詞、受訪者資訊及對話設定，評估跨語言表現、估計差距、不確定性與角色一致性。研究也將記錄模型版本及設定以利重複檢驗，並在受控研究環境中處理調查資料。",
+      "projectLabel": "",
       "projectTitle": "開放權重大型語言模型的治理價值觀：可靠性與跨國差異",
-      "support": "研究助理實習支持：英國伯明罕大學 IDAS Internship Fund。"
+      "support": "研究助理實習支持：英國伯明罕大學 IDAS Internship Fund。",
+      "projectTitleItalic": true
     }
   ],
   "research": [
     {
       "type": "預定會議發表 · 2027",
-      "title": "Masking the Slogan: Measuring Formulaic State Language in Corporate Reports with Language Models",
+      "title": "Masking the slogan: Measuring formulaic state language in corporate reports with language models",
       "description": "梁貴評（Gui Ping Liang）。預定於 Asian Political Methodology Meeting（Asian PolMeth 2027）發表；香港，2027 年 1 月 8–9 日。",
       "url": "https://royliang12.github.io/research/"
     },
     {
       "type": "預定會議發表 · 2027",
-      "title": "Distance That Divides: Interest versus Ideology in European Parliament Defection on China Economic Votes",
-      "description": "梁貴評（Gui Ping Liang）。預定於第 84 屆 Midwest Political Science Association Annual Conference（MPSA 2027）進行 panel presentation；芝加哥，2027 年 4 月 1–4 日。",
+      "title": "Distance that divides: Interest versus ideology in European Parliament defection on China economic votes",
+      "description": "梁貴評（Gui Ping Liang）。預定於第 84 屆 Midwest Political Science Association Annual Conference（MPSA 2027）進行分組發表；芝加哥，2027 年 4 月 1–4 日。",
       "url": "https://royliang12.github.io/research/"
     },
     {
       "type": "會議發表 · 2026",
-      "title": "Knocking on the Wrong Door: Partisan Canvassing and Asymmetric Belief Updating in Britain.",
+      "title": "Knocking on the wrong door: Partisan canvassing and asymmetric belief updating in Britain",
       "description": "廖彥傑（Yen-Chieh Liao）與 Li Tang。2026 年會議發表：European Political Science Association（EPSA）Annual Conference；American Political Science Association（APSA）Annual Meeting & Exhibition。",
       "url": "https://www.dropbox.com/scl/fi/g06t09yxv2rr6jhyq43cj/Canvassing_and_misperception.pdf?rlkey=h8gcnllltoqcntvot8fmew0rz&st=jxcxu9zr&dl=0"
     }
@@ -94,7 +98,7 @@ window.PPD_CONTENT = {
       "englishName": "Stanley Lai",
       "group": "研究成員 @ 台灣大學",
       "role": "國立臺灣大學國家發展研究所｜碩士生",
-      "interests": "關注比較政治制度、中國政治與政府回應，探討不同制度下政治參與如何連結政策回應。",
+      "interests": "關注比較政治制度、中國政治與政府回應，研究不同制度下政治參與與政策回應的關係。",
       "url": "https://you28008841.github.io/stanleylai.github.io/",
       "email": "larry901210@gmail.com"
     },
@@ -134,7 +138,7 @@ window.PPD_CONTENT = {
     "url": "https://github.com/ppd-ntu"
   },
   "aboutDescriptionParts": [
-    "我們是政治、政策與資料研究群（P²D），以",
+    "我們是政治、政策與資料研究群（P²D），一個以",
     {
       "text": "國立臺灣大學",
       "url": "https://www.ntu.edu.tw/"
@@ -147,7 +151,7 @@ window.PPD_CONTENT = {
       "text": "國家發展研究所",
       "url": "https://www.nd.ntu.edu.tw/"
     },
-    "為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，合作推進跨國研究計畫、撰寫論文，也希望透過研究，為政府部門與企業提供政策建議。"
+    "為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，合作進行跨國研究計畫、撰寫論文，也希望為政府部門與企業提供政策建議。"
   ],
   "publications": [
     {

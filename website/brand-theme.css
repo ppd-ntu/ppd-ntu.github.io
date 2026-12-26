@@ -46,10 +46,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .preview-notice { background: #edf1f6; color: #36445b; border-bottom: 1px solid var(--line); font-size: .875rem; }
 .preview-notice .shell { padding-block: .6rem; }
 
-/* Faint Royal Palm Boulevard line art stays behind the hero copy. */
+/* Original research network on the left, Royal Palm Boulevard on the right. */
 .hero { --hero-space-top: 44px; --hero-space-bottom: 44px; --hero-art-shift: 64px; --hero-art-height: 200px; position: relative; isolation: isolate; display: block; width: 100%; min-height: var(--hero-art-height); margin: 0; padding: var(--hero-space-top) 0 var(--hero-space-bottom); overflow: hidden; color: #fff; background: var(--brand-navy); }
 .hero::before { content: ''; position: absolute; z-index: -1; inset: 50% 0 auto; height: var(--hero-art-height); pointer-events: none; opacity: .15; background: url('assets/ntu-palm-avenue-lineart.png') no-repeat right center / auto 108%; transform: translate(calc(-1 * var(--hero-art-shift)), -50%) scaleX(1.35); transform-origin: right center; -webkit-mask-image: linear-gradient(90deg, transparent 22%, #000 80%); mask-image: linear-gradient(90deg, transparent 22%, #000 80%); }
-.hero::after { content: none; }
+.hero::after { content: ''; position: absolute; z-index: -1; inset: 50% 0 auto; height: var(--hero-art-height); pointer-events: none; transform: translateY(-50%); opacity: .10; background: url('assets/hero-connections.svg') no-repeat left center / auto 125%; -webkit-mask-image: linear-gradient(90deg, #000, #000 18%, transparent 52%); mask-image: linear-gradient(90deg, #000, #000 18%, transparent 52%); }
 .hero-inner { position: relative; }
 .hero-copy { width: 100%; max-width: 790px; min-width: 0; }
 .hero-title-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 1.5rem; row-gap: 0; min-width: 0; }
@@ -155,7 +155,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 .topic-item, .topic-item:nth-child(2), .topic-item:nth-child(3), .topic-item:nth-child(4) { min-width: 0; padding: 0; border: 0; background: transparent; }
 .topic-icon { display: none; }
 .topic-item h3 { margin: 0 0 .5rem; color: var(--ink); font-size: 1.25rem; line-height: 1.5; font-weight: 600; letter-spacing: 0; }
-.topic-item p { max-width: 80ch; color: #526074; font-size: 1rem; line-height: 1.8; }
+.topic-item p { width: 100%; max-width: none; color: #526074; font-size: 1rem; line-height: 1.8; }
 .project-name { display: block; margin-bottom: .35rem; font-size: .9375rem; line-height: 1.6; font-weight: 500; }
 .topic-details { margin-top: .65rem; }
 .topic-details summary { display: list-item; width: fit-content; max-width: 100%; color: var(--ink); font-size: .90625rem; line-height: 1.7; font-weight: 500; cursor: pointer; }
@@ -199,6 +199,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   .hero-copy h1 { font-size: 2rem; }
   html[lang='en'] .hero-copy h1 { font-size: 2.25rem; }
   .hero::before { opacity: .12; }
+  .hero::after { opacity: .07; background-size: auto 110%; }
   .section { padding-block: 36px; }
   .section-heading { margin-bottom: 1.6rem; }
   h2, .contact-copy h2 { font-size: 1.625rem; }
@@ -220,6 +221,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   html[lang='en'] .hero-copy h1 { font-size: 1.875rem; line-height: 1.25; letter-spacing: -.025em; }
   .hero-intro { margin-top: 1.1rem; font-size: 1rem; line-height: 1.8; }
   .hero::before { opacity: .09; }
+  .hero::after { opacity: .04; background-size: auto 95%; }
   .section { padding-block: 30px; }
   #about { padding-block: 25px 30px; }
   h2, .contact-copy h2 { font-size: 1.5rem; }

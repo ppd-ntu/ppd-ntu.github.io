@@ -2,7 +2,7 @@ window.PPD_CONTENT_EN = {
   "preview": false,
   "title": "P²D | Politics, Policy and Data Research Group",
   "description": "P²D is an informal research collaboration based at GIND, College of Social Sciences, National Taiwan University, with members from Taiwan, Italy, Spain, and the United Kingdom.",
-  "heroIntro": "We study political representation, political conflict, urban–rural divides and democratic governance. Our work uses surveys, large language models and computational methods.",
+  "heroIntro": "We study political representation, political conflict, urban–rural divides and democratic governance. Our work uses large language models, surveys, experiments and computational methods.",
   "aboutDescription": "P²D is an informal research collaboration based at GIND, College of Social Sciences, National Taiwan University. Members from Taiwan, Italy, Spain and the UK work on cross-national research projects and joint papers, and aim to offer policy advice to government agencies and businesses.",
   "aboutNote": "",
   "labels": {
@@ -14,57 +14,61 @@ window.PPD_CONTENT_EN = {
   "topics": [
     {
       "title": "Indigenous Political Representation",
-      "description": "We study political representation, local resource allocation and identity boundaries under Taiwan’s Indigenous reserved seats.",
+      "description": "We examine whom Indigenous political elites claim to represent, where resources go and how legal recognition affects voter eligibility under Taiwan’s reserved-seat system.",
       "question": "Do representative claims and resource allocation reach the same groups? How do political elites respond when identity and institutional boundaries change?",
-      "methods": "We plan to combine legislative text analysis and panel data on local resource allocation with expert survey design and anchor calibration.",
+      "methods": "Planned research combines legislative text analysis, panel data on local resource allocation, elite interviews and expert ratings. Language model-assisted coding will measure representative claims; anchoring vignettes will calibrate rating scales.",
       "projectTitle": "Representing Whom? Distributive Politics under Taiwan's Indigenous Reserved Seats",
-      "projectLabel": "NSTC project",
-      "support": "Research funding: National Science and Technology Council (NSTC), Taiwan, 2027–2029."
+      "projectLabel": "",
+      "support": "Research funding: National Science and Technology Council (NSTC), Taiwan, 2027–2029.",
+      "projectTitleItalic": true
     },
     {
       "title": "Political Conflict and Democratic Resilience",
-      "description": "The study compares citizens’ explanations of partisan conflict in Taiwan, Germany, the United Kingdom and Italy, and asks how these explanations relate to democratic attitudes.",
+      "description": "We compare how citizens in Taiwan, Germany, the UK and Italy explain partisan conflict, and how these beliefs relate to hostility and democratic attitudes.",
       "question": "How do different explanations of political conflict relate to hostility and democratic attitudes? Can correcting misunderstandings across political camps change citizens’ views?",
-      "methods": "Planned methods include open-ended surveys, causal graph coding and survey experiments in selected countries.",
-      "projectLabel": "Research project",
+      "methods": "Open-ended surveys and causal-graph coding map explanations and cross-camp misunderstandings. Planned experiments in selected countries will test alternative causal accounts and whether sharing the other camp’s explanations can reduce misperceptions and affect democratic attitudes.",
+      "projectLabel": "",
       "projectTitle": "How Citizens Explain Partisan Conflict: Folk Causal Theories and Democratic Resilience in Taiwan, Germany, the United Kingdom, and Italy",
-      "support": "Part of this research was supported by 2026 research funds from the School of Government and the Department of Economics, University of Birmingham."
+      "support": "Part of this research was supported by 2026 research funds from the School of Government and the Department of Economics, University of Birmingham.",
+      "projectTitleItalic": true
     },
     {
       "title": "Populist Rhetoric and the Urban–Rural Divide",
-      "description": "We compare parliamentary speech in Taiwan and Europe to examine how populist rhetoric relates to urban–rural and territorial divisions.",
+      "description": "We compare parliamentary speech in Taiwan and five European democracies to examine how populist rhetoric connects with urban–rural divisions, across both populist and mainstream parties.",
       "question": "How do political appeals to places and urban–rural divisions connect with anti-elite and people-centred rhetoric? How do institutional incentives shape politicians’ speech?",
-      "methods": "Our methods include cross-language text measurement, human annotation and cross-national survey experiment design.",
-      "projectLabel": "Research project",
+      "methods": "Our approach combines cross-language text measurement, constituency data and double-blind human annotation. We plan to design cross-national survey experiments using parliamentary language to test how territorial cues shape voter perceptions.",
+      "projectLabel": "",
       "projectTitle": "The Geography of Populist Rhetoric: Elite Communication and Voter Perception",
-      "application": "Application in progress."
+      "application": "Application in progress.",
+      "projectTitleItalic": true
     },
     {
       "title": "Language Models and Survey Research",
-      "description": "We assess how reliably language models code open-ended responses, generate synthetic respondents and run multi-agent simulations, using human data as the benchmark.",
+      "description": "We test how reliably language models code open-ended responses, generate synthetic respondents and run multi-agent simulations, using human coding, surveys and experiments as benchmarks.",
       "question": "How can human coding and experiments with human participants serve as benchmarks for model validity? How do model performance and limitations vary across languages and political contexts?",
-      "methods": "We plan to run open-weight models locally and use parameter-efficient fine-tuning.",
-      "projectLabel": "Research project",
+      "methods": "Planned methods combine locally deployed open-weight models with parameter-efficient fine-tuning. We will compare outputs across languages and settings, report uncertainty, and record model versions for reproducibility.",
+      "projectLabel": "",
       "projectTitle": "Governance Values in Open-Weight LLMs: Reliability and Cross-National Differences",
-      "support": "Research assistant internship support: IDAS Internship Fund, University of Birmingham."
+      "support": "Research assistant internship support: IDAS Internship Fund, University of Birmingham.",
+      "projectTitleItalic": true
     }
   ],
   "research": [
     {
       "type": "Scheduled presentation · 2027",
-      "title": "Masking the Slogan: Measuring Formulaic State Language in Corporate Reports with Language Models",
-      "description": "Gui Ping Liang. Presentation at the Asian Political Methodology Meeting (Asian PolMeth 2027), Hong Kong, January 8–9, 2027.",
+      "title": "Masking the slogan: Measuring formulaic state language in corporate reports with language models",
+      "description": "Gui Ping Liang. Scheduled presentation at the Asian Political Methodology Meeting (Asian PolMeth 2027), Hong Kong, January 8–9, 2027.",
       "url": "https://royliang12.github.io/research/"
     },
     {
       "type": "Scheduled presentation · 2027",
-      "title": "Distance That Divides: Interest versus Ideology in European Parliament Defection on China Economic Votes",
-      "description": "Gui Ping Liang. Panel presentation at the 84th Annual Midwest Political Science Association Conference (MPSA 2027), Chicago, April 1–4, 2027.",
+      "title": "Distance that divides: Interest versus ideology in European Parliament defection on China economic votes",
+      "description": "Gui Ping Liang. Scheduled panel presentation at the 84th Annual Midwest Political Science Association Conference (MPSA 2027), Chicago, April 1–4, 2027.",
       "url": "https://royliang12.github.io/research/"
     },
     {
       "type": "Conference presentation · 2026",
-      "title": "Knocking on the Wrong Door: Partisan Canvassing and Asymmetric Belief Updating in Britain.",
+      "title": "Knocking on the wrong door: Partisan canvassing and asymmetric belief updating in Britain",
       "description": "Yen-Chieh Liao and Li Tang. Conference presentations at the 2026 Annual Conference of the European Political Science Association (EPSA) and the 2026 American Political Science Association (APSA) Annual Meeting & Exhibition.",
       "url": "https://www.dropbox.com/scl/fi/g06t09yxv2rr6jhyq43cj/Canvassing_and_misperception.pdf?rlkey=h8gcnllltoqcntvot8fmew0rz&st=jxcxu9zr&dl=0"
     }
@@ -89,7 +93,7 @@ window.PPD_CONTENT_EN = {
       "englishName": "Gui Ping Liang",
       "group": "Research Members @ National Taiwan University",
       "role": "MA Student, GIND, National Taiwan University",
-      "interests": "Studies the measurement of political language and attitudes, using language models and text analysis to examine China-related corporate discourse and legislative behaviour.",
+      "interests": "Measurement of political language and attitudes; language models and text analysis of China-related corporate discourse and legislative behaviour.",
       "url": "https://royliang12.github.io/",
       "email": "royliang1225@gmail.com",
       "github": "https://github.com/royliang12"
@@ -100,7 +104,7 @@ window.PPD_CONTENT_EN = {
       "englishName": "Stanley Lai",
       "group": "Research Members @ National Taiwan University",
       "role": "MA Student, GIND, National Taiwan University",
-      "interests": "Studies comparative political institutions, Chinese politics and government responsiveness, examining how political participation connects with policy responses across institutions.",
+      "interests": "Comparative political institutions, Chinese politics and government responsiveness; political participation and policy responses across institutional settings.",
       "url": "https://you28008841.github.io/stanleylai.github.io/",
       "email": "larry901210@gmail.com"
     },
@@ -109,7 +113,7 @@ window.PPD_CONTENT_EN = {
       "photo": "assets/portraits/tang-user.png",
       "group": "International Research Members",
       "role": "Assistant Professor, Department of Economics, University of Birmingham",
-      "interests": "Studies the formation of beliefs and opinions, drawing on behavioural macroeconomics and comparative politics.",
+      "interests": "Belief and opinion formation; behavioural macroeconomics and comparative politics.",
       "url": "https://litangmacro.github.io/",
       "email": "LiTang.Econ@gmail.com",
       "interestsSpacing": "one-line"
@@ -119,7 +123,7 @@ window.PPD_CONTENT_EN = {
       "photo": "assets/portraits/vigano.jpg",
       "group": "International Research Members",
       "role": "Visiting Professor in Quantitative Methods, Universidad Carlos III de Madrid",
-      "interests": "Studies political representation, electoral systems, parties and political violence, with interests in causal inference and quantitative text analysis.",
+      "interests": "Political representation, electoral systems, parties and political violence; causal inference and quantitative text analysis.",
       "url": "https://eavigano.github.io/",
       "email": "eaviganoac@gmail.com",
       "interestsSpacing": "none"
@@ -129,7 +133,7 @@ window.PPD_CONTENT_EN = {
       "photo": "assets/portraits/javier.jpg",
       "group": "International Research Members",
       "role": "César Nombela Research Fellow, Institute of Public Goods and Policies – Spanish National Research Council",
-      "interests": "Studies political representation, parties and parliaments, focusing on the rise of the radical right and the distribution of power under federalism.",
+      "interests": "Political representation, parties and parliaments; the rise of the radical right and the distribution of power under federalism.",
       "url": "https://javiermcanto.es/en/",
       "email": "javiermcanto@csic.es"
     }
