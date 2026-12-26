@@ -27,13 +27,14 @@
       '#outputs-intro': 'Published articles by Yen-Chieh Liao, Li Tang, Edoardo Alberto Viganò, and Javier Martínez-Cantó, 2022–2026.',
       '#team-title': 'Research Members',
       '#contact-title': 'Contact',
-      '#funding-title': 'Funding'
+      '#funding-title': 'Supported by',
+      '#funding-note': 'We thank the following institutions for supporting our research and academic exchange.'
     };
     for (const [selector, text] of Object.entries(translations)) {
       const target = document.querySelector(selector);
       if (target) target.textContent = text;
     }
-    for (const [hash, text] of Object.entries({'#about':'About P²D','#research':'Projects','#publications':'Research Updates','#research-outputs':'Outputs','#team':'Team','#contact':'Contact','#funding':'Funding','#main':'Back to top'})) {
+    for (const [hash, text] of Object.entries({'#about':'About P²D','#research':'Projects','#publications':'Research Updates','#research-outputs':'Outputs','#team':'Team','#contact':'Contact','#funding':'Supported by','#main':'Back to top'})) {
       document.querySelectorAll('a[href="' + hash + '"]').forEach(link => {
         if (!link.classList.contains('skip-link')) (link.querySelector('.nav-label') || link).textContent = text;
       });

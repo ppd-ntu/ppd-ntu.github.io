@@ -47,7 +47,7 @@ Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人
 
 ## 研究獎助標誌
 
-依使用者要求，在頁尾前新增研究獎助／Funding 區。標誌保留官方原色、完整圖文與長寬比例，僅以 CSS 調整顯示尺寸。
+依使用者要求，在頁尾前新增研究獎助／Supported by 區，依使用者要求加上感謝單位支持研究與學術交流的簡短中英文致謝。標誌保留官方原色、完整圖文與長寬比例，僅以 CSS 調整顯示尺寸。
 
 - 國科會：`website/assets/funding/nstc-official.png`，取自[官方標誌下載頁](https://www.nstc.gov.tw/folksonomy/detail/95e64744-1e2e-42ed-8a16-1b95c91f21d5?l=ch)的[官方壓縮檔](https://www.nstc.gov.tw/nstc/attachments/83433777-826e-4309-8e3c-94251a0562be)，完整中英文橫式標誌。
 - University of Birmingham：`website/assets/funding/birmingham-official.svg`，取自[官方品牌指南](https://brand.birmingham.ac.uk/guidelines/logo/)的[Primary Logo ZIP](https://brand.birmingham.ac.uk/wp-content/uploads/2023/07/UoB-Primary-Logo-Lanscape.zip)，RGB positive landscape 版本。

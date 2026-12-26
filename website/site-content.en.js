@@ -3,7 +3,7 @@ window.PPD_CONTENT_EN = {
   "title": "P²D | Politics, Policy and Data Research Group",
   "description": "P²D is an informal interdisciplinary research collaboration based at GIND, College of Social Sciences, National Taiwan University, with members from Taiwan, Italy, Spain, and the United Kingdom.",
   "heroIntro": "We study political representation, political conflict, urban–rural divides and democratic governance. Our work uses large language models, surveys, experiments and computational methods.",
-  "aboutDescription": "P²D is an informal interdisciplinary research collaboration based at GIND, College of Social Sciences, National Taiwan University. Members from Taiwan, Italy, Spain and the UK work on cross-national research projects and joint papers, and aim to offer policy advice to government agencies and businesses.",
+  "aboutDescription": "P²D is an informal interdisciplinary research collaboration based at GIND x College of Social Sciences x National Taiwan University. Members from Taiwan, Italy, Spain and the UK work on cross-national research projects and joint papers, and aim to offer policy advice to government agencies and businesses.",
   "aboutNote": "",
   "labels": {
     "details": "Research question and methods",
@@ -149,12 +149,12 @@ window.PPD_CONTENT_EN = {
       "text": "GIND",
       "url": "https://www.nd.ntu.edu.tw/nd_en/"
     },
-    ", ",
+    " x ",
     {
       "text": "College of Social Sciences",
       "url": "https://coss.ntu.edu.tw/cossEN/Default.html"
     },
-    ", ",
+    " x ",
     {
       "text": "National Taiwan University",
       "url": "https://www.ntu.edu.tw/english/"
