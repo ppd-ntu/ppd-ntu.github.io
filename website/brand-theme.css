@@ -247,25 +247,25 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
   .shell.header-inner { gap: .65rem; }
   .menu-toggle { padding-inline: .55rem; }
 }
-/* Share the international member rows so research summaries start together. */
+/* Share member rows within each group so research summaries start together. */
 @supports (grid-template-rows: subgrid) {
   @media (min-width: 601px) {
-    .member-category-international .member-grid { row-gap: 0; }
-    .member-category-international .member { display: grid; grid-row: span 6; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; align-items: start; justify-items: center; }
-    .member-category-international .member:nth-child(n+4) { margin-top: 2.3rem; }
-    .member-category-international .member-info { display: contents; }
-    .member-category-international .member-info > * { width: 100%; max-width: 265px; justify-self: center; }
-    .member-category-international .member > .member-portrait-link,
-    .member-category-international .member > .member-portrait,
-    .member-category-international .member > .member-portrait-placeholder { grid-row: 1; }
-    .member-category-international .member-info > h4 { grid-row: 2; }
-    .member-category-international .member-english { grid-row: 3; }
-    .member-category-international .member-links { grid-row: 4; }
-    .member-category-international .member-info .member-role { grid-row: 5; margin-bottom: 0; }
-    .member-category-international .member-info .member-interests { grid-row: 6; margin-top: 0; }
+    .member-category .member-grid { row-gap: 0; }
+    .member-category .member { display: grid; grid-row: span 6; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; align-items: start; justify-items: center; }
+    .member-category .member:nth-child(n+4) { margin-top: 2.3rem; }
+    .member-category .member-info { display: contents; }
+    .member-category .member-info > * { width: 100%; max-width: 265px; justify-self: center; }
+    .member-category .member > .member-portrait-link,
+    .member-category .member > .member-portrait,
+    .member-category .member > .member-portrait-placeholder { grid-row: 1; }
+    .member-category .member-info > h4 { grid-row: 2; }
+    .member-category .member-english { grid-row: 3; }
+    .member-category .member-links { grid-row: 4; }
+    .member-category .member-info .member-role { grid-row: 5; margin-bottom: 0; }
+    .member-category .member-info .member-interests { grid-row: 6; margin-top: 0; }
   }
   @media (min-width: 601px) and (max-width: 800px) {
-    .member-category-international .member:nth-child(n+3) { margin-top: 2.25rem; }
+    .member-category .member:nth-child(n+3) { margin-top: 2.25rem; }
   }
 }
 
