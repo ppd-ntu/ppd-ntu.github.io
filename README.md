@@ -5,6 +5,6 @@
 # Politics, Policy and Data Research Group
 ## 政治、政策與資料研究群
 
-**P²D 是一個以[國立臺灣大學](https://www.ntu.edu.tw/)[社會科學院](https://coss.ntu.edu.tw/)[國家發展研究所](https://www.nd.ntu.edu.tw/)為基地的非正式研究群**，匯聚來自臺灣、義大利、西班牙與英國的研究成員。我們結合政治研究、公共政策與資料方法，探索政治代表、社會分歧與民主治理。
+我們是政治、政策與資料研究群（P²D），以[國立臺灣大學](https://www.ntu.edu.tw/)[社會科學院](https://coss.ntu.edu.tw/)[國家發展研究所](https://www.nd.ntu.edu.tw/)為基地的非正式學術合作團隊。成員來自臺灣、義大利、西班牙與英國，合作推進跨國研究計畫、撰寫論文，也希望透過研究，為政府部門與企業提供政策建議。
 
-**P²D is an informal research group based at the [Graduate Institute of National Development](https://www.nd.ntu.edu.tw/nd_en/), [College of Social Sciences](https://coss.ntu.edu.tw/cossEN/Default.html), [National Taiwan University](https://www.ntu.edu.tw/english/)**, bringing together researchers from Taiwan, Italy, Spain, and the United Kingdom. We bring together research on politics, public policy, and data to study political representation, social divisions, and democratic governance.
+P²D is an informal research collaboration based at [GIND](https://www.nd.ntu.edu.tw/nd_en/), [College of Social Sciences](https://coss.ntu.edu.tw/cossEN/Default.html), [National Taiwan University](https://www.ntu.edu.tw/english/). Members from Taiwan, Italy, Spain and the UK work on cross-national research projects and joint papers, and aim to offer policy advice to government agencies and businesses.
