@@ -57,7 +57,7 @@ window.PPD_CONTENT = {
     {
       "type": "預定會議發表 · 2027",
       "title": "Distance that divides: Interest versus ideology in European Parliament defection on China economic votes",
-      "description": "梁貴評（Gui Ping Liang）。預定於第 84 屆 Midwest Political Science Association Annual Conference（MPSA 2027）進行分組發表；芝加哥，2027 年 4 月 1–4 日。",
+      "description": "梁貴評（Gui Ping Liang）。預定於第 84 屆 Midwest Political Science Association Annual Conference（MPSA 2027）發表；芝加哥，2027 年 4 月 1–4 日。",
       "url": "https://royliang12.github.io/research/"
     },
     {
