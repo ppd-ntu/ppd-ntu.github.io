@@ -59,7 +59,7 @@ window.PPD_CONTENT = {
     {
       "type": "會議發表 · 2026",
       "title": "Knocking on the Wrong Door: Partisan Canvassing and Asymmetric Belief Updating in Britain.",
-      "description": "與 Li Tang 合著。2026 年會議發表：European Political Science Association（EPSA）Annual Conference；American Political Science Association（APSA）Annual Meeting & Exhibition。",
+      "description": "廖彥傑（Yen-Chieh Liao）與 Li Tang。2026 年會議發表：European Political Science Association（EPSA）Annual Conference；American Political Science Association（APSA）Annual Meeting & Exhibition。",
       "url": "https://www.dropbox.com/scl/fi/g06t09yxv2rr6jhyq43cj/Canvassing_and_misperception.pdf?rlkey=h8gcnllltoqcntvot8fmew0rz&st=jxcxu9zr&dl=0"
     }
   ],
@@ -74,14 +74,15 @@ window.PPD_CONTENT = {
       "url": "https://davidycliao.github.io/",
       "photo": "assets/portraits/liao.png",
       "email": "davidycliao@gmail.com",
-      "github": "https://github.com/davidycliao"
+      "github": "https://github.com/davidycliao",
+      "interestsSpacing": "none"
     },
     {
       "name": "梁貴評",
       "photo": "assets/portraits/liang.jpg",
       "englishName": "Gui Ping Liang",
       "group": "臺灣研究成員",
-      "role": "國立臺灣大學國家發展研究所",
+      "role": "國立臺灣大學國家發展研究所｜碩士生",
       "interests": "關注政治語言與態度的測量，運用語言模型與文本分析研究中國相關的企業論述及立法行為。",
       "url": "https://royliang12.github.io/",
       "email": "royliang1225@gmail.com",
@@ -92,7 +93,7 @@ window.PPD_CONTENT = {
       "photo": "assets/portraits/lai.jpg",
       "englishName": "Stanley Lai",
       "group": "臺灣研究成員",
-      "role": "國立臺灣大學國家發展研究所",
+      "role": "國立臺灣大學國家發展研究所｜碩士生",
       "interests": "關注比較政治制度、中國政治與政府回應，探討不同制度下政治參與如何連結政策回應。",
       "url": "https://you28008841.github.io/stanleylai.github.io/",
       "email": "larry901210@gmail.com"
@@ -115,7 +116,7 @@ window.PPD_CONTENT = {
       "interests": "研究政治代表、選舉制度、政黨與政治暴力，並關注因果推論與量化文本分析。",
       "url": "https://eavigano.github.io/",
       "email": "eaviganoac@gmail.com",
-      "interestsSpacing": "one-line"
+      "interestsSpacing": "none"
     },
     {
       "name": "Javier Martínez-Cantó",

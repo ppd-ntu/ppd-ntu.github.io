@@ -65,7 +65,7 @@ window.PPD_CONTENT_EN = {
     {
       "type": "Conference presentation · 2026",
       "title": "Knocking on the Wrong Door: Partisan Canvassing and Asymmetric Belief Updating in Britain.",
-      "description": "With Li Tang. Conference presentations at the 2026 Annual Conference of the European Political Science Association (EPSA) and the 2026 American Political Science Association (APSA) Annual Meeting & Exhibition.",
+      "description": "Yen-Chieh Liao and Li Tang. Conference presentations at the 2026 Annual Conference of the European Political Science Association (EPSA) and the 2026 American Political Science Association (APSA) Annual Meeting & Exhibition.",
       "url": "https://www.dropbox.com/scl/fi/g06t09yxv2rr6jhyq43cj/Canvassing_and_misperception.pdf?rlkey=h8gcnllltoqcntvot8fmew0rz&st=jxcxu9zr&dl=0"
     }
   ],
@@ -80,14 +80,15 @@ window.PPD_CONTENT_EN = {
       "url": "https://davidycliao.github.io/",
       "photo": "assets/portraits/liao.png",
       "email": "davidycliao@gmail.com",
-      "github": "https://github.com/davidycliao"
+      "github": "https://github.com/davidycliao",
+      "interestsSpacing": "none"
     },
     {
       "name": "梁貴評",
       "photo": "assets/portraits/liang.jpg",
       "englishName": "Gui Ping Liang",
       "group": "Taiwan Research Members",
-      "role": "GIND, National Taiwan University",
+      "role": "MA Student, GIND, National Taiwan University",
       "interests": "Studies the measurement of political language and attitudes, using language models and text analysis to examine China-related corporate discourse and legislative behaviour.",
       "url": "https://royliang12.github.io/",
       "email": "royliang1225@gmail.com",
@@ -98,7 +99,7 @@ window.PPD_CONTENT_EN = {
       "photo": "assets/portraits/lai.jpg",
       "englishName": "Stanley Lai",
       "group": "Taiwan Research Members",
-      "role": "GIND, National Taiwan University",
+      "role": "MA Student, GIND, National Taiwan University",
       "interests": "Studies comparative political institutions, Chinese politics and government responsiveness, examining how political participation connects with policy responses across institutions.",
       "url": "https://you28008841.github.io/stanleylai.github.io/",
       "email": "larry901210@gmail.com"
@@ -121,7 +122,7 @@ window.PPD_CONTENT_EN = {
       "interests": "Studies political representation, electoral systems, parties and political violence, with interests in causal inference and quantitative text analysis.",
       "url": "https://eavigano.github.io/",
       "email": "eaviganoac@gmail.com",
-      "interestsSpacing": "one-line"
+      "interestsSpacing": "none"
     },
     {
       "name": "Javier Martínez-Cantó",

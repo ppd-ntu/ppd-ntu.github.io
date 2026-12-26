@@ -269,7 +269,7 @@
       } else {
         member.append(portrait);
       }
-      const info = element('div', 'member-info');
+      const info = element('div', 'member-info' + (person.interestsSpacing === 'none' ? ' member-info-compact' : ''));
       info.append(element('h4', '', english && person.englishName ? person.englishName : person.name));
       if (person.englishName) info.append(element('p', 'member-english', english ? person.name : person.englishName));
       const badges = element('div', 'member-links');

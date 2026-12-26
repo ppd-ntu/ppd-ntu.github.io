@@ -21,6 +21,8 @@
 - Edoardo Alberto Viganò：[個人網站](https://eavigano.github.io/)
 - Javier Martínez-Cantó：[個人網站](https://javiermcanto.es/en/)、[研究頁](https://javiermcanto.es/en/research/)
 
+梁貴評與賴禹融的「碩士生／MA Student」職稱由使用者提供。
+
 ## 已出版研究成果
 
 研究成果收錄 Yen-Chieh Liao、Li Tang、Edoardo Alberto Viganò 與 Javier Martínez-Cantó 在 2022–2026 年已出版的期刊論文，共 25 筆，共同著作不重複列出。題名、作者、卷期與年份依出版社及學術機構紀錄核對；有正式卷期者採卷期年，尚未編入卷期的正式線上出版論文採線上出版年。完整來源見 [PUBLICATION-SOURCES.md](PUBLICATION-SOURCES.md)。
@@ -29,7 +31,7 @@
 
 研究動態以單一清單呈現三筆會議消息，題名、共同作者與論文連結均由使用者提供。
 
-Knocking on the Wrong Door 依使用者指定列為 2026 年 EPSA 與 APSA 會議發表，未列審稿狀態。會議全名依 [EPSA 2026 官方頁面](https://www.eps-academic.org/conference-2026)與 [APSA 2026 官方頁面](https://connect.apsanet.org/apsa2026/)核對。梁貴評的兩筆 2027 年會議消息依使用者提供內容整理。
+Knocking on the Wrong Door 的作者列為 Yen-Chieh Liao 與 Li Tang，依使用者指定列為 2026 年 EPSA 與 APSA 會議發表，未列審稿狀態。會議全名依 [EPSA 2026 官方頁面](https://www.eps-academic.org/conference-2026)與 [APSA 2026 官方頁面](https://connect.apsanet.org/apsa2026/)核對。梁貴評的兩筆 2027 年會議消息依使用者提供內容整理。
 
 Javier 的 IPP–CSIC 中文譯名依使用者指定，英文使用其提供的全名。單位關係亦參照 [IPP 官方簡介](https://ipp.csic.es/en/welcome-ipp)。
 

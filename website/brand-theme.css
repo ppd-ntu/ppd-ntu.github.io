@@ -100,6 +100,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 .member-info h4 { color: var(--ink); margin: 0 0 .2rem; font-size: 1.25rem; font-weight: 600; line-height: 1.45; letter-spacing: -.01em; overflow-wrap: anywhere; }
 .member-info .member-english { margin: 0 0 .2rem; color: #526074; font-size: .875rem; line-height: 1.6; font-weight: 400; }
 .member-info .member-role { min-height: 0; margin: .15rem 0 .65rem; color: #526074 !important; font-size: .90625rem; line-height: 1.65; font-weight: 400; }
+.member-info-compact .member-role { margin-bottom: 0; }
 .member-info .member-interests { max-width: none; margin: 0; color: #526074; font-size: .90625rem; line-height: 1.75; }
 .member-info .member-interests.member-interests-spaced { margin-top: 3.5em; }
 .member-info .member-interests.member-interests-one-line { margin-top: 1.75em; }
@@ -120,6 +121,7 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 .research-year > h3, h3.research-year { margin: 0; padding: 0 0 .6rem; border-bottom: 1px solid #bdc9d9; color: #344158; font-size: 1.25rem; font-weight: 500; line-height: 1.5; }
 .research-row + h3.research-year { margin-top: 1.8rem; }
 .research-row { display: block; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.research-row:last-child { border-bottom: 0; }
 .research-row > div { min-width: 0; }
 .research-row > span, .research-row > .research-tag, .research-row .research-type { display: block; margin: .1rem 0 0; padding: 0; border: 0; border-radius: 0; color: #617086; background: transparent; font-size: .875rem; line-height: 1.65; font-weight: 400; white-space: normal; }
 .research-row h3, .research-row h4 { margin: 0 0 .45rem; color: var(--ink); font-size: 1.125rem; font-weight: 600; line-height: 1.5; letter-spacing: -.01em; overflow-wrap: anywhere; }
