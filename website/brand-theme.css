@@ -233,6 +233,9 @@ html[lang='en'] .project-name { hyphens: manual; }
   .hero-network { opacity: .12; }
   .section { padding-block: 30px; }
   #about { padding-block: 25px 30px; }
+  html[lang='en'] #about-description,
+  html[lang='en'] .topic-item p { text-wrap: pretty; }
+  html[lang='en'] .project-name { hyphens: auto; }
   h2, .contact-copy h2 { font-size: 1.5rem; }
   .team-copy { margin-bottom: 1.5rem; }
   .member-grid { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
