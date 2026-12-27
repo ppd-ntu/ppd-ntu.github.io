@@ -52,7 +52,9 @@ Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人
 - 國科會：`website/assets/funding/nstc-official.png`，取自[官方標誌下載頁](https://www.nstc.gov.tw/folksonomy/detail/95e64744-1e2e-42ed-8a16-1b95c91f21d5?l=ch)的[官方壓縮檔](https://www.nstc.gov.tw/nstc/attachments/83433777-826e-4309-8e3c-94251a0562be)，完整中英文橫式標誌。
 - University of Birmingham：`website/assets/funding/birmingham-official.svg`，取自[官方品牌指南](https://brand.birmingham.ac.uk/guidelines/logo/)的[Primary Logo ZIP](https://brand.birmingham.ac.uk/wp-content/uploads/2023/07/UoB-Primary-Logo-Lanscape.zip)，RGB positive landscape 版本。
 - 國立臺灣大學：`website/assets/funding/ntu-official.svg`，取自[臺大官方網站](https://www.ntu.edu.tw/about/CIS.html)所用的[頁首橫式標誌](https://www.ntu.edu.tw/images/icon-logo-header.svg)。
-- 國立臺灣大學國家發展研究所：`website/assets/funding/gind-official.png`，原檔直接取自[國發所官網](https://www.nd.ntu.edu.tw/)目前由官方 CSS 頁首標誌規則引用的[黑色中英文橫式 logo](https://www.nd.ntu.edu.tw/Style_3/images/base-header.png)。透明 PNG，1092×251；SHA256：`376744e69c5cac8af19f5aeed940daed545f5294a17c234372c97058e953c9d1`。保留原檔，僅用 CSS 等比例縮放；四個標誌桌面兩欄、手機一欄。
+- 國立臺灣大學國家發展研究所：`website/assets/funding/gind-official.png`，原檔直接取自[國發所官網](https://www.nd.ntu.edu.tw/)目前由官方 CSS 頁首標誌規則引用的[黑色中英文橫式 logo](https://www.nd.ntu.edu.tw/Style_3/images/base-header.png)。透明 PNG，1092×251；SHA256：`376744e69c5cac8af19f5aeed940daed545f5294a17c234372c97058e953c9d1`。保留原檔，僅用 CSS 等比例縮放；現有五個標誌桌面兩欄、國發所最後置中，手機一欄。
+
+- 國立臺灣大學社會科學院：`website/assets/funding/coss-official.png`，直接取自[社科院官網](https://coss.ntu.edu.tw/)目前由 `css/sys_index.css` 指定的[官方中英文橫式標誌](https://coss.ntu.edu.tw/001/Upload/4/sites/pagebackimage/897b2d7f-676c-466e-a306-09845215211a.png)。原始透明 PNG，345×54；SHA256：`8692ce4e702b04760ed5ada53b279d4cd59ef8bfaab138f7af3f0e049c3811fa`。保留原色及比例，以260px顯示。
 
 ## 主視覺插畫
 
