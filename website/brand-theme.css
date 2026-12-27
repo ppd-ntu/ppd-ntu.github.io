@@ -87,7 +87,7 @@ html[lang='en'] #about-description { hyphens: auto; }
 .funding-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 2rem; }
 .funding-logo-link { display: flex; align-items: center; justify-content: center; min-height: 96px; padding: .5rem 0; }
 .funding-logo { width: 260px; height: auto; max-width: 100%; max-height: 76px; object-fit: contain; }
-.funding-logo-birmingham { width: 170px; }
+.funding-logo-birmingham { width: 210px; }
 .funding-logo-gind { width: 296px; }
 
 /* Team portraits remain circular, with a restrained three-column grid. */
