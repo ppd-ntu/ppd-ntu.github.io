@@ -72,7 +72,7 @@
       const radius = Math.sqrt(Math.random()) * amplitude;
       return {x: Math.cos(angle) * radius, y: Math.sin(angle) * radius};
     };
-    const randomDuration = () => (phone.matches ? 22 : 18) + Math.random() * 14;
+    const randomDuration = () => (phone.matches ? 11 : 9) + Math.random() * 7;
     const canAnimate = () => !reducedMotion.matches && !document.hidden && inView;
 
     function paint(time) {
@@ -166,7 +166,7 @@
               opacity: original.opacity,
               'data-network-node': points.length
             });
-            const amplitude = (phone.matches ? 9 : 14) * (.8 + Math.random() * .4);
+            const amplitude = (phone.matches ? 14 : 22) * (.8 + Math.random() * .4);
             const duration = randomDuration();
             points.push({
               baseX: left + original.x * scale,
