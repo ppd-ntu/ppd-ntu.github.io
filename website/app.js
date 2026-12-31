@@ -167,7 +167,11 @@
       if (topic.projectTitle) {
         const projectLabel = topic.projectLabel ?? (english ? 'Research project' : '研究計畫');
         const projectName = (projectLabel ? projectLabel + (english ? ': ' : '：') : '') + topic.projectTitle;
-        paragraph.append(element(topic.projectTitleItalic ? 'em' : 'strong', 'project-name', projectName), document.createTextNode(' '));
+        const projectTitle = element(topic.projectTitleItalic ? 'em' : 'strong', 'project-name', projectName);
+        if (!english && topic.projectTitle === '原住民政治菁英之代表宣稱、分配政治與身分邊界政治') {
+          projectTitle.replaceChildren(document.createTextNode(projectName.slice(0, -2)), element('span', 'project-name-ending', projectName.slice(-2)));
+        }
+        paragraph.append(projectTitle, document.createTextNode(' '));
       }
       paragraph.append(document.createTextNode(description));
       if (topic.support) paragraph.append(document.createTextNode(' ' + topic.support));
