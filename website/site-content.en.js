@@ -2,7 +2,7 @@ window.PPD_CONTENT_EN = {
   "preview": false,
   "title": "P²D | Politics, Policy and Data Research Group",
   "description": "P²D is an informal interdisciplinary research collaboration based at GIND, College of Social Sciences, National Taiwan University, with members from Taiwan, Italy, Spain, and the United Kingdom.",
-  "heroIntro": "We study political representation, political conflict, urban–rural divides and democratic governance. Our work uses large language models, surveys, experiments and computational methods.",
+  "heroIntro": "We use large language models, surveys, experiments and computational methods to study political representation, political conflict, urban–rural divides and democratic governance.",
   "aboutDescription": "P²D is an informal interdisciplinary research collaboration based at GIND x College of Social Sciences x National Taiwan University. Members from Taiwan, Italy, Spain and the UK work on cross-national research projects and joint papers, and aim to inform policy and industry.",
   "aboutNote": "",
   "labels": {
@@ -78,7 +78,7 @@ window.PPD_CONTENT_EN = {
     {
       "name": "廖彥傑",
       "englishName": "Yen-Chieh Liao",
-      "group": "Research Members @ National Taiwan University",
+      "group": "Members @ National Taiwan University",
       "role": "Assistant Professor, GIND, National Taiwan University",
       "interests": "Political representation, political behaviour and computational social science.",
       "url": "https://davidycliao.github.io/",
@@ -91,7 +91,7 @@ window.PPD_CONTENT_EN = {
       "name": "梁貴評",
       "photo": "assets/portraits/liang.jpg",
       "englishName": "Gui Ping Liang",
-      "group": "Research Members @ National Taiwan University",
+      "group": "Members @ National Taiwan University",
       "role": "MA Student, GIND, National Taiwan University",
       "interests": "Measurement of political language and attitudes; language models and text analysis of China-related corporate discourse and legislative behaviour.",
       "url": "https://royliang12.github.io/",
@@ -102,7 +102,7 @@ window.PPD_CONTENT_EN = {
       "name": "賴禹融",
       "photo": "assets/portraits/lai.jpg",
       "englishName": "Stanley Lai",
-      "group": "Research Members @ National Taiwan University",
+      "group": "Members @ National Taiwan University",
       "role": "MA Student, GIND, National Taiwan University",
       "interests": "Comparative political institutions, Chinese politics and government responsiveness; political participation and policy responses across institutional settings.",
       "url": "https://you28008841.github.io/stanleylai.github.io/",
@@ -111,7 +111,7 @@ window.PPD_CONTENT_EN = {
     {
       "name": "Li Tang",
       "photo": "assets/portraits/tang-user.png",
-      "group": "International Research Members",
+      "group": "International Collaborators",
       "role": "Assistant Professor, Department of Economics, University of Birmingham",
       "interests": "Belief and opinion formation; behavioural macroeconomics and comparative politics.",
       "url": "https://litangmacro.github.io/",
@@ -121,7 +121,7 @@ window.PPD_CONTENT_EN = {
     {
       "name": "Edoardo Alberto Viganò",
       "photo": "assets/portraits/vigano.jpg",
-      "group": "International Research Members",
+      "group": "International Collaborators",
       "role": "Visiting Professor in Quantitative Methods, Universidad Carlos III de Madrid",
       "interests": "Political representation, electoral systems, parties and political violence; causal inference and quantitative text analysis.",
       "url": "https://eavigano.github.io/",
@@ -131,7 +131,7 @@ window.PPD_CONTENT_EN = {
     {
       "name": "Javier Martínez-Cantó",
       "photo": "assets/portraits/javier.jpg",
-      "group": "International Research Members",
+      "group": "International Collaborators",
       "role": "César Nombela Research Fellow, Institute of Public Goods and Policies – Spanish National Research Council",
       "interests": "Political representation, parties and parliaments; the rise of the radical right and the distribution of power under federalism.",
       "url": "https://javiermcanto.es/en/",

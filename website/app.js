@@ -295,7 +295,7 @@
     const groups = [...new Set(content.members.map(person => person.group || labels.defaultGroup))];
     team.replaceChildren(...groups.map(group => {
       const section = element('section', 'member-category');
-      if (group === '國際研究成員' || group === 'International Research Members') section.classList.add('member-category-international');
+      if (group === '國際研究成員' || group === 'International Collaborators') section.classList.add('member-category-international');
       const heading = element('h3', 'member-category-title', group);
       const grid = element('div', 'member-grid');
       grid.append(...content.members.filter(person => (person.group || labels.defaultGroup) === group).map(renderMember));
