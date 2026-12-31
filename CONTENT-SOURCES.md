@@ -19,11 +19,14 @@
 
 - 梁貴評：[個人網站](https://royliang12.github.io/)
 - 賴禹融：[個人網站](https://you28008841.github.io/stanleylai.github.io/)
+- 陳紹威（Siu Wai Chan）：姓名、英文姓名及「研究成員 @ 台灣大學／Members @ National Taiwan University」分類由使用者提供；未提供職稱或個人網站。
 - Li Tang：[個人網站](https://litangmacro.github.io/)
 - Edoardo Alberto Viganò：[個人網站](https://eavigano.github.io/)
 - Javier Martínez-Cantó：[個人網站](https://javiermcanto.es/en/)、[研究頁](https://javiermcanto.es/en/research/)
 
 梁貴評與賴禹融的「碩士生／MA Student」職稱由使用者提供。
+
+陳紹威的研究興趣依使用者提供內容整理：中文為「研究臺美軍事合作史（1950–1970 年代），以及臺海反介入／區域拒止（A2/AD）的發展。」；英文為 “History of Taiwan–US military cooperation (1950s–1970s); the development of anti-access/area denial (A2/AD) in the Taiwan Strait.” 照片 `website/assets/portraits/chan-siu-wai.jpg` 使用使用者提供的原始圖片，原檔未經修改。
 
 ## 已出版研究成果
 
@@ -41,7 +44,7 @@ Javier 的職稱參照其[英文履歷](https://javiermcanto.es/en/cv/)，依使
 
 中文版國際成員單位採中文名稱：伯明罕大學參照[臺大國際事務處](https://oia.ntu.edu.tw/agreement/country/school/5689)；馬德里卡洛斯三世大學參照[政大交換學校紀錄](https://european.nccu.edu.tw/upload/23/doc/25175/%E9%BB%83%E2%97%8B%E7%A6%8E_%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%AC%E5%BE%B7%E9%87%8C%E5%8D%A1%E6%B4%9B%E6%96%AF%E4%B8%89%E4%B8%96%E5%A4%A7%E5%AD%B8.pdf)。
 
-Li Tang 的照片使用使用者提供的圖片，其他照片取自成員個人網站（賴禹融的照片為其頁面內嵌圖片）。Email 與個人 GitHub 連結採已核實的公開資料；賴禹融的 Email 由使用者提供。Logo 使用使用者提供的 P²D Brand Kit。版面風格參考 [Politics and Data](https://politics-and-data.com/)，未使用其團隊成員資料、文案或視覺素材。
+Li Tang 與陳紹威的照片使用使用者提供的圖片，其他照片取自成員個人網站（賴禹融的照片為其頁面內嵌圖片）。Email 與個人 GitHub 連結採已核實的公開資料；賴禹融與陳紹威的 Email 由使用者提供。Logo 使用使用者提供的 P²D Brand Kit。版面風格參考 [Politics and Data](https://politics-and-data.com/)，未使用其團隊成員資料、文案或視覺素材。
 
 核對日期：2026-12-25。職務可能變動，個人網站為最新資訊來源。
 

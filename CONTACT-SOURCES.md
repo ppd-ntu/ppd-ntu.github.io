@@ -1,10 +1,11 @@
 # Member contact links
 
-Email badges use the public contact details cited below, except Stanley Lai’s address, which was supplied by the user for publication. No emails were sent.
+Email badges use the public contact details cited below, except Stanley Lai’s and Siu Wai Chan’s addresses, which were supplied by the user for publication. No emails were sent.
 
 - **Yen-Chieh Liao**: [source](https://davidycliao.github.io/).
 - **Gui Ping Liang**: [source](https://royliang12.github.io/).
 - **Stanley Lai**: provided by the user.
+- **Siu Wai Chan (陳紹威)**: `chansw11559@gmail.com`, provided by the user for publication. No personal website or GitHub profile was supplied.
 - **Li Tang**: [source](https://litangmacro.github.io/).
 - **Edoardo Alberto Viganò**: [source](https://eavigano.github.io/).
 - **Javier Martínez-Cantó**: [source](https://javiermcanto.es/en/contact/).

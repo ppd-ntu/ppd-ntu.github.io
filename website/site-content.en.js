@@ -109,6 +109,16 @@ window.PPD_CONTENT_EN = {
       "email": "larry901210@gmail.com"
     },
     {
+      "name": "陳紹威",
+      "englishName": "Siu Wai Chan",
+      "group": "Members @ National Taiwan University",
+      "role": "",
+      "interests": "History of Taiwan–US military cooperation (1950s–1970s); the development of anti-access/area denial (A2/AD) in the Taiwan Strait.",
+      "photo": "assets/portraits/chan-siu-wai.jpg",
+      "photoPosition": "center 44%",
+      "email": "chansw11559@gmail.com"
+    },
+    {
       "name": "Li Tang",
       "photo": "assets/portraits/tang-user.png",
       "group": "International Collaborators",
