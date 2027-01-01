@@ -19,14 +19,14 @@
 
 - 梁貴評：[個人網站](https://royliang12.github.io/)
 - 賴禹融：[個人網站](https://you28008841.github.io/stanleylai.github.io/)
-- 陳紹威（Siu Wai Chan）：姓名、英文姓名及「研究成員 @ 台灣大學／Members @ National Taiwan University」分類由使用者提供；未提供職稱或個人網站。
+- 陳紹威（Siu Wai Chan）：姓名、英文姓名、「研究成員 @ 台灣大學／Members @ National Taiwan University」分類及「行政助理／Administrative Assistant」職稱由使用者提供；未提供個人網站。
 - Li Tang：[個人網站](https://litangmacro.github.io/)
 - Edoardo Alberto Viganò：[個人網站](https://eavigano.github.io/)
 - Javier Martínez-Cantó：[個人網站](https://javiermcanto.es/en/)、[研究頁](https://javiermcanto.es/en/research/)
 
 梁貴評與賴禹融的「碩士生／MA Student」職稱由使用者提供。
 
-陳紹威的研究興趣依使用者提供內容整理：中文為「研究臺美軍事合作史（1950–1970 年代），以及臺海反介入／區域拒止（A2/AD）的發展。」；英文為 “History of Taiwan–US military cooperation (1950s–1970s); the development of anti-access/area denial (A2/AD) in the Taiwan Strait.” 照片 `website/assets/portraits/chan-siu-wai.jpg` 使用使用者提供的原始圖片，原檔未經修改。
+依使用者最新確認，陳紹威在中英文網站的職稱為「行政助理／Administrative Assistant」，並移除公開的研究興趣文字。照片 `website/assets/portraits/chan-siu-wai.jpg` 使用使用者提供的原始圖片，原檔未經修改。
 
 ## 已出版研究成果
 

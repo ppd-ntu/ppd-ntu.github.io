@@ -105,8 +105,8 @@ window.PPD_CONTENT = {
       "name": "陳紹威",
       "englishName": "Siu Wai Chan",
       "group": "研究成員 @ 台灣大學",
-      "role": "",
-      "interests": "研究臺美軍事合作史（1950–1970 年代），以及臺海反介入／區域拒止（A2/AD）的發展。",
+      "role": "行政助理",
+      "interests": "",
       "photo": "assets/portraits/chan-siu-wai.jpg",
       "photoPosition": "center 44%",
       "email": "chansw11559@gmail.com"
