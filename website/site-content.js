@@ -105,7 +105,7 @@ window.PPD_CONTENT = {
       "name": "陳紹威",
       "englishName": "Siu Wai Chan",
       "group": "研究成員 @ 台灣大學",
-      "role": "行政助理",
+      "role": "國立臺灣大學國家發展研究所｜碩士生、行政助理",
       "interests": "",
       "photo": "assets/portraits/chan-siu-wai.jpg",
       "photoPosition": "center 44%",

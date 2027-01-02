@@ -19,6 +19,9 @@
   languageLink.lang = english ? 'zh-Hant' : 'en';
   document.querySelectorAll('[data-handbook-link]').forEach(link => {
     link.href = 'handbook.html' + (english ? '?lang=en' : '');
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.title = english ? 'Opens in a new tab' : '另開新分頁';
   });
   if (english) {
     document.querySelectorAll('[data-handbook-nav]').forEach(link => {

@@ -112,7 +112,7 @@ window.PPD_CONTENT_EN = {
       "name": "陳紹威",
       "englishName": "Siu Wai Chan",
       "group": "Members @ National Taiwan University",
-      "role": "Administrative Assistant",
+      "role": "MA Student, GIND, National Taiwan University; Administrative Assistant",
       "interests": "",
       "photo": "assets/portraits/chan-siu-wai.jpg",
       "photoPosition": "center 44%",
