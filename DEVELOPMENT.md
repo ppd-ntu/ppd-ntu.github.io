@@ -64,7 +64,7 @@ The implementation follows the [Google tag installation guide](https://developer
 
 ## Source files
 
-The handbook is maintained separately in the PPD-Handbook Dropbox/Overleaf project as editable Chinese and English LaTeX sources. The former website edition, downloadable handbook PDFs, source folder and homepage entry have been retired. The contact section routes collaboration and other administrative enquiries to Administrative Assistant Siu Wai Chan (陳紹威), `chansw11559@gmail.com`.
+The handbook is maintained separately in the PPD-Handbook Dropbox/Overleaf project as editable Chinese and English LaTeX sources. The homepage provides one “成員工作手冊 / Members’ Handbook” link to the handbook and editions page. Chinese and English PDF downloads are available on that page; the homepage no longer has separate PDF links. The former full-text website edition and its JSON source/build workflow remain retired. The contact section routes collaboration and other administrative enquiries to Administrative Assistant Siu Wai Chan (陳紹威), `chansw11559@gmail.com`.
 
 - Chinese copy: `website/site-content.js`
 - English copy: `website/site-content.en.js`

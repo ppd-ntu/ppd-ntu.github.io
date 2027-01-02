@@ -27,3 +27,5 @@
 - 版本頁：`website/handbook.html`、`website/handbook.js`、`website/handbook.css`。
 
 首頁桌面及手機選單均連到版本頁；首頁中英文切換會保留對應語言的版本頁入口。版本頁的全文仍由 PDF 提供，沒有恢復舊手冊全文 HTML 或 JSON 匯出流程。
+
+首頁自介下只保留「成員工作手冊／Members’ Handbook」入口，連到版本頁；中英文 PDF 的直接下載連結放在版本頁，不放回首頁。
