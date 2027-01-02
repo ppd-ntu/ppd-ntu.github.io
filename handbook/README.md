@@ -2,6 +2,8 @@
 
 The public handbook is available in [Chinese](https://ppd-ntu.github.io/handbook.html) and [English](https://ppd-ntu.github.io/handbook.html?lang=en), with a PDF in each language. The first public edition is version 1.0, dated 2 January 2027.
 
+Version 1.0.1 adds an opening source acknowledgement and three topic-specific reference notes, with checked page links in both web and PDF editions. Core chapter text is unchanged.
+
 ## Edit and rebuild
 
 1. Edit the corresponding Chinese and English fields in `content.json`. Keep section IDs and ordering parallel. Update the date and version for a new edition.
@@ -14,6 +16,8 @@ The first edition was drafted and translated with AI assistance using P²D's pub
 
 ## Reference
 
-The idea of a public research-group handbook was inspired by Stefan Müller, *Handbook: Text and Policy Research Group* (October 2025), University College Dublin: <https://text-and-policy.com/files/handbook-text-and-policy-research-group.pdf>.
+The structure and selected research-practice topics draw on Müller, Stefan. 2025. *Handbook: Text and Policy Research Group*. October 2025. University College Dublin: <https://text-and-policy.com/files/handbook-text-and-policy-research-group.pdf>.
+
+The communication note refers to pp. 5–6, open/reproducible research to pp. 4–5, and academic writing/mutual feedback to pp. 6–9. These are topic-level references. The source is not used to substantiate P²D's specific authorship arrangements or language-model methods.
 
 P²D's text was written independently for its own collaboration. No UCD logo, internal communication channel, employment arrangement or project document has been incorporated.

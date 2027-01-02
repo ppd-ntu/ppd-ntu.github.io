@@ -9,6 +9,7 @@ import json
 import re
 import shutil
 import subprocess
+import unicodedata
 from pathlib import Path
 
 import fitz
@@ -41,9 +42,22 @@ def paragraph(value) -> str:
     return '\n\n'.join(tex(p) for p in re.split(r'\n\s*\n', plain(value)))
 
 
+def normalized_pdf_text(value: str) -> str:
+    # Disregard whitespace and line-end hyphenation introduced by PDF layout.
+    return re.sub(r'[\s\u200b\u2060\-–—]', '',
+                  unicodedata.normalize('NFKC', plain(value)).replace('\u00ad', ''))
+
+
 def build_document(data: dict, lang: str, build: Path) -> str:
     copy = data[lang]
     english = lang == 'en'
+    reference = data.get('reference', {
+        'author': 'Müller, Stefan', 'year': 2025,
+        'title': 'Handbook: Text and Policy Research Group',
+        'edition': 'October 2025', 'institution': 'University College Dublin',
+        'url': REFERENCE,
+    })
+    reference_url = reference['url']
     edition = 'First edition' if english else '初版'
     published = date.fromisoformat(data['date'])
     months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -87,6 +101,15 @@ def build_document(data: dict, lang: str, build: Path) -> str:
     contents = r'\begin{enumerate}' + '\n' + '\n'.join(
         r'\item \hyperlink{' + section['id'] + '}{' + tex(section['title']) + '}' for section in copy['sections']
     ) + '\n' + r'\end{enumerate}'
+    attribution = ''
+    if copy.get('attribution'):
+        source_label = 'Source handbook (PDF)' if english else '參考手冊（PDF）'
+        attribution = (r'{\fontsize{9}{12}\selectfont\color{muted}'
+                       + paragraph(copy['attribution']) + r'\par '
+                       + r'\href{' + reference_url + '}{' + tex(source_label) + r'}\par}')
+    bibliography = (tex(reference['author']) + '. ' + tex(reference['year'])
+                    + r'. \textit{' + tex(reference['title']) + '}. '
+                    + tex(reference['edition']) + '. ' + tex(reference['institution']) + '.')
     sections = []
     for i, section in enumerate(copy['sections']):
         if i % 2 == 0:
@@ -100,6 +123,11 @@ def build_document(data: dict, lang: str, build: Path) -> str:
         for item in section['items']:
             sections.append(r'\subsection*{' + tex(item['label']) + '}')
             sections.append(paragraph(item['text']) + r'\par')
+        if section.get('referenceNote'):
+            source_page_url = reference_url + '#page=' + str(section['referencePage'])
+            sections.append(r'\vspace{2mm}{\fontsize{9}{12}\selectfont\color{muted}'
+                            + r'\href{' + source_page_url + '}{'
+                            + tex(section['referenceNote']) + r'}\par}')
     body = '\n'.join(sections)
     return rf'''\documentclass[11pt,a4paper]{{article}}
 \usepackage[margin=23mm,headheight=18pt,headsep=8mm,footskip=12mm]{{geometry}}
@@ -135,24 +163,27 @@ def build_document(data: dict, lang: str, build: Path) -> str:
 \thispagestyle{{empty}}
 \begingroup
 \linespread{{1.1}}\selectfont
+\setlength{{\parskip}}{{3pt}}
 \includegraphics[width=18mm]{{{(build / 'ppd-mark.png').as_posix()}}}
-\vspace{{7mm}}
+\vspace{{5mm}}
 
 {{\small\color{{muted}}P²D RESEARCH GROUP @ NTU}}\par
 \vspace{{4mm}}
 {{{title_font}\bfseries {display_title}}}\par
 \vspace{{4mm}}
 {{\large\color{{muted}}{tex(subtitle)}}}\par
-\vspace{{7mm}}
+\vspace{{5mm}}
 {{\small {tex(edition)}\enspace ·\enspace v{tex(data['version'])}\enspace ·\enspace {tex(date_label)}}}\par
-\vspace{{7mm}}
+\vspace{{5mm}}
 \textcolor{{rulegray}}{{\rule{{\linewidth}}{{0.5pt}}}}
 \vspace{{5mm}}
 
 {paragraph(copy['intro'])}\par
 \vspace{{2mm}}
 {{\color{{muted}}{paragraph(copy['scope'])}}}\par
-\vspace{{6mm}}
+\vspace{{3mm}}
+{attribution}
+\vspace{{4mm}}
 {{\bfseries {tex(contents_title)}}}\par
 {{\fontsize{{9.5}}{{12}}\selectfont {contents}}}
 \vfill
@@ -166,7 +197,8 @@ def build_document(data: dict, lang: str, build: Path) -> str:
 {{\color{{muted}}v{tex(data['version'])}\enspace ·\enspace {tex(edition)}\enspace ·\enspace {tex(date_label)}}}\par
 \subsection*{{{tex(credit_title)}}}
 {tex(credit_text)}\par
-\href{{{REFERENCE}}}{{Stefan Müller (2025), \textit{{Handbook: Text and Policy Research Group}}.}}\par
+{bibliography}\par
+\href{{{reference_url}}}{{{tex('Original handbook (PDF)' if english else '原始手冊（PDF）')}}}\par
 \subsection*{{{tex(ai_title)}}}
 {tex(editorial_text)}\par
 \subsection*{{{tex(admin_title)}}}
@@ -219,6 +251,16 @@ def main():
         internal_links = [link for link in link_records if link.get('kind') in (fitz.LINK_GOTO, fitz.LINK_NAMED)]
         toc_valid = (len(internal_links) == len(data[lang]['sections']) and
                      all(0 <= link.get('page', -1) < len(pdf) for link in internal_links))
+        complete_text = normalized_pdf_text('\n'.join(texts))
+        core_paragraphs = [data[lang]['intro'], data[lang]['scope']]
+        core_paragraphs += [section['lead'] for section in data[lang]['sections']]
+        core_paragraphs += [item[key] for section in data[lang]['sections']
+                            for item in section['items'] for key in ('label', 'text')]
+        notes = ([data[lang]['attribution']] if data[lang].get('attribution') else [])
+        notes += [section['referenceNote'] for section in data[lang]['sections']
+                  if section.get('referenceNote')]
+        source_url = data.get('reference', {}).get('url', REFERENCE)
+        source_links = [link for link in link_records if link.get('uri', '').startswith(source_url)]
         outside_page = []
         for page_number, page in enumerate(pdf):
             for block in page.get_text('dict')['blocks']:
@@ -229,6 +271,11 @@ def main():
                             outside_page.append(page_number + 1)
         audit[lang] = {'pages': len(pdf), 'all_section_titles_present': all(headings_present),
                        'links': len(link_records), 'toc_links_valid': toc_valid,
+                       'all_core_paragraphs_present': all(normalized_pdf_text(t) in complete_text for t in core_paragraphs),
+                       'core_paragraphs_checked': len(core_paragraphs),
+                       'attribution_notes_present': all(normalized_pdf_text(t) in complete_text for t in notes),
+                       'attribution_notes_checked': len(notes),
+                       'source_pdf_links': len(source_links),
                        'out_of_page_text_boxes': len(outside_page),
                        'characters_per_page': [len(t) for t in texts],
                        'short_pages': [i+1 for i,t in enumerate(texts) if len(t.strip()) < 200],
@@ -236,6 +283,16 @@ def main():
         for page_number, label in ((0,'cover'), (1,'body')):
             pdf[page_number].get_pixmap(matrix=fitz.Matrix(1.25,1.25), alpha=False).save(
                 args.output / f'handbook-{lang}-{label}.png')
+        if len(pdf) > 2:
+            pdf[2].get_pixmap(matrix=fitz.Matrix(1.25,1.25), alpha=False).save(
+                args.output / f'handbook-{lang}-communication.png')
+            note_rects = pdf[2].search_for('Related discussion' if lang == 'en' else '相關參考')
+            if note_rects:
+                note = note_rects[0]
+                clip = fitz.Rect(55, max(0, note.y0 - 14), pdf[2].rect.width - 55,
+                                 min(pdf[2].rect.height, note.y1 + 35))
+                pdf[2].get_pixmap(matrix=fitz.Matrix(2,2), clip=clip, alpha=False).save(
+                    args.output / f'handbook-{lang}-source-note-proof.png')
         (args.output / (stem + '.txt')).write_text('\n\f\n'.join(texts))
     (args.output / 'pdf-audit.json').write_text(json.dumps(audit, ensure_ascii=False, indent=2))
     print(json.dumps(audit, ensure_ascii=False, indent=2))

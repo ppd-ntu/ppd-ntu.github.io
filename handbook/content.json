@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.0.1",
   "date": "2027-01-02",
   "zh": {
     "title": "P²D 研究合作手冊",
@@ -50,7 +50,9 @@
             "label": "讓討論容易參與",
             "text": "依參與者需要選擇工作語言，解釋重要術語，並讓不在場的人也能讀懂紀錄。跨語言轉述或翻譯要核對原意，尤其是研究概念與資料標籤。回饋盡量指出具體問題與可行修改；對想法有分歧時，也保持對人的尊重。"
           }
-        ]
+        ],
+        "referenceNote": "相關參考：Müller（2025），頁 5–6，關於研究團隊的溝通與會議安排。",
+        "referencePage": 5
       },
       {
         "id": "data",
@@ -80,7 +82,9 @@
             "label": "記錄分析條件",
             "text": "使用版本管理保存重要修改，記下軟體與套件版本、執行環境，以及適用時的隨機種子。較長的運算也留下設定與結果紀錄。請合作者依說明試跑關鍵步驟，處理失敗原因；帳號密碼、API 金鑰和其他憑證不得存入公開檔案。"
           }
-        ]
+        ],
+        "referenceNote": "相關參考：Müller（2025），頁 4–5，關於開放與可重現研究。",
+        "referencePage": 4
       },
       {
         "id": "llms",
@@ -110,7 +114,9 @@
             "label": "投稿與貢獻確認",
             "text": "事先約定共同作者的審閱方式，投稿或公開前確認大家已檢視相關內容與版本。作者名單、排序及貢獻說明依實際參與和共同約定處理，必要時配合期刊要求更新。對資料整理、程式碼、研究與行政協助，也以適當方式說明或致謝。"
           }
-        ]
+        ],
+        "referenceNote": "相關參考：Müller（2025），頁 6–9，關於學術寫作與相互回饋。",
+        "referencePage": 6
       },
       {
         "id": "sharing",
@@ -157,7 +163,8 @@
           }
         ]
       }
-    ]
+    ],
+    "attribution": "本手冊的架構與部分合作實務主題，參考 Stefan Müller（UCD）的研究群手冊，並依 P²D 的合作情境整理。"
   },
   "en": {
     "title": "P²D Research Collaboration Handbook",
@@ -208,7 +215,9 @@
             "label": "Make discussion accessible",
             "text": "Choose working languages to suit participants, explain important terminology and keep records understandable to people who were absent. Check that translations preserve meaning, especially for research concepts and data labels. Give feedback that identifies a specific issue and a possible revision, and treat people respectfully when disagreeing about ideas."
           }
-        ]
+        ],
+        "referenceNote": "Related discussion: Müller (2025), pp. 5–6, on communication and meetings in research groups.",
+        "referencePage": 5
       },
       {
         "id": "data",
@@ -238,7 +247,9 @@
             "label": "Record the analysis conditions",
             "text": "Use version control for important changes and record software, package versions, the execution environment and random seeds where relevant. Keep settings and results for longer computations. Ask a collaborator to run key steps from the instructions and resolve failures. Never store passwords, API keys or other credentials in public files."
           }
-        ]
+        ],
+        "referenceNote": "Related discussion: Müller (2025), pp. 4–5, on open and reproducible research.",
+        "referencePage": 4
       },
       {
         "id": "llms",
@@ -268,7 +279,9 @@
             "label": "Review and agree credit",
             "text": "Agree a coauthor review process and confirm that relevant content and versions have been reviewed before submission or public release. Decide authorship, order and contribution statements through actual participation and shared agreement, updating them for journal requirements where needed. Acknowledge data, code, research and administrative assistance appropriately."
           }
-        ]
+        ],
+        "referenceNote": "Related discussion: Müller (2025), pp. 6–9, on academic writing and mutual feedback.",
+        "referencePage": 6
       },
       {
         "id": "sharing",
@@ -315,6 +328,15 @@
           }
         ]
       }
-    ]
+    ],
+    "attribution": "The structure and selected research-practice topics draw on Stefan Müller’s research-group handbook at UCD and are tailored to P²D’s collaboration."
+  },
+  "reference": {
+    "author": "Müller, Stefan",
+    "year": 2025,
+    "title": "Handbook: Text and Policy Research Group",
+    "edition": "October 2025",
+    "institution": "University College Dublin",
+    "url": "https://text-and-policy.com/files/handbook-text-and-policy-research-group.pdf"
   }
 }
