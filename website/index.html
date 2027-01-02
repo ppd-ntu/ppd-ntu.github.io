@@ -12,13 +12,14 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="portraits.css">
   <link rel="stylesheet" href="brand-theme.css?v=c8cb2d65">
+  <link rel="stylesheet" href="handbook.css?v=d5f0372af1">
   <script src="site-content.js?v=a776a9a3" defer></script>
   <script src="site-content.en.js?v=f86000b9" defer></script>
-  <script src="app.js?v=1c4cdd2b" defer></script>
+  <script src="app.js?v=4995f0798c" defer></script>
   <script src="network.js?v=d44d6819" defer></script>
   <script src="analytics.js?v=1" defer></script>
 </head>
-<body>
+<body class="has-handbook-nav">
   <a class="skip-link" href="#main">跳到主要內容</a>
   <header class="site-header">
     <div class="shell header-inner">
@@ -28,13 +29,14 @@
         <a href="#publications"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v15M3 4h4a7 7 0 0 1 5 2 7 7 0 0 1 5-2h4v15h-4a7 7 0 0 0-5 2 7 7 0 0 0-5-2H3Z"/></svg><span class="nav-label">研究動態</span></a>
         <a href="#research-outputs"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5ZM8 7h8M8 11h8M8 15h5"/></svg><span class="nav-label">研究成果</span></a>
         <a href="#research"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v12H5ZM2 20h20M8 8h8M8 11h5"/></svg><span class="nav-label">研究計畫</span></a>
+        <a href="handbook.html" data-handbook-link data-handbook-nav><span class="nav-label">手冊</span></a>
         <a href="#contact"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg><span class="nav-label">聯絡</span></a>
         <a href="#funding"><span class="nav-label">研究獎助</span></a>
       </nav>
       <a class="language-switch" id="language-switch" href="?lang=en" lang="en">English</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">選單 <span aria-hidden="true">＋</span></button>
     </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="行動版選單" hidden><a href="#team">團隊</a><a href="#publications">研究動態</a><a href="#research-outputs">研究成果</a><a href="#research">研究計畫</a><a href="#contact">聯絡</a><a href="#funding">研究獎助</a></nav>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="行動版選單" hidden><a href="#team">團隊</a><a href="#publications">研究動態</a><a href="#research-outputs">研究成果</a><a href="#research">研究計畫</a><a href="handbook.html" data-handbook-link data-handbook-nav>手冊</a><a href="#contact">聯絡</a><a href="#funding">研究獎助</a></nav>
   </header>
   <div class="preview-notice" id="preview-notice"><div class="shell">P²D 網站預覽</div></div>
   <main id="main">
@@ -55,7 +57,7 @@
       <div class="about-grid"><div class="about-text">
         <p id="about-description">我們是政治、政策與資料研究群（P²D），一個以<a class="inline-link" href="https://www.ntu.edu.tw/">國立臺灣大學</a> x <a class="inline-link" href="https://coss.ntu.edu.tw/">社會科學院</a> x <a class="inline-link" href="https://www.nd.ntu.edu.tw/">國家發展研究所</a>為基地的非正式跨領域學術合作團隊。成員來自臺灣、義大利、西班牙與英國，合作進行跨國研究計畫、撰寫論文，也希望為政府部門與企業提供政策建議。</p>
         <p id="about-note" hidden></p>
-        <div class="about-links"><a class="link-text" id="about-github-link" href="https://github.com/ppd-ntu" target="_blank" rel="noopener noreferrer">造訪 P²D GitHub</a><a class="link-text" id="handbook-zh-link" href="files/ppd-handbook-zh.pdf?v=19ba010806" type="application/pdf" hreflang="zh-Hant" download="ppd-handbook-zh.pdf">中文手冊（PDF）</a><a class="link-text" id="handbook-en-link" href="files/ppd-handbook-en.pdf?v=92fc421e41" type="application/pdf" hreflang="en" download="ppd-handbook-en.pdf">English handbook (PDF)</a></div>
+        <div class="about-links"><a class="link-text" id="about-github-link" href="https://github.com/ppd-ntu" target="_blank" rel="noopener noreferrer">造訪 P²D GitHub</a><a class="link-text" id="about-handbook-link" href="handbook.html" data-handbook-link>手冊與版本</a><a class="link-text" id="handbook-zh-link" href="files/ppd-handbook-zh.pdf?v=184ab91ac5" type="application/pdf" hreflang="zh-Hant" download="ppd-handbook-zh.pdf">中文手冊（PDF）</a><a class="link-text" id="handbook-en-link" href="files/ppd-handbook-en.pdf?v=347eb36513" type="application/pdf" hreflang="en" download="ppd-handbook-en.pdf">English handbook (PDF)</a></div>
       </div></div>
     </section>
     <section class="section shell" id="team" aria-labelledby="team-title">

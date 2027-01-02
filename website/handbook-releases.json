@@ -1,0 +1,57 @@
+{
+  "latest": "1.2.1",
+  "releases": [
+    {
+      "version": "1.2.1",
+      "date": "2027-01-02",
+      "files": {
+        "zh": {
+          "path": "files/ppd-handbook-zh.pdf",
+          "pages": 8,
+          "sha256": "184ab91ac5f2b1d3e6eb0bc0f4100cb1cf83e610d60986036238cb8694f49942"
+        },
+        "en": {
+          "path": "files/ppd-handbook-en.pdf",
+          "pages": 8,
+          "sha256": "347eb365134cb3b172f2636c6f6b30a5f2146784c1283dc1f163cac420fb919d"
+        }
+      },
+      "notes": {
+        "zh": [
+          "交接章加入團隊將共同建立核銷手冊。",
+          "封面 Logo 與標題同列。",
+          "版本列簡化。"
+        ],
+        "en": [
+          "The handover chapter now notes that the team will jointly develop a reimbursement handbook.",
+          "The cover logo and title share one row.",
+          "The version line is simplified."
+        ]
+      }
+    },
+    {
+      "version": "1.2",
+      "date": "2027-01-02",
+      "files": {
+        "zh": {
+          "path": "files/handbook/v1.2/ppd-handbook-zh.pdf",
+          "pages": 8,
+          "sha256": "19ba01080664f8133397638c3c2d38b81aa67baaac3aab33812a1141112951f0"
+        },
+        "en": {
+          "path": "files/handbook/v1.2/ppd-handbook-en.pdf",
+          "pages": 8,
+          "sha256": "92fc421e419291bb9a8b040c58d18177e0548e0a0ecf9c621395c259d1e56a0b"
+        }
+      },
+      "notes": {
+        "zh": [
+          "保留供查閱的上一版手冊。"
+        ],
+        "en": [
+          "The previous edition, retained for reference."
+        ]
+      }
+    }
+  ]
+}

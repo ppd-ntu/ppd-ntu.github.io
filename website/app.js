@@ -17,10 +17,17 @@
   window.addEventListener('hashchange', updateLanguageHref);
   languageLink.setAttribute('aria-label', english ? '切換為中文' : 'Switch to English');
   languageLink.lang = english ? 'zh-Hant' : 'en';
+  document.querySelectorAll('[data-handbook-link]').forEach(link => {
+    link.href = 'handbook.html' + (english ? '?lang=en' : '');
+  });
   if (english) {
+    document.querySelectorAll('[data-handbook-nav]').forEach(link => {
+      (link.querySelector('.nav-label') || link).textContent = 'Handbook';
+    });
     const translations = {
       '#hero-title': 'Politics, Policy and Data Research Group',
       '#about-title': 'About P²D',
+      '#about-handbook-link': 'Handbook and editions',
       '#handbook-zh-link': 'Handbook (Chinese, PDF)',
       '#handbook-en-link': 'Handbook (English, PDF)',
       '#publications-title': 'Research Updates',
@@ -66,7 +73,7 @@
       menu.focus();
     }
   });
-  window.matchMedia('(min-width: 801px)').addEventListener('change', event => {
+  window.matchMedia('(min-width: 1051px)').addEventListener('change', event => {
     if (event.matches) closeMenu();
   });
 
