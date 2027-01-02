@@ -83,6 +83,8 @@ html[lang='en'] .hero-copy h1 { font-size: 2.5rem; line-height: 1.22; letter-spa
 html[lang='en'] #about-description { hyphens: auto; }
 .about-text .empty-note { margin-top: .7rem; font-size: 1rem; color: var(--muted); }
 .about-text > .link-text { display: inline-block; margin-top: .75rem; font-size: .9375rem; }
+.about-links { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-top: .75rem; }
+.about-links > .link-text { display: inline-flex; align-items: center; min-height: 32px; font-size: .9375rem; }
 .inline-link { color: inherit; text-decoration-thickness: 1px; }
 .funding-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 2rem; }
 .funding-logo-link { display: flex; align-items: center; justify-content: center; min-height: 96px; padding: .5rem 0; }

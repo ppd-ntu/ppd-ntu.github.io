@@ -149,9 +149,9 @@ window.PPD_CONTENT_EN = {
     }
   ],
   "contact": {
-    "description": "For research enquiries or collaboration, please contact a member by email or through their personal website.",
-    "label": "Visit P²D on GitHub",
-    "url": "https://github.com/ppd-ntu"
+    "description": "For collaboration or other administrative enquiries, please contact our administrative assistant, Siu Wai Chan.",
+    "label": "Email Siu Wai Chan",
+    "url": "mailto:chansw11559@gmail.com"
   },
   "aboutDescriptionParts": [
     "P²D is an informal interdisciplinary research collaboration based at ",

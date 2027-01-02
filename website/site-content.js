@@ -142,9 +142,9 @@ window.PPD_CONTENT = {
     }
   ],
   "contact": {
-    "description": "研究合作與交流，請透過成員的 Email 或個人網站聯絡。",
-    "label": "前往 P²D GitHub",
-    "url": "https://github.com/ppd-ntu"
+    "description": "合作或其他行政事宜，請聯繫行政助理陳紹威同學。",
+    "label": "聯絡陳紹威",
+    "url": "mailto:chansw11559@gmail.com"
   },
   "aboutDescriptionParts": [
     "我們是政治、政策與資料研究群（P²D），一個以",
