@@ -58,7 +58,7 @@ def build_document(data: dict, lang: str, build: Path) -> str:
         'url': REFERENCE,
     })
     reference_url = reference['url']
-    edition = 'First edition' if english else '初版'
+    edition = copy['edition']
     published = date.fromisoformat(data['date'])
     months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
     date_label = (f'{published.day} {months[published.month - 1]} {published.year}' if english
@@ -72,24 +72,8 @@ def build_document(data: dict, lang: str, build: Path) -> str:
     source_title = 'About this edition' if english else '版本與編輯說明'
     credit_title = 'Acknowledgement' if english else '參考與致謝'
     ai_title = 'Editorial note' if english else '編輯說明'
-    credit_text = (
-        'The idea of a public working handbook was informed by Stefan Müller’s '
-        'Handbook: Text and Policy Research Group (October 2025), University College Dublin. '
-        'The P²D text was written independently for this collaboration. '
-        'This reference does not imply endorsement or institutional affiliation.'
-        if english else
-        '本手冊的形式參考 Stefan Müller 於都柏林大學學院（UCD）編寫的 '
-        'Handbook: Text and Policy Research Group（2025 年 10 月版）。'
-        'P²D 內容依自身合作情境獨立撰寫；此處致謝不表示對方背書或機構隸屬關係。'
-    )
-    editorial_text = (
-        'Drafted and translated with AI assistance from P²D’s public information; initial public edition. '
-        'This is a practical working guide and may be revised as projects develop. '
-        'Private project documents are not included. The website carries the current edition.'
-        if english else
-        '本手冊以 P²D 公開資料為基礎，經 AI 協助整理與中英文起草；此為公開初版。手冊提供合作實務指引，'
-        '內容可隨計畫進展與合作經驗修訂，不收錄內部計畫文件；最新版本以網站為準。'
-    )
+    credit_text = copy['credit']
+    editorial_text = copy['editorialNote']
     contact_text = (
         'For collaboration or other administrative enquiries, please contact our administrative assistant, Siu Wai Chan.'
         if english else

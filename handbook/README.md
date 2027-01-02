@@ -4,9 +4,11 @@ The public handbook is available in [Chinese](https://ppd-ntu.github.io/handbook
 
 Version 1.0.1 adds an opening source acknowledgement and three topic-specific reference notes, with checked page links in both web and PDF editions. Core chapter text is unchanged.
 
+Version 1.1 reorganises and shortens the guidance while retaining the ten chapter IDs and their order. Overlapping advice on contributions, data protection and release decisions is consolidated. The three checked source notes and administrative contact remain in place. Both publication formats use the same edition label, credit and editorial note from the bilingual source.
+
 ## Edit and rebuild
 
-1. Edit the corresponding Chinese and English fields in `content.json`. Keep section IDs and ordering parallel. Update the date and version for a new edition.
+1. Edit the corresponding Chinese and English fields in `content.json`. Keep section IDs and ordering parallel. Update the date, version and language-specific `edition` labels for a new edition. The `credit` and `editorialNote` fields are shared by the web and PDF builders.
 2. Run `python3 handbook/build_web.py` from the repository root. It rebuilds `website/handbook.html` and the handbook CSS/JavaScript cache references using only the Python standard library.
 3. To rebuild the PDFs, run `python3 handbook/build_pdf.py`. This requires PyMuPDF and XeLaTeX with `fontspec`, `xeCJK`, `geometry`, `fancyhdr`, `enumitem`, `titlesec` and `hyperref`. The current font setup uses Fira Sans from `~/Library/Fonts` and the macOS STHeiti fonts. Generated files are placed in the ignored `handbook/build/` folder.
 4. Inspect both PDFs and copy only `ppd-handbook-zh.pdf` and `ppd-handbook-en.pdf` into `website/files/`. Confirm the web and PDF copies contain the same chapter text before publishing.
