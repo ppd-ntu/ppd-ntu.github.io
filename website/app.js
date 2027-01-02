@@ -42,9 +42,6 @@
     document.querySelector('.skip-link').textContent = 'Skip to main content';
     document.querySelector('.menu-toggle').childNodes[0].nodeValue = 'Menu ';
     document.querySelector('#about-github-link').textContent = 'P²D on GitHub';
-    const handbookLink = document.querySelector('#handbook-link');
-    handbookLink.textContent = 'Research collaboration handbook';
-    handbookLink.href = 'handbook.html?lang=en';
   }
   const menu = document.querySelector('.menu-toggle');
   const mobileNav = document.querySelector('#mobile-nav');

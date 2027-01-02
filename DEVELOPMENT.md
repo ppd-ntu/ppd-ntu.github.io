@@ -64,7 +64,7 @@ The implementation follows the [Google tag installation guide](https://developer
 
 ## Source files
 
-The bilingual research collaboration handbook has its shared text in `handbook/content.json`. Its generated web edition is `website/handbook.html`; printable Chinese and English PDFs are in `website/files/`. See `handbook/README.md` for editing and rebuilding. The homepage links to the corresponding language next to the GitHub link. The contact section routes collaboration and other administrative enquiries to Administrative Assistant Siu Wai Chan (陳紹威), `chansw11559@gmail.com`.
+The handbook is maintained separately in the PPD-Handbook Dropbox/Overleaf project as editable Chinese and English LaTeX sources. The former website edition, downloadable handbook PDFs, source folder and homepage entry have been retired. The contact section routes collaboration and other administrative enquiries to Administrative Assistant Siu Wai Chan (陳紹威), `chansw11559@gmail.com`.
 
 - Chinese copy: `website/site-content.js`
 - English copy: `website/site-content.en.js`
