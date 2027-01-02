@@ -21,6 +21,8 @@
     const translations = {
       '#hero-title': 'Politics, Policy and Data Research Group',
       '#about-title': 'About P²D',
+      '#handbook-zh-link': 'Handbook (Chinese, PDF)',
+      '#handbook-en-link': 'Handbook (English, PDF)',
       '#publications-title': 'Research Updates',
       '.research-copy > p:not(.eyebrow)': 'Conference presentations and research updates for 2025–2027.',
       '#outputs-title': 'Research Outputs',
