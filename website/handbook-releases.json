@@ -1,17 +1,55 @@
 {
-  "latest": "1.2.1",
+  "latest": "1.2.2",
   "releases": [
+    {
+      "version": "1.2.2",
+      "date": "2027-01-02",
+      "files": {
+        "zh": {
+          "path": "files/ppd-handbook-zh.pdf",
+          "pages": 9,
+          "sha256": "397eb7422e3c93670aaca03cd77765740b4e273242569788448d10abcd7f18b1"
+        },
+        "en": {
+          "path": "files/ppd-handbook-en.pdf",
+          "pages": 10,
+          "sha256": "138c788823dce9f0882eff38558f00f5934664e025077794c49f2f3befd58657"
+        }
+      },
+      "notes": {
+        "zh": [
+          "正文改為黑色。",
+          "封面所有文字統一字級，P²D Logo 與標題、副標上下對齊，並加入臺大國發所 Logo。",
+          "以左照右文卡片呈列臺大成員與行政助理研究興趣。",
+          "列出四項研究計畫，更新計畫申請狀態與資料取得優先的 PI 討論原則。",
+          "更新分工提案、依既有合約安排工時，以及合作開始時的署名與多篇文章安排。",
+          "補充每次保留模型版本、日期、完整 prompt、參數與處理步驟，以便重現分析。",
+          "新增職涯發展、專業研討、修課自學與線上課程培訓安排。",
+          "補充交流、獎學金與國際合作申請的支持。"
+        ],
+        "en": [
+          "Body text is now black.",
+          "All cover text uses one size; the P²D logo aligns with the title and subtitle, and the NTU Graduate Institute of National Development logo is included.",
+          "Cards with a photograph on the left and text on the right present the research interests of NTU members and the administrative assistant.",
+          "The four research projects include updated application statuses and guidance on prioritizing data access when discussing a project with the PI.",
+          "Guidance on proposing responsibilities, following existing contracts for working hours, and discussing authorship and multiple-paper arrangements at the start of a collaboration is expanded.",
+          "Each analysis records the model version, date, full prompt, parameters and processing steps to support replication.",
+          "Adds arrangements for career development, professional seminars, coursework, self-study and online training.",
+          "Clarifies support for applications for academic exchange, scholarships and international collaboration."
+        ]
+      }
+    },
     {
       "version": "1.2.1",
       "date": "2027-01-02",
       "files": {
         "zh": {
-          "path": "files/ppd-handbook-zh.pdf",
+          "path": "files/handbook/v1.2.1/ppd-handbook-zh.pdf",
           "pages": 8,
           "sha256": "184ab91ac5f2b1d3e6eb0bc0f4100cb1cf83e610d60986036238cb8694f49942"
         },
         "en": {
-          "path": "files/ppd-handbook-en.pdf",
+          "path": "files/handbook/v1.2.1/ppd-handbook-en.pdf",
           "pages": 8,
           "sha256": "347eb365134cb3b172f2636c6f6b30a5f2146784c1283dc1f163cac420fb919d"
         }

@@ -14,7 +14,7 @@
     historyIntro: 'Previous editions remain available for reference. Please use the latest edition when starting a new collaboration.',
     feedback: 'For corrections or suggestions, contact:',
     unavailable: 'The version list could not be refreshed. The latest PDF downloads above remain available.',
-    fallbackNotes: ['The handover chapter now notes that the team will jointly develop a reimbursement handbook.', 'The cover logo and title share one row.', 'The version line is simplified.']
+    fallbackNotes: ["Body text is now black.", "All cover text uses one size; the P²D logo aligns with the title and subtitle, and the NTU Graduate Institute of National Development logo is included.", "Cards with a photograph on the left and text on the right present the research interests of NTU members and the administrative assistant.", "The four research projects include updated application statuses and guidance on prioritizing data access when discussing a project with the PI.", "Guidance on proposing responsibilities, following existing contracts for working hours, and discussing authorship and multiple-paper arrangements at the start of a collaboration is expanded.", "Each analysis records the model version, date, full prompt, parameters and processing steps to support replication.", "Adds arrangements for career development, professional seminars, coursework, self-study and online training.", "Clarifies support for applications for academic exchange, scholarships and international collaboration."]
   } : {
     skip: '跳到主要內容', team: '團隊', updates: '研究動態', outputs: '研究成果', projects: '研究計畫',
     handbook: '手冊', contact: '聯絡', support: '研究獎助', menu: '選單', title: '研究合作手冊',
@@ -23,7 +23,7 @@
     downloadEn: 'Download English PDF', archiveZh: '中文 PDF', archiveEn: 'English PDF', history: '歷史版本',
     historyIntro: '舊版保留供查閱；開始新的合作時，請使用上方最新版本。',
     feedback: '更正與建議請聯繫行政窗口：', unavailable: '版本列表暫時無法更新，仍可使用上方連結下載最新 PDF。',
-    fallbackNotes: ['交接章加入團隊將共同建立核銷手冊。', '封面 Logo 與標題同列。', '版本列簡化。']
+    fallbackNotes: ["正文改為黑色。", "封面所有文字統一字級，P²D Logo 與標題、副標上下對齊，並加入臺大國發所 Logo。", "以左照右文卡片呈列臺大成員與行政助理研究興趣。", "列出四項研究計畫，更新計畫申請狀態與資料取得優先的 PI 討論原則。", "更新分工提案、依既有合約安排工時，以及合作開始時的署名與多篇文章安排。", "補充每次保留模型版本、日期、完整 prompt、參數與處理步驟，以便重現分析。", "新增職涯發展、專業研討、修課自學與線上課程培訓安排。", "補充交流、獎學金與國際合作申請的支持。"]
   };
   document.documentElement.lang = english ? 'en' : 'zh-Hant';
   document.title = english ? 'Handbook and editions | P²D' : '研究合作手冊與版本｜P²D';
@@ -122,14 +122,14 @@
   // Keep the static downloads usable even when the release metadata is unavailable.
   if (english) {
     document.querySelector('#latest-date').textContent = formatDate('2027-01-02');
-    document.querySelector('#latest-pages').textContent = '8 pages in each language';
+    document.querySelector('#latest-pages').textContent = 'Chinese: 9 pages · English: 10 pages';
     renderNotes(document.querySelector('#latest-notes'), copy.fallbackNotes);
     document.querySelectorAll('#release-history time').forEach(node => { node.textContent = formatDate(node.dateTime); });
-    document.querySelector('#release-history .release-meta span').textContent = '8 pages in each language';
+    document.querySelectorAll('#release-history .release-meta span').forEach(node => { node.textContent = '8 pages in each language'; });
     document.querySelectorAll('#release-history a').forEach(node => { node.textContent = node.hreflang === 'en' ? copy.archiveEn : copy.archiveZh; });
   }
 
-  fetch('handbook-releases.json?v=cd54d8a8c6', {cache: 'no-cache'})
+  fetch('handbook-releases.json?v=f143acbf1f', {cache: 'no-cache'})
     .then(response => {
       if (!response.ok) throw new Error('Release metadata unavailable');
       return response.json();
