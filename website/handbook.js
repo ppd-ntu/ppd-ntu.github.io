@@ -14,7 +14,7 @@
     historyIntro: 'Previous editions remain available for reference. Please use the latest edition when starting a new collaboration.',
     feedback: 'For corrections or suggestions, contact:',
     unavailable: 'The version list could not be refreshed. The latest PDF links above remain available.',
-    fallbackNotes: ["Guidance on proposing responsibilities, following existing contracts for working hours, and discussing authorship and multiple-paper arrangements at the start of a collaboration is expanded.", "Each analysis records the model version, date, full prompt, parameters and processing steps to support replication.", "Adds arrangements for career development, professional seminars, coursework, self-study and online training.", "Clarifies support for applications for academic exchange, scholarships and international collaboration."]
+    fallbackNotes: ["Explains the aims of just, fair and transparent collaboration and support for early-career researcher development, and updates the subtitle and UCD reference.", "Revises the wording in both languages and uses Taiwanese terminology in the Chinese edition.", "Defines authorship through substantive contribution, review and approval, and accountability; explains author order and dispute resolution; places references on the final page.", "Thickens the light grey borders around member photographs in both editions."]
   } : {
     skip: '跳到主要內容', team: '團隊', updates: '研究動態', outputs: '研究成果', projects: '研究計畫',
     handbook: '手冊', contact: '聯絡', support: '研究獎助', menu: '選單', title: '研究合作手冊',
@@ -23,7 +23,7 @@
     downloadEn: 'Read English PDF', archiveZh: '中文 PDF', archiveEn: 'English PDF', history: '歷史版本',
     historyIntro: '舊版保留供查閱；開始新的合作時，請使用上方最新版本。',
     feedback: '更正與建議請聯繫行政窗口：', unavailable: '版本列表暫時無法更新，仍可使用上方連結閱讀最新 PDF。',
-    fallbackNotes: ["更新分工提案、依既有合約安排工時，以及合作開始時的署名與多篇文章安排。", "補充每次保留模型版本、日期、完整 prompt、參數與處理步驟，以便重現分析。", "新增職涯發展、專業研討、修課自學與線上課程培訓安排。", "補充交流、獎學金與國際合作申請的支持。"]
+    fallbackNotes: ["說明公正、公平、透明合作及協助職涯初期研究者發展的目的，更新副標與 UCD 參考說明。", "修整中英文措辭；中文採臺灣慣用語。", "以實質貢獻、審閱核准及責任界定共同作者資格，說明作者排序與爭議處理，參考文獻統一置於末頁。", "中英文成員照片改用較粗的淺灰框線。"]
   };
   document.documentElement.lang = english ? 'en' : 'zh-Hant';
   document.title = english ? 'Handbook and editions | P²D' : '研究合作手冊與版本｜P²D';
@@ -120,17 +120,23 @@
   const renderNotes = (target, notes) => {
     target.replaceChildren(...notes.map(note => make('li', '', note)));
   };
+  // Localize each static edition from its own page counts if metadata is unavailable.
+  document.querySelectorAll('[data-pages-zh][data-pages-en]').forEach(node => {
+    const zh = Number(node.dataset.pagesZh);
+    const en = Number(node.dataset.pagesEn);
+    if (Number.isInteger(zh) && zh > 0 && Number.isInteger(en) && en > 0) {
+      node.textContent = pageLabel({files: {zh: {pages: zh}, en: {pages: en}}});
+    }
+  });
   // Keep the static PDF reading links usable when release metadata is unavailable.
   if (english) {
     document.querySelector('#latest-date').textContent = formatDate('2027-01-02');
-    document.querySelector('#latest-pages').textContent = 'Chinese: 9 pages · English: 10 pages';
     renderNotes(document.querySelector('#latest-notes'), copy.fallbackNotes);
     document.querySelectorAll('#release-history time').forEach(node => { node.textContent = formatDate(node.dateTime); });
-    document.querySelectorAll('#release-history .release-meta span').forEach(node => { node.textContent = '8 pages in each language'; });
     document.querySelectorAll('#release-history a').forEach(node => { node.textContent = node.hreflang === 'en' ? copy.archiveEn : copy.archiveZh; });
   }
 
-  fetch('handbook-releases.json?v=50c615e7c6', {cache: 'no-cache'})
+  fetch('handbook-releases.json?v=53c765b914', {cache: 'no-cache'})
     .then(response => {
       if (!response.ok) throw new Error('Release metadata unavailable');
       return response.json();

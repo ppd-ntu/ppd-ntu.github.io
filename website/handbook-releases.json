@@ -1,17 +1,47 @@
 {
-  "latest": "1.2.2",
+  "latest": "1.2.3",
   "releases": [
+    {
+      "version": "1.2.3",
+      "date": "2027-01-02",
+      "files": {
+        "zh": {
+          "path": "files/ppd-handbook-zh.pdf",
+          "pages": 11,
+          "sha256": "5a5c31462ddf4512ab371730a03c583c9022d6d571d2e6947b0619d13d75bfcf"
+        },
+        "en": {
+          "path": "files/ppd-handbook-en.pdf",
+          "pages": 12,
+          "sha256": "df07ea8b5ba34187372323f6926c9081c36eba79886633dfc4b6015da2db9e51"
+        }
+      },
+      "notes": {
+        "zh": [
+          "說明公正、公平、透明合作及協助職涯初期研究者發展的目的，更新副標與 UCD 參考說明。",
+          "修整中英文措辭；中文採臺灣慣用語。",
+          "以實質貢獻、審閱核准及責任界定共同作者資格，說明作者排序與爭議處理，參考文獻統一置於末頁。",
+          "中英文成員照片改用較粗的淺灰框線。"
+        ],
+        "en": [
+          "Explains the aims of just, fair and transparent collaboration and support for early-career researcher development, and updates the subtitle and UCD reference.",
+          "Revises the wording in both languages and uses Taiwanese terminology in the Chinese edition.",
+          "Defines authorship through substantive contribution, review and approval, and accountability; explains author order and dispute resolution; places references on the final page.",
+          "Thickens the light grey borders around member photographs in both editions."
+        ]
+      }
+    },
     {
       "version": "1.2.2",
       "date": "2027-01-02",
       "files": {
         "zh": {
-          "path": "files/ppd-handbook-zh.pdf",
+          "path": "files/handbook/v1.2.2/ppd-handbook-zh.pdf",
           "pages": 9,
           "sha256": "397eb7422e3c93670aaca03cd77765740b4e273242569788448d10abcd7f18b1"
         },
         "en": {
-          "path": "files/ppd-handbook-en.pdf",
+          "path": "files/handbook/v1.2.2/ppd-handbook-en.pdf",
           "pages": 10,
           "sha256": "138c788823dce9f0882eff38558f00f5934664e025077794c49f2f3befd58657"
         }
